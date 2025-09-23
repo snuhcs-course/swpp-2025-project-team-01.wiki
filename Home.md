@@ -1,4 +1,4 @@
-# swpp-2025-project-team-01 Wiki
+**2025 Fall SWPP Team 1 Wiki**
 
 - Requirements & Specifications
 - Design Documentation
