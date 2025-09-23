@@ -9,3 +9,9 @@ Currently, students who wish to use lecture recordings for later review suffer f
 # Target Customers
 
 # Competitive Landscape
+
+# Functional Requirements
+
+# Non-Functional Requirements
+
+# User Interface (UI) Requirements
