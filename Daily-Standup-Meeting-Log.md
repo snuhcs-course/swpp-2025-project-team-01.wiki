@@ -1,27 +1,27 @@
 # 2025-09-24 (XX:XX - XX:XX)
 Summarized by ***
 
-## 곽민수
+**곽민수**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
 
-## 김한들
+**김한들**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
 
-## 윤수
+**윤수**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
 
-## 정상현
+**정상현**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
 
-## 최은우
+**최은우**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
@@ -29,27 +29,27 @@ Summarized by ***
 # 2025-09-25 (XX:XX - XX:XX)
 Summarized by ***
 
-## 곽민수
+**곽민수**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
 
-## 김한들
+**김한들**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
 
-## 윤수
+**윤수**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
 
-## 정상현
+**정상현**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
 
-## 최은우
+**최은우**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
@@ -57,27 +57,27 @@ Summarized by ***
 # 2025-09-26 (XX:XX - XX:XX)
 Summarized by ***
 
-## 곽민수
+**곽민수**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
 
-## 김한들
+**김한들**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
 
-## 윤수
+**윤수**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
 
-## 정상현
+**정상현**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
 
-## 최은우
+**최은우**
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
