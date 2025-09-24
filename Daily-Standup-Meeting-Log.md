@@ -1,30 +1,51 @@
 # 2025-09-24 (10:00 - 10:10)
-Summarized by ***
+Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
-- Plan for Today:
-- Existent Blockers:
+  - GPU server setup (CUDA & virtual conda env)
+  - Cross-attention architecture implementation
+- Plan for Today: YOLO training prep for LPM dataset (in GPU server)
+- Existent Blockers: none
 
 **김한들**
-- Progress of Yesterday:
-- Plan for Today:
-- Existent Blockers:
+- Progress of Yesterday: 
+  - worked on third and fourth sections of requirements
+  - specifications document
+- Plan for Today: finish competitive landscape study
+- Existent Blockers: none
 
 **윤수**
-- Progress of Yesterday:
+- Progress of Yesterday: search some reference about UI wireframes
 - Plan for Today:
-- Existent Blockers:
+  - organize the draft of UI wireframe
+  - plan the outline of entire design concept
+- Existent Blockers: none
 
 **정상현**
-- Progress of Yesterday:
+- Progress of Yesterday: set up basic frontend and backend
 - Plan for Today:
-- Existent Blockers:
+  - work on extracting part of the lecture slides
+  - design backend API structure
+- Existent Blockers: none
 
 **최은우**
 - Progress of Yesterday:
+  - Cleaned and restructured the transcripts from the LPM dataset
+    - removed unnecessary info
+    - reformatted into a consistent JSON structure to fit our needs
+  - Processed figure annotations
+    - removed redundant info
+    - converted bbox into a usable format
+    - standardized directory structure, reorganized into a unified JSON schema
+  - Started lecture note extraction process using LPM dataset's internal links and timestamps
+    - reached 2000/9038 images total
 - Plan for Today:
+  - Organize and document the extraction workflow to distribute this task among team members
+  - Continue extracting the lecture slides
 - Existent Blockers:
+  - image extraction is a tiring task - it faces a lot of network/cookie related errors, to which there isn't really direct solvency
+  -> will take too long for me alone to finish this task, and so will distribute the task to team members
 
 # 2025-09-25 (XX:XX - XX:XX)
 Summarized by ***
