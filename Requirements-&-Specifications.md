@@ -14,16 +14,17 @@ In principle, Re:View is designed for anyone engaged in verbal lectures accompan
 
 # Competitive Landscape
 
+We have explored several note-taking helper applications and audio transcription applications. A common limitation among them was their innate real-time processing, which makes their performance highly dependent on the quality of the recorded audio. Re:View, by contrast, refines the audio before processing, ensuring that the final output remains clear and robust against irrelevant noise.
+
 ## Goodnotes & Notability
-- Two of the most popular note-taking helper applications.
+- Popular note-taking helper applications.
 - These two applications support students to record the lecture audio while they take notes, and automatically synchronize the written/typed note to lecture audio. Students can therefore listen to lecture audio relevant to some specific note they've taken by tapping the desired note.
 - Unlike Re:View, these two applications rely on human activity for synchronization and are not capable of synchronizing pre-written texts present in the lecture slide to the lecture audio. Furthermore, these applications do not provide lecture audio refinement.
 
-## ClovaNote
-- One of the popular audio transcription applications.
-
-## Otter ([otter.ai](https://otter.ai))
--
+## ClovaNote & Noted
+- Popular audio transcription applications.
+- Both Support automated real-time transcription (synchronized with lecture audio) and AI-powered summarization. In addition, Noted also supports in-place note taking while the audio is being transcribed.
+- Unlike Re:View, this application is limited to verbal inputs. Students would need to search through the lecture slides in order to find the content the lecturer is referring to.
 
 # Functional Requirements
 
