@@ -14,7 +14,14 @@ In principle, Re:View is designed for anyone engaged in verbal lectures accompan
 
 # Competitive Landscape
 
-We have explored several note-taking helper applications and audio transcription applications. A common limitation among them was their innate real-time processing, which makes their performance highly dependent on the quality of the recorded audio. Re:View, by contrast, refines the audio before processing, ensuring that the final output remains clear and robust against irrelevant noise.
+## Summary
+|Feature / Service|Goodnotes & Notability|ClovaNote & Noted|Re:View|
+|:---:|:---:|:---:|:---:|
+|Support for Visual Materials|O|X|O|
+|Synchronization without Human Intervention|X|O|O|
+|Lecture Audio Refinement|X|X|O|
+
+We have explored several note-taking helper applications and audio transcription applications. A common limitation among them was their innate real-time processing, which makes their performance highly dependent on the quality of the recorded audio. Re:View, by contrast, refines the audio before processing, ensuring that the final output remains clear and robust against background noise. Furthermore, Re:View filters out irrelevant digressions, helping users stay focused on the main content of the lecture.
 
 ## Goodnotes & Notability
 - Popular note-taking helper applications.
