@@ -10,8 +10,7 @@ Summarized by 곽민수
 
 **김한들**
 - Progress of Yesterday: 
-  - worked on third and fourth sections of requirements
-  - specifications document
+  - worked on third and fourth sections of requirements & specifications document
 - Plan for Today: finish competitive landscape study
 - Existent Blockers: none
 
