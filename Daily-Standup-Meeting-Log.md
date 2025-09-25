@@ -46,33 +46,55 @@ Summarized by 곽민수
   - image extraction is a tiring task - it faces a lot of network/cookie related errors, to which there isn't really direct solvency
   -> will take too long for me alone to finish this task, and so will distribute the task to team members
 
-# 2025-09-25 (XX:XX - XX:XX)
-Summarized by ***
+# 2025-09-25 (10:00 - 10:10)
+Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
+  - Search for alternative pipeline
+  - -> Study researches (ColPali, Nemoretriever)
 - Plan for Today:
-- Existent Blockers:
+  - Set-up RAG & ASR environments
+  - Implement dataset interface
+- Existent Blockers: none
 
 **김한들**
 - Progress of Yesterday:
+  - Finish competitive landscape study
+  - Discuss about UI organization and functional requirements
 - Plan for Today:
+  - wrap up UI organization in team meeting
 - Existent Blockers:
+  - Need specific UI information to decide functional requirements
 
 **윤수**
 - Progress of Yesterday:
+  - Set up the initial frames in Figma
+  - Finalize the primary and secondary color palette for the app
 - Plan for Today:
-- Existent Blockers:
+  - Organize and refine the draft of UI wireframe
+  - Outline the overall design concept
+- Existent Blockers: none
 
 **정상현**
 - Progress of Yesterday:
+  - Work on extracting part of the lecture slides (2000/9000)
+  - Discuss about UI, work flow and functional requirements
 - Plan for Today:
+  - Discuss about specific UI
+  - Decide whether to build with Flutter or Kotlin
 - Existent Blockers:
+  - Need specific UI information to decide functional requirements
 
 **최은우**
 - Progress of Yesterday:
+  - Finished dataset construction (9020/9038 lecture notes)
+  - Discuss about UI organization and functional requirements via zoom
 - Plan for Today:
-- Existent Blockers:
+  - Upload dataset to GPU server
+  - Take care of outlier data & dataset validity check
+  - Write user story
+- Existent Blockers: none
 
 # 2025-09-26 (XX:XX - XX:XX)
 Summarized by ***
