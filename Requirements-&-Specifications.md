@@ -36,5 +36,10 @@ We have explored several note-taking helper applications and audio transcription
 # Functional Requirements
 
 # Non-Functional Requirements
+|Requirement|Description|
+|:---:|:---:|
+|End-to-End Latency|No more than 5 minutes|
+|Synchronization Accuracy|F1 score higher than 0.90|
+|Storage Memory Consumption|Light enough for the user to store at least all the materials for a full semester|
 
 # User Interface (UI) Requirements
