@@ -96,23 +96,28 @@ Summarized by 곽민수
   - Write user story
 - Existent Blockers: none
 
-# 2025-09-26 (XX:XX - XX:XX)
-Summarized by ***
+# 2025-09-26 (10:00 - 10:10)
+Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
+  - Finished set-up of ASR SOTA model (parakeet-tdt-0.6b-v2)
+  - Finished set-up of RAG model (llama-nemoretriever-colembed-3b-v1)
 - Plan for Today:
-- Existent Blockers:
+  - Prepare the benchmark of MaViLS dataset
+- Existent Blockers: none
 
 **김한들**
-- Progress of Yesterday:
-- Plan for Today:
-- Existent Blockers:
+- Progress of Yesterday: Formalized UI outline with teammates
+- Plan for Today: Derive corresponding user stories for wiki documents
+- Existent Blockers: none
 
 **윤수**
 - Progress of Yesterday:
-- Plan for Today:
-- Existent Blockers:
+  - Became familiar with Figma tools
+  - Finalize the UI structure of the initial screen
+- Plan for Today: Complete the first draft of UI
+- Existent Blockers: none
 
 **정상현**
 - Progress of Yesterday:
@@ -121,5 +126,10 @@ Summarized by ***
 
 **최은우**
 - Progress of Yesterday:
+  - Uploaded entire dataset to GPU server & executed validity check
+  - Took care of outlier data manually
 - Plan for Today:
-- Existent Blockers:
+  - Review UI wireframe
+  - Customize color palette of the ui
+  - Research about asr models and sentence recognition within scripts
+- Existent Blockers: none
