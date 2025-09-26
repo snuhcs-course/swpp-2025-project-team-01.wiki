@@ -121,8 +121,10 @@ Summarized by 곽민수
 
 **정상현**
 - Progress of Yesterday:
+  - Selected frontend frame & Finished frontend setting
 - Plan for Today:
-- Existent Blockers:
+  - Review UI wireframe
+- Existent Blockers: none
 
 **최은우**
 - Progress of Yesterday:
