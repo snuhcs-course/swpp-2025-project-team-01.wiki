@@ -135,3 +135,43 @@ Summarized by 곽민수
   - Customize color palette of the ui
   - Research about asr models and sentence recognition within scripts
 - Existent Blockers: none
+
+# 2025-09-27 (10:00 - 10:10)
+Summarized by 곽민수
+
+**곽민수**
+- Progress of Yesterday:
+  - Prepared the benchmark of MaViLS dataset
+- Plan for Today:
+  - (Continued) Prepare the benchmark of MaViLS dataset
+- Existent Blockers: none
+
+**김한들**
+- Progress of Yesterday: Derived 4-5 user stories
+- Plan for Today: Continue on deriving user stories and formalizing them
+- Existent Blockers: none
+
+**윤수**
+- Progress of Yesterday:
+  - Organize the frame of entire UI
+  - Finalize the first draft of the initial screen
+  - Select the color palette set with other members
+- Plan for Today:
+  - Refine the first draft of the initial screen
+  - Exteriorize the other screens
+- Existent Blockers: none
+
+**정상현**
+- Progress of Yesterday:
+  - Reviewed the initial UI design
+- Plan for Today:
+  - Work on ideas for another page
+- Existent Blockers: none
+
+**최은우**
+- Progress of Yesterday:
+  - Reviewed UI wireframe
+  - Searched for color theme of ui
+- Plan for Today:
+  - Research about asr models and sentence recognition within scripts
+- Existent Blockers: none
