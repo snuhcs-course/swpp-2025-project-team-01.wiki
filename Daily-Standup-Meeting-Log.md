@@ -175,3 +175,40 @@ Summarized by 곽민수
 - Plan for Today:
   - Research about asr models and sentence recognition within scripts
 - Existent Blockers: none
+
+# 2025-09-27 (10:00 - 10:10)
+Summarized by 곽민수
+
+**곽민수**
+- Progress of Yesterday:
+  - Finished the benchmark of MaViLS dataset (simple pipeline)
+- Plan for Today:
+  - Prepare the benchmark of MaViLS dataset with MaViLS DP algorithm
+- Existent Blockers: none
+
+**김한들**
+- Progress of Yesterday: Derived more user stories for specific situations
+- Plan for Today: none
+- Existent Blockers: none
+
+**윤수**
+- Progress of Yesterday:
+  - Refine the first draft of the initial screen with other team members
+- Plan for Today:
+  - Exteriorize the other screens
+- Existent Blockers: none
+
+**정상현**
+- Progress of Yesterday:
+  - Worked on ideas for another page
+- Plan for Today:
+  - Implement another page
+- Existent Blockers: none
+
+**최은우**
+- Progress of Yesterday:
+  - Research about asr models and sentence recognition within scripts
+- Plan for Today:
+  - Look through source codes of existing models searched yesterday, possibly run tests
+  - Edit Figma UI
+- Existent Blockers: none
