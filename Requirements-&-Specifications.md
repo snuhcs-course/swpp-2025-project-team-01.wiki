@@ -40,9 +40,9 @@ We have explored several note-taking helper applications and audio transcription
 |:---:|:---|
 |Actor|Students in short of time, needing time-efficient review|
 |Pre-conditions|The student has a recording file and the slide for the lecture|
-|Main Scenrario|1. User enters the app|
-||2. User clicks add button of the desired category|
-||3. User gives an identifier, audio file (m4a), and a lecture slide file (pdf)|
+|Main Scenario|1. User starts the app|
+||2. User taps the add button of the desired category (subject)|
+||3. User provides an identifier, audio file (m4a), and a lecture slide file (pdf)|
 ||4. User waits for the synchronized lecture material to be generated (presumably in background)|
 ||5. The user is able to play the generated material in the home screen|
 |Extensions|3a. The user did not provide the audio file in m4a format -> throw an error message|
