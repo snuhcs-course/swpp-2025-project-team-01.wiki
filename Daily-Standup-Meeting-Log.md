@@ -176,7 +176,7 @@ Summarized by 곽민수
   - Research about asr models and sentence recognition within scripts
 - Existent Blockers: none
 
-# 2025-09-27 (10:00 - 10:10)
+# 2025-09-28 (10:00 - 10:10)
 Summarized by 곽민수
 
 **곽민수**
@@ -211,4 +211,39 @@ Summarized by 곽민수
 - Plan for Today:
   - Look through source codes of existing models searched yesterday, possibly run tests
   - Edit Figma UI
+- Existent Blockers: none
+
+# 2025-09-29 (10:00 - 10:10)
+Summarized by 곽민수
+
+**곽민수**
+- Progress of Yesterday:
+  - Finished the benchmark of MaViLS dataset with DP algorithm
+- Plan for Today:
+  - Improve the DP algorithm
+- Existent Blockers: none
+
+**김한들**
+- Progress of Yesterday: none
+- Plan for Today: Formalize use cases
+- Existent Blockers: none
+
+**윤수**
+- Progress of Yesterday: none
+- Plan for Today:
+  - Exteriorize the other screens
+- Existent Blockers: none
+
+**정상현**
+- Progress of Yesterday: Applied various color themes to home screen UI
+- Plan for Today:
+  - Start to write flutter code
+- Existent Blockers: none
+
+**최은우**
+- Progress of Yesterday:
+  - Looked through source codes of existing models searched the day before
+  - Applied various color themes to home screen UI
+- Plan for Today:
+  - Run tests of defluency / sentence wise summarization models
 - Existent Blockers: none
