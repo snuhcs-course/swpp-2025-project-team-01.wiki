@@ -36,21 +36,28 @@ We have explored several note-taking helper applications and audio transcription
 # Functional Requirements
 
 ## Use cases
-|Goal|User would like to efficiently review a single lecture.|
+|Goal|User would like to review a single lecture|
 |:---:|:---|
-|Actor|Students in short of time, needing time-efficient review|
+|Actor|Students (Users) in short of time, needing time-efficient review|
 |Pre-conditions|The student has a recording file and the slide for the lecture|
 |Main Scenario|1. User starts the app|
 ||2. User taps the add button of the desired category (subject)|
 ||3. User provides an identifier, audio file (m4a), and a lecture slide file (pdf)|
 ||4. User waits for the synchronized lecture material to be generated (presumably in background)|
-||5. The user is able to play the generated material in the home screen|
-|Extensions|3a. The user did not provide the audio file in m4a format -> throw an error message|
+||5. The user taps the lecture and plays the synchronized lecture material in the main screen|
+|Extensions|3a. If user did not provide the audio file in m4a format, throw an error message|
 
 |Goal|User wants to group several generated materials by subject|
 |:---:|:---:|
+|Actor|User who has generated several lectures with the app and need to organize the main screen|
+|Pre-conditions|The user is at the main screen|
+|Main Scenario|1. |
 
-|Goal|User wants to watch a pre-generated lecture material again|
+|Goal|User wants to watch a pre-generated lecture material again right away|
+|:---:|:---:|
+|Actor|User who have already used the functionality to generate lecture materials|
+
+|Goal|User wants to edit metadata for existing subject or lecture|
 |:---:|:---:|
 
 |Goal|User wants to distribute a high-quality lecture|
