@@ -248,7 +248,7 @@ Summarized by 곽민수
   - Run tests of defluency / sentence wise summarization models
 - Existent Blockers: none
 
-# 2025-09-29 (10:00 - 10:10)
+# 2025-09-30 (10:00 - 10:10)
 Summarized by 곽민수
 
 **곽민수**
