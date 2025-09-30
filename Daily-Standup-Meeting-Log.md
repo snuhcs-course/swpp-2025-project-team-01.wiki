@@ -247,3 +247,46 @@ Summarized by 곽민수
 - Plan for Today:
   - Run tests of defluency / sentence wise summarization models
 - Existent Blockers: none
+
+# 2025-09-29 (10:00 - 10:10)
+Summarized by 곽민수
+
+**곽민수**
+- Progress of Yesterday:
+  - Grid search hyperparameters (jump penalty weight, backward penalty weight)
+- Plan for Today:
+  - (Continue) Grid search hyperparameters
+  - Search for the method to improve the matching algorithm (e.g. defluency)
+- Existent Blockers: none
+
+**김한들**
+- Progress of Yesterday: Formalize use cases
+- Plan for Today:
+  - Categorize the user stories
+  - Continue developing user stories
+- Existent Blockers: none
+
+**윤수**
+- Progress of Yesterday: Exteriorize the other screens
+- Plan for Today:
+  - Refine the entire UI design with other team members
+  - Learning about using flutter/dart
+- Existent Blockers: none
+
+**정상현**
+- Progress of Yesterday:
+  - Set up the project basics, including implementing the main UI in Flutter, creating the color palette, and designing the file structure
+- Plan for Today:
+  - Organize and implement the wireframe
+  - Improve the UX, and revise and finalize the UI
+- Existent Blockers: none
+
+**최은우**
+- Progress of Yesterday:
+  - Committed previous works on dataset reconstruction
+  - Programmed GUI interface to allow users to easily add and extract slides from new lecture videos to the dataset & committed
+  - Created application logo & finalized color scheme
+- Plan for Today:
+  - Add design & improve UX on the created UI wireframe
+  - Create frontend page files according to UI wireframe such that co-coding is possible without having to face conflicts & distribute the work
+- Existent Blockers: none
