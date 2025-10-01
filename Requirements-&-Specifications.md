@@ -82,10 +82,10 @@ We have explored several note-taking helper applications and audio transcription
 |Pre-conditions|The user is at the main screen and already has several categories with different tags|
 |Main Scenario|1. User taps the filter button to view the list of existing tags|
 ||2. User taps on the first tag he/she desires, and only the categories (subjects) having that tag remains on the main screen|
-||3. Subsequent tapping on other tags can enable multiple tags to work together in a union—i.e., the visible categories include any category that matches at least one of the active tags.|
+||3. User can enable multiple tags to view the categories with all of the enabled tags|
 |Extensions|2a. User can also tap 'uncategorized' to see uncategorized lectures|
 ||2b. The default state is all tags disabled, where all subjects are visible|
-||3a. User can toggle the tag buttons: tapping an active tag again will disable it|
+||3a. User can toggle the tag buttons: tapping an enabled tag again will disable it|
 ||3b. If there is only one tag turned on and the user taps at the tag, main screen returns to the default state (2b)|
 
 |Goal|User wants to edit the names of existing tags or subjects|
