@@ -60,7 +60,7 @@ We have explored several note-taking helper applications and audio transcription
 ||2. User rotates the phone to a horizontal orientation|
 ||3. Everything disappears from the screen except the lecture and toggle bar for viewing the transcript|
 ||4. User can tap the screen to view the play/pause button and the play bar|
-|Extensions|3a. User can swipe left from the right to view the lecture transcript|
+|Extensions|3a. User can tap the button to the right to view the lecture transcript|
 ||4a. User can toggle the subtitles (lecture transcript, sentence by sentence) on or off|
 ||4b. User can swipe up from the bottom to open the lecture slide bar, then tap a slide to jump to that point in the lecture|
 ||4c. User can skip 15 seconds forward or backward using buttons placed on either side of the play/pause button.
@@ -74,7 +74,7 @@ We have explored several note-taking helper applications and audio transcription
 ||3. User searches for desired category within existing categories|
 ||4. User assigns the desired category to the lecture|
 |Extensions|1a. User can also find the 'uncategorized' section by filter|
-||3a. User can not only assign existing categories, but also type in a new category|
+||3a. User can not only assign existing categories, but also create a new category|
 
 |Goal|User wants to edit the names of existing tags or subjects|
 |:---:|:---|
@@ -93,7 +93,7 @@ We have explored several note-taking helper applications and audio transcription
 - As a student user, I can generate a synchronized lecture material from my recording and slides, so that I can review the lecture.
 
 **User Acceptance Criteria**
-- Given: The user provides a slide PDF file and a lecture recording corresponding to the slide PDF file.
+- Given: The user provides a slide PDF file and one or multiple lecture recording(s) corresponding to the slide PDF file.
 - When: The user confirms the provided files and identifiers for the lecture.
 - Then: Synchronized lecture material should be generated in background and the user should be notified that the generation process has been finished.
 
