@@ -159,9 +159,7 @@ We have explored several note-taking helper applications and audio transcription
 
 **Category (Subject) annotation (tags)**
 
-**Viewing subjects by tags**
-
-**Favorites**
+**Viewing subjects by tags (or favorites)**
 
 ### 5.2.4. Accessibility Features
 TBD
