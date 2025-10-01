@@ -88,17 +88,32 @@ We have explored several note-taking helper applications and audio transcription
 
 ### Lecture Generation
 
-**Generation from a single recording and a slide PDF file**
-- User Story: As a user, I want to generate a synchronized lecture material from my recording and slides.
-- User Acceptance Criteria: The synchronized lecture material should be generated within five minutes in background, and notify the user that the generation process has been finished.
+#### Generation from a single recording and a slide PDF file
+**User Story**
+- As a user, I want to generate a synchronized lecture material from my recording and slides.
 
-**Generation from multiple recordings and a slide PDF file**
-- User Story: My professor spent two classes on the given lecture slide PDF file. I want to generate an integrated lecture encompassing all contents of the PDF file.
-- User Acceptance Criteria: The generated lecture transcript must contain all given recordings, and be correctly aligned to the whole PDF file.
+**User Acceptance Criteria**
+- Given: The user provides a slide PDF file and a lecture recording corresponding to the slide PDF file.
+- When: The user confirms the provided files and identifiers for the lecture.
+- Then: Synchronized lecture material should be generated in background and the user should be notified that the generation process has been finished.
 
-**Generation from a single recording that covers only a portion of the slide PDF**
-- User Story: My professor did not finish the given lecture slide PDF file in today's class, and I know the range of slides that he/she covered.
-- User Acceptance Criteria: The generated lecture transcript & TTS audio should only be aligned to the slides of given range.
+#### Generation from multiple recordings and a slide PDF file
+**User Story**
+- My professor spent two classes on the given lecture slide PDF file. I want to generate an integrated lecture encompassing all contents of the PDF file.
+
+**User Acceptance Criteria**
+- Given: The user provides multiple recordings (with specified slide range for each recording) and a slide PDF file.
+- When: The user adds the files and confirms the files and identifiers for the lecture.
+- Then: The generated lecture transcript must contain all given recordings, and be correctly aligned to the whole PDF file.
+
+#### Generation from a single recording that covers only a portion of the slide PDF
+**User Story**
+- My professor did not finish the given lecture slide PDF file in today's class, and I know the range of slides that he/she covered.
+
+**User Acceptance Criteria**
+- Given: The user provides a slide PDF file, and a lecture recording that covers only a portion of the slide PDF file.
+- When: The user adds the files and confirms the files and identifiers for the lecture.
+- Then: The generated lecture transcript & TTS audio should only be aligned to the slides of given range.
 
 ### Lecture Playback
 
