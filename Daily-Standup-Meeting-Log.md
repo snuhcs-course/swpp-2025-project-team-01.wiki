@@ -290,3 +290,47 @@ Summarized by 곽민수
   - Add design & improve UX on the created UI wireframe
   - Create frontend page files according to UI wireframe such that co-coding is possible without having to face conflicts & distribute the work
 - Existent Blockers: none
+
+# 2025-10-01 (10:00 - 10:10)
+Summarized by 곽민수
+
+**곽민수**
+- Progress of Yesterday:
+  - Finished grid search hyperparameters
+  - Implement TTS model (Kokoro) & JSON Output script
+- Plan for Today:
+  - Make demo case for iter1 (tts output & json output)
+  - Improve matching algorithm
+- Existent Blockers: none
+
+**김한들**
+- Progress of Yesterday:
+  - Finished writing use cases
+  - Built categories of user stories
+- Plan for Today:
+  - Continue writing user stories
+- Existent Blockers: Incomplete UI organization
+
+**윤수**
+- Progress of Yesterday: Refine the entire UI design with other team members
+- Plan for Today:
+  - Finalize the entire UI design draft
+  - Learning about using flutter/dart
+- Existent Blockers: none
+
+**정상현**
+- Progress of Yesterday:
+  - Revise UI / UX
+  - Organize the wireframe
+- Plan for Today:
+  - Finalize the UI / UX (first version)
+  - Write the confirmed UI in Flutter code
+- Existent Blockers: none
+
+**최은우**
+- Progress of Yesterday:
+  - Committed previous works on dataset expansion
+- Plan for Today:
+  - Add design / color scheme & improve UX on the created UI wireframe
+  - Create frontend page files according to UI wireframe such that co-coding is possible without having to face conflicts & distribute the work
+- Existent Blockers: Incomplete UI wireframe - unable to configure frontend
