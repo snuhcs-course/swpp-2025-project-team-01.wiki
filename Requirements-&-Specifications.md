@@ -155,13 +155,40 @@ We have explored several note-taking helper applications and audio transcription
 
 ### 5.2.3. Organizing the Lectures
 
-**Category (Subject) assignment to a lecture**
-
 **Category (Subject) annotation (tags)**
+
+- User Story
+  - As a user, I want the lecture to be generated to fall under some category (subject), so that I can effortlessly study on a specific subject.
+
+- User Acceptance Criteria
+  - Given: 
+  - When: 
+  - Then: 
+
+**Category (Subject) assignment to an uncategorized lecture**
+
+- User Story
+  - As a user, I want to give a category to the lectures that I forgot to designate a category when creating, so that I can better organize my home screen.
+
+- User Acceptance Criteria
+  - Given: The user has some lectures in 'uncategorized' section.
+  - When: The user tap-and-holds at a lecture that he/she wants to give a category, and picks the desired category.
+  - Then: The categorized lecture appears at the category, grouped together with other lectures of the same category.
 
 **Viewing subjects by tags (or favorites)**
 
 ### 5.2.4. Accessibility Features
+
+**High contrast mode**
+
+TBD
+
+**Diminish animation & motion effects**
+
+TBD
+
+**Emphasize subtitles**
+
 TBD
 
 ### 5.2.5. Settings
