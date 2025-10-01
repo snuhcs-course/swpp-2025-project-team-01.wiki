@@ -1,20 +1,20 @@
-# Document Revision History
+# 1. Document Revision History
 |Version|Date of Update|Description of Changes|
 |:---:|:---:|:---:|
 |v1.0.0|2025-XX-XX|Initial Document|
 
-# Project Abstract
+# 2. Project Abstract
 Currently, students who wish to use lecture recordings for later review suffer from background noise, poor audio quality, or the blending of digressions with core lecture contents. These issues become even more significant for students with language barriers, disabilities, or difficulties keeping up with fast-paced content. In addition, lecturers also face diverse problems when having to deliver online lectures produced from screen recordings. To address these challenges, we present Re:View, a mobile application that takes in raw lecture recordings and lecture slides to refine them into structured, accessible study materials. By combining audio cleanup, accurate transcription, and alignment with lecture slides, our program turns scattered contents into a clear, reusable and comprehensive lecture resource presented in a video-like format. Re:View also provides refined lecture transcripts along with automatic annotations for those with disabilities. To summarize, Re:View is a seamless review tool that makes learning easier, more efficient, and more inclusive for everyone involved in education, regardless of their role.
 
-# Target Customers
+# 3. Target Customers
 In principle, Re:View is designed for anyone engaged in verbal lectures accompanied by visual slides, but we particularly focus on courses in higher education.
 
 - Students who need to review lectures and its materials but struggle with poor recording quality or uncertainty about which slide the lecturer is addressing.
 - Lecturers who need to deliver high-quality online classes produced from screen recordings. Re:View produces a single lecture material where lecturer's audio is synchronized with the lecture slides.
 
-# Competitive Landscape
+# 4. Competitive Landscape
 
-## Summary
+## 4.1. Summary
 |Feature / Service|Goodnotes & Notability|ClovaNote & Noted|Re:View|
 |:---:|:---:|:---:|:---:|
 |Support for Visual Materials|O|X|O|
@@ -23,19 +23,19 @@ In principle, Re:View is designed for anyone engaged in verbal lectures accompan
 
 We have explored several note-taking helper applications and audio transcription applications. A common limitation among them was their innate real-time processing, which makes their performance highly dependent on the quality of the recorded audio. Re:View, by contrast, refines the audio before processing, ensuring that the final output remains clear and robust against background noise. Furthermore, Re:View filters out irrelevant digressions, helping users stay focused on the main content of the lecture.
 
-## Goodnotes & Notability
+## 4.2. Goodnotes & Notability
 - Popular note-taking helper applications.
 - These two applications support students to record the lecture audio while they take notes, and automatically synchronize the written/typed note to lecture audio. Students can therefore listen to lecture audio relevant to some specific note they've taken by tapping the desired note.
 - Unlike Re:View, these two applications rely on human activity for synchronization and are not capable of synchronizing pre-written texts present in the lecture slide to the lecture audio. Furthermore, these applications do not provide lecture audio refinement.
 
-## ClovaNote & Noted
+## 4.3. ClovaNote & Noted
 - Popular audio transcription applications.
 - Both Support automated real-time transcription (synchronized with lecture audio) and AI-powered summarization. In addition, Noted also supports in-place note taking while the audio is being transcribed.
 - Unlike Re:View, this application is limited to verbal inputs. Students would need to search through the lecture slides in order to find the content the lecturer is referring to.
 
-# Functional Requirements
+# 5. Functional Requirements
 
-## Use Cases
+## 5.1. Use Cases
 |Goal|User would like to review a single lecture|
 |:---:|:---|
 |Actor|All users of Re:View who would like to add new lecture|
@@ -76,6 +76,18 @@ We have explored several note-taking helper applications and audio transcription
 |Extensions|1a. User can also find the 'uncategorized' section by filter|
 ||3a. User can not only assign existing categories, but also create a new category|
 
+|Goal|User wants to view the categories (subjects) that is annotated with specific tags|
+|:---:|:---|
+|Actor|User who needs to view only the lectures that have the desired tags to focus on the most relevant content|
+|Pre-conditions|The user is at the main screen and already has several categories with different tags|
+|Main Scenario|1. User taps the filter button to view the list of existing tags|
+||2. User taps on the first tag he/she desires, and only the categories (subjects) having that tag remains on the main screen|
+||3. Subsequent tapping on other tags can enable multiple tags to work together in a union—i.e., the visible categories include any category that matches at least one of the active tags.|
+|Extensions|2a. User can also tap 'uncategorized' to see uncategorized lectures|
+||2b. The default state is all tags disabled, where all subjects are visible|
+||3a. User can toggle the tag buttons: tapping an active tag again will disable it|
+||3b. If there is only one tag turned on and the user taps at the tag, main screen returns to the default state (2b)|
+
 |Goal|User wants to edit the names of existing tags or subjects|
 |:---:|:---|
 |Actor|User who wants to reorganize their main screen|
@@ -84,9 +96,9 @@ We have explored several note-taking helper applications and audio transcription
 ||2. The user taps 'subject edit' menu to enter subject editing mode|
 ||3. The user performs appropriate editing|
 
-## User Stories
+## 5.2. User Stories
 
-### Lecture Generation
+### 5.2.1. Lecture Generation
 
 #### Generation from a single recording and a slide PDF file
 **User Story**
@@ -115,7 +127,7 @@ We have explored several note-taking helper applications and audio transcription
 - When: The user adds the files and confirms the files and identifiers for the lecture.
 - Then: The generated lecture transcript & TTS audio should only be aligned to the slides of given range.
 
-### Lecture Playback
+### 5.2.2. Lecture Playback
 
 #### Vertical playback (default)
 **User Story**
@@ -136,7 +148,7 @@ We have explored several note-taking helper applications and audio transcription
 - When: The user taps the button corresponding to the desired lecture at the main screen and rotates the phone to a horizontal orientation.
 - Then: The lecture is played horizontally with only the essential toggle buttons for a focused review.
 
-### Organizing the Lectures
+### 5.2.3. Organizing the Lectures
 
 #### Category (Subject) assignment to a lecture
 
@@ -146,10 +158,10 @@ We have explored several note-taking helper applications and audio transcription
 
 #### Favorites
 
-### Accessibility Features
+### 5.2.4. Accessibility Features
 TBD
 
-### Settings
+### 5.2.5. Settings
 
 #### Display mode
 
@@ -159,10 +171,10 @@ TBD
 
 #### Help
 
-## User Acceptance Test
+## 5.3. User Acceptance Test
 TBD
 
-# Non-Functional Requirements
+# 6. Non-Functional Requirements
 |Requirement|Description|
 |:---:|:---:|
 |End-to-End Latency|No more than 5 minutes|
@@ -170,8 +182,6 @@ TBD
 |Storage Memory Consumption|Light enough for the user to store at least all the materials for a full semester|
 |Target Devices|Mobile phones with Android (Tablets as well, if time permits)|
 
-# User Interface (UI) Requirements
-
-## Workflow
+# 7. User Interface (UI) Requirements
 ![review_ui_figma](https://github.com/user-attachments/assets/a9fe9cc1-e2f0-425b-b674-128b3055db62)
 
