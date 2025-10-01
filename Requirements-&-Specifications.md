@@ -102,56 +102,56 @@ We have explored several note-taking helper applications and audio transcription
 
 **Generation from a single recording and a slide PDF file**
 
-**User Story**
-- As a student user, I can generate a synchronized lecture material from my recording and slides, so that I can review the lecture.
+- User Story
+  - As a student user, I can generate a synchronized lecture material from my recording and slides, so that I can review the lecture.
 
-**User Acceptance Criteria**
-- Given: The user provides a slide PDF file and one or multiple lecture recording(s) corresponding to the slide PDF file.
-- When: The user confirms the provided files and identifiers for the lecture.
-- Then: Synchronized lecture material should be generated in background and the user should be notified that the generation process has been finished.
+- User Acceptance Criteria
+  - Given: The user provides a slide PDF file and one or multiple lecture recording(s) corresponding to the slide PDF file.
+  - When: The user confirms the provided files and identifiers for the lecture.
+  - Then: Synchronized lecture material should be generated in background and the user should be notified that the generation process has been finished.
 
 **Generation from multiple recordings and a slide PDF file**
 
-**User Story**
-- My professor spent two classes on the given lecture slide PDF file. As a student user, I can generate an integrated lecture encompassing all contents of the PDF file, so that I can review the whole slide PDF file without being interrupted.
+- User Story
+  - My professor spent two classes on the given lecture slide PDF file. As a student user, I can generate an integrated lecture encompassing all contents of the PDF file, so that I can review the whole slide PDF file without being interrupted.
 
-**User Acceptance Criteria**
-- Given: The user provides multiple recordings (with specified slide range for each recording) and a slide PDF file.
-- When: The user adds the files and confirms the files and identifiers for the lecture.
-- Then: The generated lecture transcript must contain all given recordings, and be correctly aligned to the whole PDF file.
+- User Acceptance Criteria
+  - Given: The user provides multiple recordings (with specified slide range for each recording) and a slide PDF file.
+  - When: The user adds the files and confirms the files and identifiers for the lecture.
+  - Then: The generated lecture transcript must contain all given recordings, and be correctly aligned to the whole PDF file.
 
 **Generation from a single recording that covers only a portion of the slide PDF**
 
-**User Story**
-- My professor did not finish the given lecture slide PDF file in today's class, and I know the range of slides that he/she covered. As a student user, I can generate a synchronized lecture material where the audio is aligned to the corresponding part of the slides, so that I can review today's lecture before next class which will cover the remaining slides.
+- User Story
+  - My professor did not finish the given lecture slide PDF file in today's class, and I know the range of slides that he/she covered. As a student user, I can generate a synchronized lecture material where the audio is aligned to the corresponding part of the slides, so that I can review today's lecture before next class which will cover the remaining slides.
 
-**User Acceptance Criteria**
-- Given: The user provides a slide PDF file, and a lecture recording that covers only a portion of the slide PDF file.
-- When: The user adds the files and confirms the files and identifiers for the lecture.
-- Then: The generated lecture transcript & TTS audio should only be aligned to the slides of given range.
+- User Acceptance Criteria
+  - Given: The user provides a slide PDF file, and a lecture recording that covers only a portion of the slide PDF file.
+  - When: The user adds the files and confirms the files and identifiers for the lecture.
+  - Then: The generated lecture transcript & TTS audio should only be aligned to the slides of given range.
 
 ### 5.2.2. Lecture Playback
 
 **Vertical playback (default)**
 
-**User Story**
-- As a user who has difficulties with verbal understanding, I want to view the lecture in a vertical layout with a synchronized transcript scrolling alongside the audio, so that I can better follow and review the lecture.
-- As a user who values privacy, I want to view the lecture in a vertical layout, so that people are unable to recognize that I am studying.
+- User Story
+  - As a user who has difficulties with verbal understanding, I want to view the lecture in a vertical layout with a synchronized transcript scrolling alongside the audio, so that I can better follow and review the lecture.
+  - As a user who values privacy, I want to view the lecture in a vertical layout, so that people are unable to recognize that I am studying.
 
-**User Acceptance Criteria**
-- Given: The user has already generated the synchronized lecture material, and has not removed the audio & PDF files.
-- When: The user taps the button corresponding to the desired lecture at the main screen.
-- Then: The lecture is played vertically with the synchronized transcript located below, and the transcript flows together with the lecture audio.
+- User Acceptance Criteria
+  - Given: The user has already generated the synchronized lecture material, and has not removed the audio & PDF files.
+  - When: The user taps the button corresponding to the desired lecture at the main screen.
+  - Then: The lecture is played vertically with the synchronized transcript located below, and the transcript flows together with the lecture audio.
 
 **Horizontal playback**
 
-**User Story**
-- As a user who has difficulties reading small text, I want to view the lecture in a horizontal layout with a larger lecture section, so that I can better read the texts in the slides and follow the lecture.
+- User Story
+  - As a user who has difficulties reading small text, I want to view the lecture in a horizontal layout with a larger lecture section, so that I can better read the texts in the slides and follow the lecture.
 
-**User Acceptance Criteria**
-- Given: The user has already generated the synchronized lecture material, and has not removed the audio & PDF files.
-- When: The user taps the button corresponding to the desired lecture at the main screen and rotates the phone to a horizontal orientation.
-- Then: The lecture is played horizontally with only the essential toggle buttons for a focused review.
+- User Acceptance Criteria
+  - Given: The user has already generated the synchronized lecture material, and has not removed the audio & PDF files.
+  - When: The user taps the button corresponding to the desired lecture at the main screen and rotates the phone to a horizontal orientation.
+  - Then: The lecture is played horizontally with only the essential toggle buttons for a focused review.
 
 ### 5.2.3. Organizing the Lectures
 
