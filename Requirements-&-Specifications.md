@@ -90,7 +90,7 @@ We have explored several note-taking helper applications and audio transcription
 
 #### Generation from a single recording and a slide PDF file
 **User Story**
-- As a user, I want to generate a synchronized lecture material from my recording and slides.
+- As a student user, I can generate a synchronized lecture material from my recording and slides, so that I can review the lecture.
 
 **User Acceptance Criteria**
 - Given: The user provides a slide PDF file and a lecture recording corresponding to the slide PDF file.
@@ -99,7 +99,7 @@ We have explored several note-taking helper applications and audio transcription
 
 #### Generation from multiple recordings and a slide PDF file
 **User Story**
-- My professor spent two classes on the given lecture slide PDF file. I want to generate an integrated lecture encompassing all contents of the PDF file.
+- My professor spent two classes on the given lecture slide PDF file. As a student user, I can generate an integrated lecture encompassing all contents of the PDF file, so that I can review the whole slide PDF file without being interrupted.
 
 **User Acceptance Criteria**
 - Given: The user provides multiple recordings (with specified slide range for each recording) and a slide PDF file.
@@ -108,7 +108,7 @@ We have explored several note-taking helper applications and audio transcription
 
 #### Generation from a single recording that covers only a portion of the slide PDF
 **User Story**
-- My professor did not finish the given lecture slide PDF file in today's class, and I know the range of slides that he/she covered.
+- My professor did not finish the given lecture slide PDF file in today's class, and I know the range of slides that he/she covered. As a student user, I can generate a synchronized lecture material where the audio is aligned to the corresponding part of the slides, so that I can review today's lecture before next class which will cover the remaining slides.
 
 **User Acceptance Criteria**
 - Given: The user provides a slide PDF file, and a lecture recording that covers only a portion of the slide PDF file.
