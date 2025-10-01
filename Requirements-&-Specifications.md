@@ -105,3 +105,6 @@ We have explored several note-taking helper applications and audio transcription
 |Target Devices|Mobile phones with Android (Tablets as well, if time permits)|
 
 # User Interface (UI) Requirements
+
+## Workflow
+![review_ui_figma](https://github.com/user-attachments/assets/f4a2e965-3198-4d3e-accb-7d7783c86c43)
