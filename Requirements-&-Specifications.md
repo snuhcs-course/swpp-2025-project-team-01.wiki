@@ -170,11 +170,45 @@ TBD
 
 **Display mode**
 
+- User Story
+  - As a user with bad eye health, I want to use the application in dark mode, so that I can maintain my eye health.
+  - As a user studying with bright lights, I want to use the application in light mode, so that I can better read the screen.
+
+- User Acceptance Criteria
+  - Given: The user is at the settings screen.
+  - When: The user taps the display mode button, and chooses the preferred display mode.
+  - Then: The app’s colors should adapt to the selected display mode.
+
 **Language**
+
+- User Story
+  - As a user with English/Korean as my mother tongue, I want to use the application in English/Korean, so that I can better understand the interface.
+
+- User Acceptance Criteria
+  - Given: The user is at the settings screen.
+  - When: The user taps the languages button, and chooses the preferred language.
+  - Then: The app’s interface should adapt to the selected language.
 
 **TTS configurations**
 
+- User Story
+  - As a user who thinks current lecture audio is too fast/slow, I want to control the TTS speed, so that I can better understand the lecture.
+  - As a user who is unpleasant with current lecture audio, I want to listen to TTS audio in a different gender or accent, so that the experience is more enjoyable.
+
+- User Acceptance Criteria
+  - Given: The user is at the settings screen.
+  - When: The user taps the TTS configurations button, and chooses the preferred configurations.
+  - Then: From now on, the generated lecture materials should follow the selected configurations (not applied retroactively)
+
 **Help**
+
+- User Story
+  - As a user who is confused or forgot about how to use the app, I want to learn how to utilize the application, so that I can better use the application.
+
+- User Acceptance Criteria
+  - Given: The user is at the settings screen.
+  - When: The user taps the help button.
+  - Then: The screen should display the help document in the set language.
 
 ## 5.3. User Acceptance Test
 TBD
