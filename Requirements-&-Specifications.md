@@ -134,13 +134,33 @@ We have explored several note-taking helper applications and audio transcription
 **User Acceptance Criteria**
 - Given: The user has already generated the synchronized lecture material, and has not removed the audio & PDF files.
 - When: The user taps the button corresponding to the desired lecture at the main screen and rotates the phone to a horizontal orientation.
-- Then: The lecture is played horizontally, and only the essential toggle buttons are displayed for a focused review.
+- Then: The lecture is played horizontally with only the essential toggle buttons for a focused review.
 
-### Lecture Organization
+### Organizing the Lectures
+
+#### Category (Subject) assignment to a lecture
+
+#### Category (Subject) annotation (tags)
+
+#### Viewing subjects by tags
+
+#### Favorites
 
 ### Accessibility Features
+TBD
 
 ### Settings
+
+#### Display mode
+
+#### Language
+
+#### TTS configurations
+
+#### Help
+
+## User Acceptance Test
+TBD
 
 # Non-Functional Requirements
 |Requirement|Description|
