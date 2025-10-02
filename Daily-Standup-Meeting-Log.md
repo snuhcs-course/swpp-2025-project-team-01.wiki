@@ -334,3 +334,48 @@ Summarized by 곽민수
   - Add design / color scheme & improve UX on the created UI wireframe
   - Create frontend page files according to UI wireframe such that co-coding is possible without having to face conflicts & distribute the work
 - Existent Blockers: Incomplete UI wireframe - unable to configure frontend
+
+# 2025-10-02 (10:00 - 10:10)
+Summarized by 곽민수
+
+**곽민수**
+- Progress of Yesterday:
+  - Make demo case for iter1 (tts output & json output)
+  - Improve matching algorithm (context interpolation method)
+- Plan for Today:
+  - Make integrated pipeline (asr - slide matching - tts)
+- Existent Blockers: none
+
+**김한들**
+- Progress of Yesterday:
+  - Added detailed user stories
+  - Finished writing requirements & specifications document
+- Plan for Today:
+  - Discuss on organizing design documentation
+- Existent Blockers: Incomplete UI organization
+
+**윤수**
+- Progress of Yesterday:
+  - Finalize the entire UI design draft
+  - Set git/flutter development environment
+- Plan for Today:
+  - Learning about using flutter/dart
+  - Programming frontend(settings screens) w/ flutter
+- Existent Blockers: none
+
+**정상현**
+- Progress of Yesterday:
+  - Modified design & improved UX
+- Plan for Today:
+  - Complete the frontend that i’m responsible for(player part)
+- Existent Blockers: none
+
+**최은우**
+- Progress of Yesterday:
+  - Added design / color scheme & improve UX on the created UI wireframe
+  - Created frontend page files according to UI wireframe and assigned pages to each team member
+  - Configured layout of design documentation
+- Plan for Today:
+  - Complete my part of frontend development (/home, /edit, /search)
+  - Discuss and fill out parts of design documentation
+- Existent Blockers: none
