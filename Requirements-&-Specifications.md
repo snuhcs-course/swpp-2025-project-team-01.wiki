@@ -84,7 +84,7 @@ We have explored several note-taking helper applications and audio transcription
 ||2. User taps on the first tag he/she desires, and only the categories (subjects) having that tag remains on the main screen|
 ||3. User can enable multiple tags to view the categories with all of the enabled tags|
 |Extensions|2a. User can also tap 'uncategorized' to see uncategorized lectures|
-||2b. The default state is all tags disabled, where all subjects are visible|
+||2b. The default state of the opened filter tab is all tags disabled, where all subjects are visible|
 ||3a. User can toggle the tag buttons: tapping an enabled tag again will disable it|
 ||3b. If there is only one tag turned on and the user taps at the tag, main screen returns to the default state (2b)|
 
