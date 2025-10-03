@@ -379,3 +379,50 @@ Summarized by 곽민수
   - Complete my part of frontend development (/home, /edit, /search)
   - Discuss and fill out parts of design documentation
 - Existent Blockers: none
+
+# 2025-10-03 (10:00 - 10:10)
+Summarized by 곽민수
+
+**곽민수**
+- Progress of Yesterday:
+  - Made integrated pipeline
+  - Implemented context scoring mechanism
+  - Merge into main branch (PR #6)
+- Plan for Today:
+  - Set-up experiments
+- Existent Blockers: none
+
+**김한들**
+- Progress of Yesterday:
+  - Revised requirements & specifications document
+  - Searched for references to design documentation
+- Plan for Today:
+  - Start working on class diagrams
+- Existent Blockers: none
+
+**윤수**
+- Progress of Yesterday:
+  - Learned about using flutter/dart
+  - Programming frontend(settings screens) w/ flutter
+- Plan for Today:
+  - Organize the design documents w/ other team members
+  - Draw the class diagram
+  - Programming frontend(settings screens) w/ flutter
+- Existent Blockers: none
+
+**정상현**
+- Progress of Yesterday:
+  - Completed my part of frontend UI(/player)
+- Plan for Today:
+  - Finish frontend coding
+  - Discuss the class diagram format
+- Existent Blockers: none
+
+**최은우**
+- Progress of Yesterday:
+  - Completed my part of frontend development (/home, /edit, /search)
+  - Search for design documentation references
+- Plan for Today:
+  - Discuss and finalize design document organization
+  - Improve frontend / figma design
+- Existent Blockers: none
