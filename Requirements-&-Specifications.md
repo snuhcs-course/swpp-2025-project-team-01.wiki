@@ -175,16 +175,25 @@ We have explored several note-taking helper applications and audio transcription
   - When: The user tap-and-holds at a lecture that he/she wants to give a category, and picks the desired category.
   - Then: The categorized lecture appears at the category, grouped together with other lectures of the same category.
 
-**Viewing subjects by tags (or favorites)**
+**Viewing subjects by tags**
 
 - User Story
   - As a user, I want to view the subjects that are annotated as this semester's course, so that I do not get distracted by old irrelevant materials.
-  - As a user, I want to utilize 'favorites', so that I can specify essential subjects.
 
 - User Acceptance Criteria
   - Given: The user has already annotated the subjects with various tags.
   - When: The user opens the filter tab, and taps at the desired tags.
   - Then: Only the subjects with all of the specified tags should remain on the main screen.
+
+**Viewing subjects by favorites**
+
+- User Story
+  - As a user, I want to utilize favorites, so that I can specify essential subjects.
+
+- User Acceptance Criteria
+  - Given: The user has some subjects marked as favorites.
+  - When: The user taps at 'favorites' button located next to the 'filter' button.
+  - Then: Only the subjects marked as favorites should remain on the main screen.
 
 ### 5.2.4. Accessibility Features
 
