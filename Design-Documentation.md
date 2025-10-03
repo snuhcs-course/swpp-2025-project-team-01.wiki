@@ -11,7 +11,7 @@ We divided the system architecture of Re:View into three parts: frontend, backen
 - Backend: We decided to make Google Cloud host our application. User API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models from NVIDIA, and Kokoro TTS model.
 - External Storage: As some files may be heavy in size, we picked AWS S3 for our potential external storage service.
 
-<img width="962" height="392" alt="sys_arch drawio" src="https://github.com/user-attachments/assets/6435adbf-3b1b-4d9e-a6d3-f048fcfe1877" />
+<img width="881" height="391" alt="sys_arch drawio (1)" src="https://github.com/user-attachments/assets/2d628b1a-ac39-4ff4-9672-d8125e917fb9" />
 
 ## 2.2. Class Diagrams and Data Models
 
