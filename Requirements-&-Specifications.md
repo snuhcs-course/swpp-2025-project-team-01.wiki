@@ -1,7 +1,7 @@
 # 1. Document Revision History
 |Version|Date of Update|Description of Changes|
 |:---:|:---:|:---:|
-|v1.0.0|2025-XX-XX|Initial Document|
+|v1.0.0|2025-10-02|Initial Document|
 
 # 2. Project Abstract
 Currently, students who wish to use lecture recordings for later review suffer from background noise, poor audio quality, or the blending of digressions with core lecture contents. These issues become even more significant for students with language barriers, disabilities, or difficulties keeping up with fast-paced content. In addition, lecturers also face diverse problems when having to deliver online lectures produced from screen recordings. To address these challenges, we present Re:View, a mobile application that takes in raw lecture recordings and lecture slides to refine them into structured, accessible study materials. By combining audio cleanup, accurate transcription, and alignment with lecture slides, our program turns scattered contents into a clear, reusable and comprehensive lecture resource presented in a video-like format. Re:View also provides refined lecture transcripts along with automatic annotations for those with disabilities. To summarize, Re:View is a seamless review tool that makes learning easier, more efficient, and more inclusive for everyone involved in education, regardless of their role.
@@ -155,15 +155,15 @@ We have explored several note-taking helper applications and audio transcription
 
 ### 5.2.3. Organizing the Lectures
 
-**Category (Subject) annotation (tags)**
+**Category (Subject) annotation**
 
 - User Story
   - As a user, I want the lecture to be generated to fall under some category (subject), so that I can effortlessly study on a specific subject.
 
 - User Acceptance Criteria
-  - Given: 
-  - When: 
-  - Then: 
+  - Given: The user is currently generating a lecture material.
+  - When: The user is at the lecture generation screen, and specifies the desired category.
+  - Then: The generated lecture material should appear in the section designated for the specified category in the main screen.
 
 **Category (Subject) assignment to an uncategorized lecture**
 
@@ -176,6 +176,15 @@ We have explored several note-taking helper applications and audio transcription
   - Then: The categorized lecture appears at the category, grouped together with other lectures of the same category.
 
 **Viewing subjects by tags (or favorites)**
+
+- User Story
+  - As a user, I want to view the subjects that are annotated as this semester's course, so that I do not get distracted by old irrelevant materials.
+  - As a user, I want to utilize 'favorites', so that I can specify essential subjects.
+
+- User Acceptance Criteria
+  - Given: The user has already annotated the subjects with various tags.
+  - When: The user opens the filter tab, and taps at the desired tags.
+  - Then: Only the subjects with all of the specified tags should remain on the main screen.
 
 ### 5.2.4. Accessibility Features
 
