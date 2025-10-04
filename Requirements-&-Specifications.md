@@ -265,5 +265,6 @@ TBD
 |Target Devices|Mobile phones with Android (Tablets as well, if time permits)|
 
 # 7. User Interface (UI) Requirements
-![review_ui_figma](https://github.com/user-attachments/assets/a9fe9cc1-e2f0-425b-b674-128b3055db62)
+![Final UI](https://github.com/user-attachments/assets/b8181e3a-1655-416d-9649-c26f96bf2207)
+
 
