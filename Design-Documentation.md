@@ -15,5 +15,9 @@ We divided the system architecture of Re:View into three parts: frontend, backen
 
 ## 2.2. Class Diagrams and Data Models
 
+### 2.2.1. Class Diagram of the Frontend
+<img width="3840" height="2652" alt="front_class_diag" src="https://github.com/user-attachments/assets/60c028f4-860c-4710-bdaa-01f753839143" />
+
+
 # 3. Testing Plan
 TBD
