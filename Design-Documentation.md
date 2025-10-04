@@ -35,7 +35,12 @@ We divided the system architecture of Re:View into three parts: frontend, backen
 
 ## 2.3. Implementation Details
 
-### 2.3.1. API Specification
+### 2.3.1. Frontend
+|Class|Method|Parameters|Return Type|Description|
+|:---:|:---:|:---:|:---:|:---:|
+||||||
+
+### 2.3.2. Backend - API Specifications
 
 | Endpoint | Method | Description |
 |----------|--------|-------------|
