@@ -28,7 +28,14 @@ We divided the system architecture of Re:View into three parts: frontend, backen
 <img width="3840" alt="Re_View class diagram _ Mermaid Chart-2025-10-04-155646" src="https://github.com/user-attachments/assets/9b9f2aa0-3f26-4528-bc31-1da49d443d9f" />
 </p>
 
-### 2.2.2. API Specification
+### 2.2.2. Class Diagram of the Backend
+<p align="center">
+<img width="3840" alt="class_diag_back" src="https://github.com/user-attachments/assets/30ce9aad-8601-4f4e-b0f7-ef69f0b647e4" />
+</p>
+
+## 2.3. Implementation Details
+
+### 2.3.1. API Specification
 
 | Endpoint | Method | Description |
 |----------|--------|-------------|
