@@ -426,3 +426,50 @@ Summarized by 곽민수
   - Discuss and finalize design document organization
   - Improve frontend / figma design
 - Existent Blockers: none
+
+# 2025-10-04 (10:00 - 10:10)
+Summarized by 곽민수
+
+**곽민수**
+- Progress of Yesterday:
+  - Set-up experiments
+- Plan for Today:
+  - (Continue) Set-up experiments
+  - Review demo app to submit for iter1
+- Existent Blockers: none
+
+**김한들**
+- Progress of Yesterday:
+  - Wrote our system architecture on wiki
+- Plan for Today:
+  - Work on class diagrams and method details
+- Existent Blockers: none
+
+**윤수**
+- Progress of Yesterday:
+  - Learned about using flutter/dart
+  - Programming frontend(settings screens) w/ flutter
+- Plan for Today:
+  - Organize the design documents w/ other team members
+  - Draw the class diagram
+  - Programming frontend(settings screens) w/ flutter
+- Existent Blockers: none
+
+**정상현**
+- Progress of Yesterday:
+  - Finished frontend coding
+- Plan for Today:
+  - Improve UX of player part
+  - Discuss about class diagram
+- Existent Blockers: none
+
+**최은우**
+- Progress of Yesterday:
+  - Discuss design document organization
+  - Edit home screen functionality
+  - Merge frontend PRs
+- Plan for Today:
+  - Review class diagram
+  - Fill out frontend criteria of design document
+  - Review demo app to submit for iter1
+- Existent Blockers: none
