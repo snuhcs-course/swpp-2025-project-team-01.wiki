@@ -11,7 +11,8 @@ We divided the system architecture of Re:View into three parts: frontend, backen
 - Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models from NVIDIA, and Kokoro TTS model.
 
 <p align="center">
-<img width="3840" alt="Re_View class diagram _ Mermaid Chart-2025-10-04-155646" src="https://github.com/user-attachments/assets/9b9f2aa0-3f26-4528-bc31-1da49d443d9f" />
+<img width="521" height="391" alt="sys_arch drawio" src="https://github.com/user-attachments/assets/c910af9d-df3a-4aad-b2f3-745d3567f370" />
+</p>
 
 ## 2.2. Class Diagrams and Data Models
 
@@ -24,7 +25,7 @@ We divided the system architecture of Re:View into three parts: frontend, backen
 - Pine-colored classes are to represent features dedicated to TTS audio services.
 
 <p align="center">
-<img width="960" height="714" alt="class_diag_front" src="https://github.com/user-attachments/assets/8a968dde-0622-4c54-bfa6-9b5c7bc0bf94" />
+<img width="3840" alt="Re_View class diagram _ Mermaid Chart-2025-10-04-155646" src="https://github.com/user-attachments/assets/9b9f2aa0-3f26-4528-bc31-1da49d443d9f" />
 </p>
 
 ### 2.2.2. API Specification
