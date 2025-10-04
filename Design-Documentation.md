@@ -34,7 +34,7 @@ We divided the system architecture of Re:View into three parts: frontend, backen
 |----------|--------|-------------|
 | /synchronize | POST | Synchronize lecture materials and generate TTS audio |
 
-** /synchronize **
+**/synchronize**
 
 **Request**
 
