@@ -16,7 +16,7 @@ We divided the system architecture of Re:View into three parts: frontend, backen
 
 ## 2.2. Class Diagrams and Data Models
 
-### 2.2.1. Class Diagram of the Frontend
+### 2.2.1. Frontend
 - Peach-colored classes inherit ChangeNotifier interface.
 - Sky-colored classes inherit StatefulWidget interface.
 - Red-colored classes inherit State interface.
@@ -28,7 +28,7 @@ We divided the system architecture of Re:View into three parts: frontend, backen
 <img width="3840" alt="Re_View class diagram _ Mermaid Chart-2025-10-04-155646" src="https://github.com/user-attachments/assets/9b9f2aa0-3f26-4528-bc31-1da49d443d9f" />
 </p>
 
-### 2.2.2. Class Diagram of the Backend
+### 2.2.2. Backend
 <p align="center">
 <img width="3840" alt="class_diag_back" src="https://github.com/user-attachments/assets/30ce9aad-8601-4f4e-b0f7-ef69f0b647e4" />
 </p>
