@@ -24,5 +24,79 @@ We divided the system architecture of Re:View into three parts: frontend, backen
 
 <img width="960" height="714" alt="class_diag_front" src="https://github.com/user-attachments/assets/8a968dde-0622-4c54-bfa6-9b5c7bc0bf94" />
 
+## API Specification
+
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| /synchronize | POST | Synchronize lecture materials and generate TTS audio |
+
+### /synchronize
+
+**Request**
+
+The request body should contain a list with the following elements:
+
+- `lecture_note` (file, PDF): Lecture note document in PDF format
+- `audio` (file, M4A): Recorded audio file in M4A format
+
+**Request Example**
+
+```
+[
+  {
+    "lecture_note": "lecture.pdf",
+    "audio": "recording.m4a"
+  }
+]
+```
+
+**Response**
+
+The response includes:
+
+- `audio_file` (file): TTS-generated audio file
+- `metadata_json` (object): JSON object containing metadata and timestamps
+
+**Response Structure**
+
+```
+{
+  "metadata": {
+    "total_sentences": 421,
+    "total_duration": 3293.6,
+    "voice": "af_heart",
+    "speed": 1.0,
+    "language_code": "a",
+    "sample_rate": 24000
+  },
+  "timestamps": [
+    {
+      "sentence_id": 1,
+      "text": " Hello, everybody.",
+      "slide_number": 1,
+      "start_time": 0.0,
+      "end_time": 1.95,
+      "duration": 1.95
+    }
+  ]
+}
+```
+
+**Metadata Fields**
+- `total_sentences` (number): Total number of sentences processed
+- `total_duration` (number): Total audio duration in seconds
+- `voice` (string): Voice model used for TTS
+- `speed` (number): Playback speed multiplier
+- `language_code` (string): Language code
+- `sample_rate` (number): Audio sample rate in Hz
+
+**Timestamp Fields**
+- `sentence_id` (number): Sequential identifier assigned to each sentence
+- `text` (string): Transcribed text of the sentence
+- `slide_number` (number): Slide number most associated with the sentence
+- `start_time` (number): Start time in seconds
+- `end_time` (number): End time in seconds
+- `duration` (number): Sentence duration in seconds
+
 # 3. Testing Plan
 TBD
