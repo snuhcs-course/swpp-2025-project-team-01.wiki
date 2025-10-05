@@ -473,3 +473,50 @@ Summarized by 곽민수
   - Fill out frontend criteria of design document
   - Review demo app to submit for iter1
 - Existent Blockers: none
+
+# 2025-10-05 (10:00 - 10:10)
+Summarized by 곽민수
+
+**곽민수**
+- Progress of Yesterday:
+  - (Continue) Set-up experiments
+  - Review demo app to submit for iter1
+- Plan for Today:
+  - Clean-up git branches & Prepare for the submission of iter1 demo
+  - Fill out schedule sheet & Establish the plan for iter2
+- Existent Blockers: none
+
+**김한들**
+- Progress of Yesterday:
+  - Finished all class diagrams
+  - Revised system architecture
+- Plan for Today:
+  - Fill out frontend implementation details
+- Existent Blockers: none
+
+**윤수**
+- Progress of Yesterday:
+  - Organized the frame of the class diagram
+- Plan for Today:
+  - Review the scenario and Record the demo of our app
+  - Check the entire frontend and Memo the parts of improvement
+  - Write the schedule table
+- Existent Blockers: none
+
+**정상현**
+- Progress of Yesterday:
+  - Assisted with class diagram creation
+  - Reviewed areas for improvement about frontend part
+- Plan for Today:
+  - Check demo & design approaches to improve UX
+- Existent Blockers: none
+
+**최은우**
+- Progress of Yesterday:
+  - Reviewed class diagram
+  - Reviewed demo app to submit for iter1
+  - Wrote demo video scenario
+- Plan for Today:
+  - Fill out frontend criteria of design document & review rest
+  - Add logo & captions to the demo video
+- Existent Blockers: none
