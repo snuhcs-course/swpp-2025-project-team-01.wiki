@@ -1,17 +1,17 @@
 # 1. Document Revision History
 |Version|Date of Update|Description of Changes|
 |:---:|:---:|:---:|
-|v1.0.0|2025-XX-XX|Initial Document|
+|v1.0.0|2025-10-05|Initial Document|
 
 # 2. System Design
 
 ## 2.1. System Architecture
 We divided the system architecture of Re:View into three parts: frontend, backend, and external storage.
-- Frontend: We decided to use Flutter for the GUI framework for our Android application Re:View.
+- Frontend: We decided to use Flutter for cross-platform framework of our application Re:View.
 - Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models from NVIDIA, and Kokoro TTS model.
 
 <p align="center">
-<img width="521" height="391" alt="sys_arch drawio" src="https://github.com/user-attachments/assets/c910af9d-df3a-4aad-b2f3-745d3567f370" />
+<img width="406" height="285" alt="System Architecture for Re:View" src="https://github.com/user-attachments/assets/4cbf81fa-bf35-4544-919a-3ea91e4d0217" />
 </p>
 
 ## 2.2. Class Diagrams and Data Models
