@@ -186,4 +186,13 @@ The response includes:
 - `duration` (number): Sentence duration in seconds
 
 # 3. Testing Plan
-TBD
+We will integrate all test-running scripts to our CI pipeline as we finish implementing a compartment, and log the results for each push to `main`.
+
+## 3.1. Unit Tests
+Since we use Flutter as our main framework, we decided to utilize the built-in `flutter_test` library for unit testing. We'll separate the testing scripts by functional compartments, and incorporate them into our CI pipeline.
+
+## 3.2. Integration Tests
+Again, we'll utilize the built-in `integration_test` package of Flutter for integration tests. We will also derive several behavior-driven scenarios for BDD (Behavior-Driven-Design) testing, and run the tests via `flutter_gherkin` package.
+
+## 3.3. Performance Assessment
+We plan to build some relevant metrics and setup a comprehensive pipeline to measure the performance of our AI-powered synchronization. The testing scripts will be written using `pytest` framework.
