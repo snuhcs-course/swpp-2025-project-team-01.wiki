@@ -520,3 +520,143 @@ Summarized by 곽민수
   - Fill out frontend criteria of design document & review rest
   - Add logo & captions to the demo video
 - Existent Blockers: none
+
+# 2025-10-06 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers: 
+
+**김한들**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**윤수**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**정상현**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**최은우**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+# 2025-10-07 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers: 
+
+**김한들**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**윤수**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**정상현**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**최은우**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+# 2025-10-08 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers: 
+
+**김한들**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**윤수**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**정상현**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**최은우**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+# 2025-10-09 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers: 
+
+**김한들**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**윤수**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**정상현**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**최은우**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+# 2025-10-10 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers: 
+
+**김한들**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**윤수**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**정상현**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
+
+**최은우**
+- Progress of Yesterday:
+- Plan for Today:
+- Existent Blockers:
