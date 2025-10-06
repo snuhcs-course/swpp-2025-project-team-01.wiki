@@ -1,3 +1,6 @@
+<details>
+<summary><b>Iter 1</b></summary>
+
 # 2025-09-24 (10:00 - 10:10)
 Summarized by 곽민수
 
@@ -520,6 +523,10 @@ Summarized by 곽민수
   - Fill out frontend criteria of design document & review rest
   - Add logo & captions to the demo video
 - Existent Blockers: none
+</details>
+
+<details>
+<summary><b>Iter 2</b></summary>
 
 # 2025-10-06 (10:00 - 10:10)
 Summarized by 정상현
@@ -950,3 +957,4 @@ Summarized by 정상현
 - Progress of Yesterday:  
 - Plan for Today:  
 - Existent Blockers:  
+</details>
