@@ -526,27 +526,49 @@ Summarized by 정상현
 
 **곽민수**
 - Progress of Yesterday:
+  - Reviewed testing plan, iter1 repo, demo video
 - Plan for Today:
-- Existent Blockers: 
+  - Participate in iter2 kickoff meeting
+  - Algorithm research
+- Existent Blockers: None
 
 **김한들**
 - Progress of Yesterday:
+  - Finalized iteration 1 draft of design document
 - Plan for Today:
-- Existent Blockers:
+  - Participate in kickoff meeting
+- Existent Blockers: None
 
 **윤수**
 - Progress of Yesterday:
+  - Reviewed the scenario and Recorded the demo of our app
+  - Wrote README.md file of first demo
+  - Checked the entire frontend and Memo the parts of improvement
+  - Wrote the schedule table
 - Plan for Today:
-- Existent Blockers:
+  - Read & Understand the entire frontend code
+  - Find & Memo the improvement point of frontend code
+  - Refine the UI design using Figma
+  - Select the colors of dark mode using Figma
+  - Participate in kickoff meeting
+- Existent Blockers: None
 
 **정상현**
 - Progress of Yesterday:
+  - Write API Specification
+  - Review class/backend diagram
 - Plan for Today:
+  - Categorize frontend improvement
+  - Participate in kickoff meeting
 - Existent Blockers:
 
 **최은우**
 - Progress of Yesterday:
+  - Reviewed schedule sheet, demo vid, iter1 submission repo and docs
 - Plan for Today:
+  - Participate in iter2 kickoff meeting
+  - Review dp algorithm in our current slide-matching model
+  - Try running google ars
 - Existent Blockers:
 
 # 2025-10-07 (10:00 - 10:10)
@@ -660,3 +682,271 @@ Summarized by 정상현
 - Progress of Yesterday:
 - Plan for Today:
 - Existent Blockers:
+
+### # 2025-10-11 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**김한들**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**윤수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**정상현**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**최은우**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+---
+
+### # 2025-10-12 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**김한들**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**윤수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**정상현**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**최은우**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+---
+
+### # 2025-10-13 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**김한들**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**윤수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**정상현**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**최은우**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+---
+
+### # 2025-10-14 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**김한들**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**윤수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**정상현**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**최은우**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+---
+
+### # 2025-10-15 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**김한들**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**윤수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**정상현**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**최은우**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+---
+
+### # 2025-10-16 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**김한들**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**윤수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**정상현**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**최은우**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+---
+
+### # 2025-10-17 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**김한들**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**윤수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**정상현**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**최은우**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+---
+
+### # 2025-10-18 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**김한들**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**윤수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**정상현**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**최은우**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+---
+
+### # 2025-10-19 (10:00 - 10:10)
+Summarized by 정상현
+
+**곽민수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**김한들**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**윤수**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**정상현**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
+
+**최은우**  
+- Progress of Yesterday:  
+- Plan for Today:  
+- Existent Blockers:  
