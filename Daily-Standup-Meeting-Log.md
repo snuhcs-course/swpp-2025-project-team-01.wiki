@@ -576,28 +576,44 @@ Summarized by 정상현
 
 **곽민수**
 - Progress of Yesterday:
+  - Participate in iter2 kickoff meeting
+  - Algorithm research
+  - Run large-scale hyperparameter search
 - Plan for Today:
-- Existent Blockers: 
+  - Run large-scale hyperparameter search
+  - Study FastAPI usage
+- Existent Blockers: None
 
 **김한들**
 - Progress of Yesterday:
+  - Participated in the kickoff meeting
 - Plan for Today:
-- Existent Blockers:
+  - Setup linter configurations
+- Existent Blockers: None
 
 **윤수**
 - Progress of Yesterday:
+  - Read & Understood the entire frontend code
+  - Found the improvement point of frontend code
 - Plan for Today:
-- Existent Blockers:
+  - Read & Understand the entire frontend code
+  - Refine & Finalize the frontend feature/settings code
+  - Refine the UI design using Figma
+- Existent Blockers: None
 
 **정상현**
 - Progress of Yesterday:
+  - Ran iter2 kickoff meeting
 - Plan for Today:
-- Existent Blockers:
+  - Setup linter configurations
+- Existent Blockers: None
 
 **최은우**
 - Progress of Yesterday:
+  - Participated in iter2 kickoff meeting
 - Plan for Today:
-- Existent Blockers:
+  - Review dp algorithm for slide-matching
+- Existent Blockers: None
 
 # 2025-10-08 (10:00 - 10:10)
 Summarized by 정상현
