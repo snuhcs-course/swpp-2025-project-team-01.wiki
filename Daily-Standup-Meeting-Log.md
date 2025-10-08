@@ -620,13 +620,20 @@ Summarized by 정상현
 
 **곽민수**
 - Progress of Yesterday:
+  - Improve the benchmark code (x100 faster)
+  - Run large-scale hyperparameter search
+  - Study FastAPI usage
 - Plan for Today:
-- Existent Blockers: 
+  - (Continue) Run large-scale hyperparameter search
+  - Study FastAPI usage
+- Existent Blockers: None
 
 **김한들**
 - Progress of Yesterday:
+  - Setup linter configurations
 - Plan for Today:
-- Existent Blockers:
+  - Nothing to do
+- Existent Blockers: None
 
 **윤수**
 - Progress of Yesterday:
@@ -635,13 +642,19 @@ Summarized by 정상현
 
 **정상현**
 - Progress of Yesterday:
+  - Setup linter configurations
+  - Apply dart format to all files
+  - Modify the player to comply with Flutter linter rules.
 - Plan for Today:
-- Existent Blockers:
+  - Nothing
+- Existent Blockers: None
 
 **최은우**
 - Progress of Yesterday:
+  - None
 - Plan for Today:
-- Existent Blockers:
+  - Look through slide-matching algorithm
+- Existent Blockers: None
 
 # 2025-10-09 (10:00 - 10:10)
 Summarized by 정상현
