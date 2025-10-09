@@ -661,28 +661,43 @@ Summarized by 정상현
 
 **곽민수**
 - Progress of Yesterday:
+  - (Continue) Run large-scale hyperparameter search
+  - Study FastAPI usage
 - Plan for Today:
-- Existent Blockers: 
+  - (Continue) Run large-scale hyperparameter search
+  - Study FastAPI usage
+- Existent Blockers: None
 
 **김한들**
 - Progress of Yesterday:
+  - Nothing
 - Plan for Today:
-- Existent Blockers:
+  - Review the changes in frontend to see if anything needs to be documented in Wiki
+- Existent Blockers: None
 
 **윤수**
 - Progress of Yesterday:
+  - Read & Understand the entire frontend code
+  - Refine & Finalize the frontend feature/settings code
 - Plan for Today:
-- Existent Blockers:
+  - Read & Understand the entire frontend code
+  - Refine & Finalize the frontend feature/settings code
+- Existent Blockers: None
 
 **정상현**
 - Progress of Yesterday:
+  - None
 - Plan for Today:
-- Existent Blockers:
+  - Add subtitle in player
+  - Fix autoscrolling error
+- Existent Blockers: None
 
 **최은우**
 - Progress of Yesterday:
+  - Edited frontend /home, /search, /shared etc to meet linter requirements
 - Plan for Today:
-- Existent Blockers:
+  - Continue to review dp algorithm for slide-matching
+- Existent Blockers: None
 
 # 2025-10-10 (10:00 - 10:10)
 Summarized by 정상현
