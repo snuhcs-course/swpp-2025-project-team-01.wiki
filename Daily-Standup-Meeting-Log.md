@@ -704,28 +704,43 @@ Summarized by 정상현
 
 **곽민수**
 - Progress of Yesterday:
+  - (Continue) Run large-scale hyperparameter search
+  - Study FastAPI usage
 - Plan for Today:
-- Existent Blockers: 
+  - (Continue) Run large-scale hyperparameter search
+  - Improve matching algorithms
+  - Improve benchmark code (to use PyTorch in DP)
+- Existent Blockers: None
 
 **김한들**
 - Progress of Yesterday:
+  - Looked through the frontend code to prepare documentations
 - Plan for Today:
-- Existent Blockers:
+  - Prepare drafts for new documentation
+- Existent Blockers: None
 
 **윤수**
 - Progress of Yesterday:
+  - Read & Understood the entire frontend code
+  - Refined the frontend feature/settings code
 - Plan for Today:
-- Existent Blockers:
+  - Read & Understand the entire frontend code
+  - Refine & Finalize the frontend feature/settings code
+- Existent Blockers: None
 
 **정상현**
 - Progress of Yesterday:
+  - Found the reason that occur autoscrolling error
 - Plan for Today:
-- Existent Blockers:
+  - Refactor & Finalize frontend player
+- Existent Blockers: None
 
 **최은우**
 - Progress of Yesterday:
+  - Edited home screen frontend functionality
 - Plan for Today:
-- Existent Blockers:
+  - Finish patching frontend home, search, shared files
+- Existent Blockers: None
 
 # 2025-10-11 (10:00 - 10:10)
 Summarized by 정상현
