@@ -637,7 +637,10 @@ Summarized by 정상현
 
 **윤수**
 - Progress of Yesterday:
+  - None
 - Plan for Today:
+  - Read & Understand the entire frontend code
+  - Refine & Finalize the frontend feature/settings code
 - Existent Blockers:
 
 **정상현**
@@ -747,28 +750,47 @@ Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
+  - (Continue) Run large-scale hyperparameter search
+  - Improve matching algorithms
+  - Improve benchmark code (to use PyTorch in DP)
+  - Implement backend API
 - Plan for Today:  
-- Existent Blockers:  
+  - Continue) Run large-scale hyperparameter search
+  - Implement backend API
+- Existent Blockers: None
 
 **김한들**  
 - Progress of Yesterday:  
+  - Prepare document drafts to reflect changes
 - Plan for Today:  
-- Existent Blockers:  
+  - Continue on document drafts
+  - Start implementing backend-frontend connection compartment
+- Existent Blockers: None
 
 **윤수**  
 - Progress of Yesterday:  
+  - Read & Understood the entire frontend code
+  - Refined & Finalized the frontend feature/settings code
 - Plan for Today:  
-- Existent Blockers:  
+  - Participate in team meeting
+  - Arrange tasks
+- Existent Blockers: None
 
 **정상현**  
 - Progress of Yesterday:  
+  - Refactor & Finalize frontend player
 - Plan for Today:  
-- Existent Blockers:  
+  - Run team meeting
+  - Consider improvement frontend UI/UX
+- Existent Blockers: None
 
 **최은우**  
 - Progress of Yesterday:  
+  - Patched up all frontend bugs / necessary features for /home, /search, /shared
 - Plan for Today:  
-- Existent Blockers:  
+  - Participate in follow-up team meeting
+  - Provide feedback on merged frontend functionality / design
+- Existent Blockers: None
 
 ---
 
