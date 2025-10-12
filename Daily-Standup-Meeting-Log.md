@@ -799,28 +799,41 @@ Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
+  - (Continue) Run large-scale hyperparameter search
+  - Implemented backend API
 - Plan for Today:  
-- Existent Blockers:  
+  - (Continue) Run large-scale hyperparameter search
+- Existent Blockers: None
 
 **김한들**  
 - Progress of Yesterday:  
+  - Started & derived outline for backend - frontend connection
 - Plan for Today:  
-- Existent Blockers:  
+  - continue implementing the connection
+- Existent Blockers: None
 
 **윤수**  
 - Progress of Yesterday:  
+  - Participated in team meeting
+  - Arranged tasks
 - Plan for Today:  
-- Existent Blockers:  
+  - Fix warnings in frontend settings codes
+- Existent Blockers: None
 
 **정상현**  
 - Progress of Yesterday:  
+  - Ran team meeting
+  - Suggested improvement frontend UI/UX
 - Plan for Today:  
-- Existent Blockers:  
+  - Collect feedback about frontend
+- Existent Blockers: None
 
 **최은우**  
 - Progress of Yesterday:  
+  - Reviewed & left comments on frontend ui
 - Plan for Today:  
-- Existent Blockers:  
+  - Decide dark color scheme / tag color theme
+- Existent Blockers: None
 
 ---
 
