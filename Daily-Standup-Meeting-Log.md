@@ -842,28 +842,38 @@ Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
+  - (Continue) Run large-scale hyperparameter search
 - Plan for Today:  
-- Existent Blockers:  
+  - (Continue) Run large-scale hyperparameter search
+- Existent Blockers: None
 
 **김한들**  
 - Progress of Yesterday:  
+  - Implemented basic workflow of lecture fetch
 - Plan for Today:  
-- Existent Blockers:  
+  - Continue the implementation
+- Existent Blockers: None
 
 **윤수**  
 - Progress of Yesterday:  
+  - Nothing
 - Plan for Today:  
-- Existent Blockers:  
+  - Fix warnings in frontend settings codes
+- Existent Blockers: None
 
 **정상현**  
 - Progress of Yesterday:  
+  - Collected feedback about frontend
 - Plan for Today:  
-- Existent Blockers:  
+  - None
+- Existent Blockers: None
 
 **최은우**  
 - Progress of Yesterday:  
+  - Decided color schemes for tag / dark mode
 - Plan for Today:  
-- Existent Blockers:  
+  - Look up ideas to improve slide-matching algorithm
+- Existent Blockers: None
 
 ---
 
