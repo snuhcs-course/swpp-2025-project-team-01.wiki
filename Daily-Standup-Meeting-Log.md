@@ -952,6 +952,7 @@ Summarized by 정상현
 **정상현**  
 - Progress of Yesterday: 
   - (Cont'd) Set GCD for backend
+  - Reviewed backend code
 - Plan for Today:  
   - (Cont'd) Set GCD for backend
 - Existent Blockers: None
