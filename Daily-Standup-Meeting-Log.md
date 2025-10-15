@@ -926,28 +926,44 @@ Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
+  - (Continue) Run large-scale hyperparameter search
+  - Improve backend logic (response method)
+  - Implement backend API
 - Plan for Today:  
-- Existent Blockers:  
+  - (Continue) Run large-scale hyperparameter search
+  - Improve backend logic
+- Existent Blockers: None
 
 **김한들**  
 - Progress of Yesterday:  
+  - Implemented file parsers
 - Plan for Today:  
-- Existent Blockers:  
+  - Implement HTTP request handler functions
+- Existent Blockers: None
 
 **윤수**  
 - Progress of Yesterday:  
+  - Fixed warnings in frontend settings codes
 - Plan for Today:  
-- Existent Blockers:  
+  - Refactor frontend settings codes
+  - Modify the audio file uploading system of lecture form screen
+- Existent Blockers: None
 
 **정상현**  
-- Progress of Yesterday:  
+- Progress of Yesterday: 
+  - (Cont'd) Set GCD for backend
 - Plan for Today:  
-- Existent Blockers:  
+  - (Cont'd) Set GCD for backend
+- Existent Blockers: None
 
 **최은우**  
 - Progress of Yesterday:  
+  - Studied how to run tests in Flutter environment
+  - (Cont'd) Think of ways to improve modularity of frontend code
 - Plan for Today:  
-- Existent Blockers:  
+  - (Cont'd) Think of ways to improve modularity of frontend code
+  - Fill out TA meeting template for this week
+- Existent Blockers: None
 
 ---
 
