@@ -2,6 +2,7 @@
 |Version|Date of Update|Description of Changes|
 |:---:|:---:|:---:|
 |v1.0.0|2025-10-05|Initial Document|
+|v1.1.0|2025-10-16|Update API specifications|
 
 # 2. System Design
 
