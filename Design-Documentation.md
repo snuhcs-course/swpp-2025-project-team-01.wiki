@@ -33,91 +33,14 @@ We divided the system architecture of Re:View into three parts: frontend, backen
 <img width="3840" alt="class_diag_back" src="https://github.com/user-attachments/assets/30ce9aad-8601-4f4e-b0f7-ef69f0b647e4" />
 </p>
 
-## 2.3. Implementation Details
-
-### 2.3.1. Frontend
-*Note that we have omitted the descriptions and specifications for some private methods or converter methods that correspond to minor implementation details.*
-
-**Repo Class**
-
-| Method | Parameters | Return Type | Description |
-|:---:|:---:|:---:|:---:|
-| `init()` |  | `Future<void>` | Initialize the singleton class `Repo` by setting up directories, loading seed files, and preloading subjects, tags, and lectures. |
-| `ensureReady()` |  | `Future<void>` | Placeholder for initialization at app startup (intended to call `init()`). |
-| `getSubjects()` | `favoritesOnly`: `bool`, `filterTagIds`: `List<String>` | `List<Subject>` | Get the subjects that have all tags in `filterTagIds`; optionally limit to favorites. |
-| `getTags()` |  | `List<Tag>` | Get all existing tags sorted by name (numeric > Korean > English). |
-| `compareTagNames()` | `a`: `String`, `b`: `String` | `int` | Compare two tag names for sorting by type (digit, Korean, English) and lexicographical order. |
-| `lecturesBySubject()` | `subjectId`: `String` | `List<Lecture>` | Get all lectures of specified `subjectId`, using cached data or placeholders. |
-| `getLecture()` | `lectureId`: `String` | `Lecture?` | Get the lecture corresponding to `lectureId` from cache. |
-| `preloadLectures()` | `lectureIds`: `List<String>` | `Future<void>` | Load lecture metadata for the given IDs and cache them. |
-| `toggleSubjectFavorite()` | `id`: `String` | `Future<void>` | Toggle the `favorite` status of a subject and save the updated list. |
-| `saveTags()` | `tags`: `List<Tag>` | `Future<void>` | Save the given list of tags to persistent storage (`tags.json`). |
-| `saveTagTheme()` | `themeName`: `String` | `Future<void>` | Save the current tag color theme in local preferences. |
-| `getTagTheme()` |  | `String` | Return the current tag color theme name. |
-| `deleteSubject()` | `subjectId`: `String` | `Future<void>` | Delete a subject from memory and persist the change. |
-| `updateSubjectLectures()` | `subjectId`: `String`, `lectureIds`: `List<String>` | `Future<void>` | Update the lecture list of a specific subject. |
-| `updateSubjectTags()` | `subjectId`: `String`, `tagIds`: `List<String>` | `Future<void>` | Update the tag list associated with a specific subject. |
-| `deleteLecture()` | `subjectId`: `String`, `lectureId`: `String` | `Future<void>` | Delete a lecture both from the subject’s lecture list and cached lectures. |
-| `createSubject()` | `title`: `String`, `tagIds`: `List<String>` | `Future<void>` | Create a new subject with the given title and tags, assign a unique ID, and save. |
-| `updateLecture()` | `lectureId`: `String`, `weekLabel`: `String?`, `title`: `String?` | `Future<void>` | Update the lecture’s metadata (e.g., title or week label) and notify listeners. |
-| `refresh()` |  | `void` | Force a refresh by notifying listeners manually (useful for UI updates). |
-
-**ThemeManager Class**
-
-| Method | Parameters | Return Type | Description |
-|:---:|:---:|:---:|:---:|
-| `loadThemeMode()` |  | `Future<void>` | Load the saved theme mode from shared preferences and update the current theme accordingly. |
-| `setThemeMode()` | `mode`: `String` | `Future<void>` | Change the current theme mode to the given value and save it in shared preferences. |
-
-**AccessibilityService Class**
-
-| Method | Parameters | Return Type | Description |
-|:---:|:---:|:---:|:---:|
-| `initialize()` |  | `Future<void>` | Load saved accessibility preferences (contrast, motion, captions) at app startup and mark the service as initialized. |
-| `setHighContrast()` | `value`: `bool` | `Future<void>` | Change the high-contrast setting, save it to shared preferences, and notify listeners. |
-| `setReduceMotion()` | `value`: `bool` | `Future<void>` | Change the reduce-motion setting, save it to shared preferences, and notify listeners. |
-| `setEmphasizeCaptions()` | `value`: `bool` | `Future<void>` | Change the emphasize-captions setting, save it to shared preferences, and notify listeners. |
-| `getAnimationDuration()` | `defaultDuration`: `Duration` | `Duration` | Return either the given duration or `Duration.zero` when reduce-motion mode is enabled. |
-| `getAnimationCurve()` | `defaultCurve`: `Curve` | `Curve` | Return either the given curve or `Curves.linear` when reduce-motion mode is enabled. |
-
-**LanguageService Class**
-
-| Method | Parameters | Return Type | Description |
-|:---:|:---:|:---:|:---:|
-| `initialize()` |  | `Future<void>` | Load the saved language from shared preferences at app startup and set the current locale. |
-| `getLanguage()` |  | `Future<String>` | *(Static)* Retrieve the saved language code from shared preferences (for backward compatibility). |
-| `setLanguage()` | `language`: `String` | `Future<void>` | Save the selected language to shared preferences, update the current locale, and notify listeners. |
-| `setLanguageStatic()` | `language`: `String` | `Future<void>` | *(Static)* Backward-compatible static method that delegates to `setLanguage()`. |
-
-**PlayerScreenState Class**
-
-| Method | Parameters | Return Type | Description |
-|:---:|:---:|:---:|:---:|
-| `_loadLectureData()` |  | `Future<void>` | Load all lecture-related data, including metadata (`meta.json`), transcript (`transcript.json`), and PDF slides. Initializes the PDF controller, audio playback, and sets up the initial UI state for playback. |
-| `_setupAudioListeners()` |  | `void` | Set up listeners for audio playback position and state. Updates the current playback time, sentence index, and play/pause state dynamically as audio progresses. |
-| `_updateCurrentSentence()` |  | `void` | Update the currently active transcript sentence based on playback position. Automatically changes the highlighted sentence, synchronizes the slide view if needed, and triggers smooth auto-scrolling when not manually scrolling. |
-| `_scrollToCurrentSentence()` |  | `Future<void>` | Smoothly scroll the transcript panel to bring the current sentence into view. Uses `GlobalKey` and viewport metrics to center the sentence vertically with animation. |
-| `_seekToSentence()` | `index`: `int` | `void` | Jump the audio playback to the timestamp of the sentence at the given index. Used when the user taps a transcript line. |
-| `_seekToSlide()` | `slideNumber`: `int` | `void` | Seek the audio playback to the timestamp of the first transcript sentence corresponding to the given slide number. |
-| `_renderPdfPage()` | `pageNumber`: `int` | `Future<Uint8List>` | Render a specific PDF page to a byte array (`Uint8List`) for use in thumbnail previews or page snapshots. *(Assumed behavior based on typical `pdfx` usage — not directly visible in the file.)* |
-
-**AudioService Class**
-| Method | Parameters | Return Type | Description |
-|:---:|:---:|:---:|:---:|
-| `loadAudio()` | `assetPath`: `String` | `Future<void>` | Load an audio file from the specified asset path, set its volume, and prepare the player for playback. |
-| `play()` |  | `Future<void>` | Start audio playback. If the player is stopped or completed, it reloads the current asset; if paused, it resumes playback. |
-| `pause()` |  | `Future<void>` | Pause the currently playing audio without resetting the playback position. |
-| `seek()` | `position`: `Duration` | `Future<void>` | Seek the audio playback to the specified position. |
-| `getCurrentPosition()` |  | `Future<Duration?>` | Retrieve the current playback position of the audio, or `null` if unavailable. |
-| `dispose()` |  | `void` | Release player resources and close internal stream controllers for position and state updates. |
-
-### 2.3.2. Backend - API Specifications
+## 2.3. API Specifications
 
 | Endpoint | Method | Description |
 |----------|--------|-------------|
-| /synchronize | POST | Synchronize lecture materials and generate TTS audio |
+| /api/synchronize/stream | POST | Request lecture synchronization and receive real-time progress updates via Server-Sent Events (SSE) |
+| /api/synchronize/download/{job_id} | GET | Download the generated lecture materials and TTS audio |
 
-**/synchronize**
+### /api/synchronize/stream
 
 **Request**
 
@@ -139,12 +62,75 @@ The request body should contain a list with the following elements:
 
 **Response**
 
-The response includes:
+Server-Sent Events (SSE) stream with JSON data.
 
-- `audio_file` (file): TTS-generated audio file
+**Event Types:**
+
+1. **`progress`** - Periodic progress updates
+   ```json
+   {
+     "job_id": "550e8400-e29b-41d4-a716-446655440000",
+     "status": "processing_asr",
+     "progress": 25.5,
+     "message": "ASR: Transcribing audio..."
+   }
+   ```
+
+2. **`complete`** - Job completed successfully
+   ```json
+   {
+     "job_id": "550e8400-e29b-41d4-a716-446655440000",
+     "status": "completed",
+     "progress": 100.0,
+     "message": "Processing completed successfully!"
+   }
+   ```
+
+3. **`error`** - Job failed
+   ```json
+   {
+     "job_id": "550e8400-e29b-41d4-a716-446655440000",
+     "status": "failed",
+     "error": "Error message here",
+     "message": "Processing failed: ..."
+   }
+   ```
+
+**Status Values:**
+- `pending` - Job created, waiting to start
+- `uploading` - Files uploaded, waiting for processing
+- `processing_asr` - ASR (speech-to-text) in progress (10-40%)
+- `processing_matching` - Slide matching in progress (40-70%)
+- `processing_tts` - TTS (text-to-speech) generation in progress (70-95%)
+- `creating_output` - Creating final output ZIP file (95-100%)
+- `completed` - Job completed successfully
+- `failed` - Job failed with error
+
+**Progress Range:** 0.0 to 100.0
+
+### /api/synchronize/download/{job_id}
+
+**Response**
+
+The response should be a zip file that includes:
+
+- `audio_file` (file): TTS-generated audio file (OPUS)
 - `metadata_json` (object): JSON object containing metadata and timestamps
 
-**Response Structure**
+**Status Codes**
+
+- `200` - Success (file download)
+- `404` - Job not found
+- `400` - Job not completed yet or failed
+- `500` - Output file not found
+
+**Important Notes**
+
+- **One-time download**: The file is automatically deleted after successful download.
+- **Retention period**: Non-downloaded files are kept for 30 minutes after completion.
+- After download, the job is removed from the system.
+
+**Metadata structure**
 
 ```
 {
