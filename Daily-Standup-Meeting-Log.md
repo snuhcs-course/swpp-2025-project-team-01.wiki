@@ -973,28 +973,45 @@ Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
+  - (Continue) Run large-scale hyperparameter search
+  - Improve backend logic
 - Plan for Today:  
-- Existent Blockers:  
+  - Algorithm research
+  - Improve ai-inference algorithm
+- Existent Blockers: None
 
 **김한들**  
 - Progress of Yesterday:  
+  - Implemented SSE stream & lecture downloading and unzipping
 - Plan for Today:  
-- Existent Blockers:  
+  - Implement audio concatenation for cases with multiple audios
+  - Implement datapath from generated lecture to main screen
+- Existent Blockers: None
 
 **윤수**  
 - Progress of Yesterday:  
+  - Refactored frontend settings codes
 - Plan for Today:  
-- Existent Blockers:  
+  - (Cont'd) Refactor frontend settings codes
+  - Refine UI design (Figma)
+- Existent Blockers: None
 
 **정상현**  
-- Progress of Yesterday:  
+- Progress of Yesterday: 
+  - (Cont'd) Set GCD for backend 
 - Plan for Today:  
-- Existent Blockers:  
+  - (Cont'd) Set GCD for backend
+  - Refactor frontend player
+- Existent Blockers: None
 
 **최은우**  
 - Progress of Yesterday:  
+  - (Cont'd) Think of ways to improve modularity of frontend code
+  - Collected development status from teammates to fill TA Meeting Slide Templates
 - Plan for Today:  
-- Existent Blockers:  
+  - Finished TA Meeting Slide Template
+  - (Cont'd) Think of ways to improve modularity of frontend code
+- Existent Blockers: None
 
 ---
 
