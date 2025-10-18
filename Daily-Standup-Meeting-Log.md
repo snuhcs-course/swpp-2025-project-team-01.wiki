@@ -1020,28 +1020,41 @@ Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
+  - Algorithm research
+  - Improve ai-inference algorithm
 - Plan for Today:  
-- Existent Blockers:  
+  - Algorithm research
+  - Improve ai-inference algorithm
+- Existent Blockers: None
 
 **김한들**  
 - Progress of Yesterday:  
+  - Fixed deprecated warnings
 - Plan for Today:  
-- Existent Blockers:  
+  - Finish implementing lecture fetch
+- Existent Blockers: None
 
 **윤수**  
 - Progress of Yesterday:  
+  - Refactored the entire frontend codes
 - Plan for Today:  
-- Existent Blockers:  
+  - (Cont'd) Refactor the entire frontend codes
+- Existent Blockers: None
 
 **정상현**  
 - Progress of Yesterday:  
+  - (Cont'd) Set GCD for backend
 - Plan for Today:  
-- Existent Blockers:  
+  - Review entire of frontend code
+- Existent Blockers: None
 
 **최은우**  
 - Progress of Yesterday:  
+  - Finished TA meeting presentation slides
 - Plan for Today:  
-- Existent Blockers:  
+  - Refactor frontend code
+  - Refine frontend design
+- Existent Blockers: None
 
 ---
 
@@ -1050,28 +1063,46 @@ Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
+  - Algorithm research
+  - Improve ai-inference algorithm
 - Plan for Today:  
-- Existent Blockers:  
+  - Discuss on test plans
+  - Prepare for iteration2 demo
+- Existent Blockers: None
 
 **김한들**  
 - Progress of Yesterday:  
+  - Finished implementing lecture fetch
 - Plan for Today:  
-- Existent Blockers:  
+  - Discuss on test plans
+  - Revise design document
+- Existent Blockers: None
 
 **윤수**  
 - Progress of Yesterday:  
+  - (Cont'd) Refactor the entire frontend codes
+  - Integrated the frontend databases to Hive
 - Plan for Today:  
-- Existent Blockers:  
+  - Write the draft of class diagram for iteration2
+  - Reflect all modification of frontend to Figma
+- Existent Blockers: None
 
 **정상현**  
 - Progress of Yesterday:  
+  - Reviewed entire of frontend code
 - Plan for Today:  
-- Existent Blockers:  
+  - Run communication code from android to GCP
+  - Prepare iter2 submission
+- Existent Blockers: None
 
 **최은우**  
 - Progress of Yesterday:  
+  - None (related works were unfinished)
 - Plan for Today:  
-- Existent Blockers:  
+  - Refactor frontend code
+  - Refine frontend UI Design
+  - Prepare iter2 submission
+- Existent Blockers: None
 
 ---
 
