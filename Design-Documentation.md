@@ -3,6 +3,7 @@
 |:---:|:---:|:---:|
 |v1.0.0|2025-10-05|Initial Document|
 |v1.1.0|2025-10-16|Update API specifications|
+|v1.2.0|2025-10-18|Update Class diagram according to modification of data model architectures|
 
 # 2. System Design
 
@@ -26,7 +27,7 @@ We divided the system architecture of Re:View into three parts: frontend, backen
 - Pine-colored classes are to represent features dedicated to TTS audio services.
 
 <p align="center">
-<img width="3840" alt="Re_View class diagram _ Mermaid Chart-2025-10-04-155646" src="https://github.com/user-attachments/assets/9b9f2aa0-3f26-4528-bc31-1da49d443d9f" />
+<img width="5806" alt="Re_View class diagram-2025-10-18-143906" src="https://github.com/user-attachments/assets/1237b568-aa92-4850-bc8c-e196f421648b" />
 </p>
 
 ### 2.2.2. Backend
