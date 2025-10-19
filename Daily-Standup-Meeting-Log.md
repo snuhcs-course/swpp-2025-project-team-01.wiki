@@ -1111,25 +1111,43 @@ Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
+  - Discuss on test plans
+  - Prepare for iteration2 demo
 - Plan for Today:  
-- Existent Blockers:  
+  - Finalize the working demo of iteration 2
+- Existent Blockers: None
 
 **김한들**  
 - Progress of Yesterday:  
+  - Edited design document
 - Plan for Today:  
-- Existent Blockers:  
+  - Finalize the working demo of iteration 2
+  - Revise requirements & specifications document
+- Existent Blockers: None
 
 **윤수**  
 - Progress of Yesterday:  
+  - Wrote the draft of class diagram for iteration2
+  - Reflected all modification of frontend to Figma
 - Plan for Today:  
-- Existent Blockers:  
+  - Make plan for iteration3
+  - Fix small bugs in frontend
+- Existent Blockers: None
 
 **정상현**  
 - Progress of Yesterday:  
+  - Fixed fetch part
+  - Fixed player part
 - Plan for Today:  
+  - Make plan for iteration3
+  - (Con'd)Fixed player part
+  - Submit iter2 submission
 - Existent Blockers:  
 
 **최은우**  
-- Progress of Yesterday:  
+- Progress of Yesterday: 
+  - Refactor / fix bugs in frontend code
 - Plan for Today:  
-- Existent Blockers:  
+  - Make plans for iteration3
+  - Review iter2 submission 
+- Existent Blockers: None
