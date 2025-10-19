@@ -2,6 +2,7 @@
 |Version|Date of Update|Description of Changes|
 |:---:|:---:|:---:|
 |v1.0.0|2025-10-02|Initial Document|
+|v1.1.0|2025-10-19|Update user stories & UI wireframe|
 
 # 2. Project Abstract
 Currently, students who wish to use lecture recordings for later review suffer from background noise, poor audio quality, or the blending of digressions with core lecture contents. These issues become even more significant for students with language barriers, disabilities, or difficulties keeping up with fast-paced content. In addition, lecturers also face diverse problems when having to deliver online lectures produced from screen recordings. To address these challenges, we present Re:View, a mobile application that takes in raw lecture recordings and lecture slides to refine them into structured, accessible study materials. By combining audio cleanup, accurate transcription, and alignment with lecture slides, our program turns scattered contents into a clear, reusable and comprehensive lecture resource presented in a video-like format. Re:View also provides refined lecture transcripts along with automatic annotations for those with disabilities. To summarize, Re:View is a seamless review tool that makes learning easier, more efficient, and more inclusive for everyone involved in education, regardless of their role.
@@ -199,11 +200,23 @@ We have explored several note-taking helper applications and audio transcription
 
 **High contrast mode**
 
-TBD
+- User Story
+  - As a user with bad eyesight, I want the text to be high-contrasted with respect to the background, so that the text to be more clearly visible.
+
+- User Acceptance Criteria
+  - Given: The user is at the accessibility features screen of settings section.
+  - When: The user enables high contrast mode by tapping at the switch.
+  - Then: The contrast between the background and the text becomes higher, so that the text is better visible.
 
 **Diminish animation & motion effects**
 
-TBD
+- User Story
+  - As a user who is sensitive to motion or prefers faster transitions, I want to diminish visual effects, so that I can navigate the app without distracting, excessive, or uncomfortable motion effects.
+
+- User Acceptance Criteria
+  - Given: The user is at the accessibility features screen of settings section.
+  - When: The user enables reduced motion mode by tapping at the switch.
+  - Then: Screen transitions become faster as transition animations are disabled.
 
 **Emphasize subtitles**
 
@@ -265,6 +278,7 @@ TBD
 |Target Devices|Mobile phones with Android (Tablets as well, if time permits)|
 
 # 7. User Interface (UI) Requirements
-![Final UI](https://github.com/user-attachments/assets/b8181e3a-1655-416d-9649-c26f96bf2207)
+<img width="7316" alt="Final UI" src="https://github.com/user-attachments/assets/2559c2e5-4d62-492c-9f71-8881a2a4d844" />
+
 
 
