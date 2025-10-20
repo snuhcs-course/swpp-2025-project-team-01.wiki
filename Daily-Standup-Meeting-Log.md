@@ -1153,6 +1153,7 @@ Summarized by 정상현
 - Existent Blockers: None
 
 
+# 2025-10-20 (10:00 - 10:10)
 Summarized by 최은우
 
 **곽민수**
