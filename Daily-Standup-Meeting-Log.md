@@ -1151,3 +1151,45 @@ Summarized by 정상현
   - Make plans for iteration3
   - Review iter2 submission 
 - Existent Blockers: None
+
+
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Finalize the working demo of iteration 2
+- Plans for today:
+  - Participate in iter3 kickoff meeting
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Merge all branches and make iteration 2 submissions
+  - Update requirements & specifications document
+- Plans for today:
+  - Participate in iter3 kickoff meeting
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Fix small bugs in frontend (subjects creating dialog)
+- Plans for today:
+  - Participate in iter3 kickoff meeting
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Fixed player
+  - Recorded demo
+- Plans for today:
+  - Participate in iter3 kickoff meeting
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Reviewed iter2 submission file
+  - Collected and refined task list for iter3
+- Plans for today:
+  - Allocate iter3 tasks to members, with their exam schedules in mind
+  - Participate in iter3 kickoff meeting
+- Existent blockers: None
