@@ -1153,6 +1153,7 @@ Summarized by 정상현
 - Existent Blockers: None
 
 
+
 # 2025-10-20 (10:00 - 10:10)
 Summarized by 최은우
 
@@ -1193,4 +1194,45 @@ Summarized by 최은우
 - Plans for today:
   - Allocate iter3 tasks to members, with their exam schedules in mind
   - Participate in iter3 kickoff meeting
+- Existent blockers: None
+
+
+
+# 2025-10-21 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Participated in iter3 kickoff meeting
+- Plans for today:
+  - Review & Implement backend testing logic
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Participated in iter3 kickoff meeting
+- Plans for today:
+  - List up integration test scenarios
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Participated in iter3 kickoff meeting
+- Plans for today:
+  - List up Unit Test in frontend settings, subjects editing, tags editing
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Participated in iter3 kickoff meeting
+- Plans for today:
+  - List up Unit Test about player frontend
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Participated in iter3 kickoff meeting
+  - Allocated iter3 tasks to members, and confirmed schedule
+- Plans for today:
+  - List up Unit Test for home, search screen
 - Existent blockers: None
