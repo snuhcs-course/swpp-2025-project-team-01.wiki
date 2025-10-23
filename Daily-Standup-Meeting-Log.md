@@ -1277,3 +1277,48 @@ Summarized by 최은우
   - Refactor Home Screen (hive logic patch)
   - Implement Unit Test for search screen
 - Existent blockers: None
+
+
+# 2025-10-23 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Review & Implement backend testing logic
+- Plans for today:
+  - Implement CI test coverage
+  - Implement CI gpu server
+  - Implement GCP batch processing
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - implemented some of unit tests for lecture fetching
+- Plans for today:
+  - continue implementing tests
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Started implementing Unit Test codes in frontend settings, subjects editing, tags editing
+- Plans for today:
+  - Implement Unit Test codes in frontend settings, subjects editing, tags editing
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Implemented unit test about player
+  - Refactored & modularized player code
+  - Decresed cache & audio play delay
+- Plans for today:
+  - (Cont’d) Implement unit test
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Refactored Home Screen (hive logic patch)
+  - Implement Unit Test for search screen
+- Plans for today:
+  - Implement Unit Test for home screen
+  - Prepare TA Meeting Presentation Materials
+- Existent blockers: None
