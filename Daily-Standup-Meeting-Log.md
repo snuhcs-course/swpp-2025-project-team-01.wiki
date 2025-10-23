@@ -1236,3 +1236,44 @@ Summarized by 최은우
 - Plans for today:
   - List up Unit Test for home, search screen
 - Existent blockers: None
+
+
+# 2025-10-22 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Review & Implement backend testing logic
+- Plans for today:
+  - (Continute) Review & Implement backend testing logic
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - List the integration tests
+- Plans for today:
+  - Start implementing the tests
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Listed up Unit Test in frontend settings, subjects editing, tags editing
+- Plans for today:
+  - Start implementing Unit Test codes in frontend settings, subjects editing, tags editing
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Made a test list for player
+- Plans for today:
+  - Review unit test list
+  - Refactor player
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Listed Unit Test for home, search screen
+- Plans for today:
+  - Refactor Home Screen (hive logic patch)
+  - Implement Unit Test for search screen
+- Existent blockers: None
