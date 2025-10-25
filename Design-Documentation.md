@@ -8,7 +8,7 @@
 # 2. System Design
 
 ## 2.1. System Architecture
-We divided the system architecture of Re:View into three parts: frontend, backend, and external storage.
+We divided the system architecture of Re:View into two parts, frontend and backend.
 - Frontend: We decided to use Flutter for cross-platform framework of our application Re:View.
 - Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models from NVIDIA, and Kokoro TTS model.
 
