@@ -3,17 +3,18 @@
 |:---:|:---:|:---:|
 |v1.0.0|2025-10-05|Initial Document|
 |v1.1.0|2025-10-16|Update API specifications|
-|v1.2.0|2025-10-18|Update Class diagram according to modification of data model architectures|
+|v1.2.0|2025-10-18|Update class diagram according to modification of data model architectures|
+|v1.2.1|2025-10-26|Update system architecture according to modification in inference pipeline|
 
 # 2. System Design
 
 ## 2.1. System Architecture
 We divided the system architecture of Re:View into two parts, frontend and backend.
 - Frontend: We decided to use Flutter for cross-platform framework of our application Re:View.
-- Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models from NVIDIA, and Kokoro TTS model.
+- Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models from NVIDIA, Hunyuan-7B, and Kokoro TTS model.
 
 <p align="center">
-<img width="406" height="285" alt="System Architecture for Re:View" src="https://github.com/user-attachments/assets/4cbf81fa-bf35-4544-919a-3ea91e4d0217" />
+<img width="498" height="352" alt="image" src="https://github.com/user-attachments/assets/1f7c5b3d-8d13-429a-8b50-6adfd89710b8" />
 </p>
 
 ## 2.2. Class Diagrams and Data Models
