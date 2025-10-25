@@ -20,12 +20,6 @@ We divided the system architecture of Re:View into two parts, frontend and backe
 ## 2.2. Class Diagrams and Data Models
 
 ### 2.2.1. Frontend
-- Peach-colored classes inherit ChangeNotifier interface.
-- Sky-colored classes inherit StatefulWidget interface.
-- Red-colored classes inherit State interface.
-- Aqua-colored classes are the fundamental data models.
-- Grey-colored classes are the player data models.
-- Pine-colored classes are to represent features dedicated to TTS audio services.
 
 <p align="center">
 <img width="5806" alt="Re_View class diagram-2025-10-18-143906" src="https://github.com/user-attachments/assets/1237b568-aa92-4850-bc8c-e196f421648b" />
