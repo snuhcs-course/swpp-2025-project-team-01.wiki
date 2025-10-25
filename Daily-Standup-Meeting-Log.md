@@ -1322,3 +1322,49 @@ Summarized by 최은우
   - Implement Unit Test for home screen
   - Prepare TA Meeting Presentation Materials
 - Existent blockers: None
+
+
+# 2025-10-24 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Implement translation logic (vllm, Hunyuan-7B)
+  - Integrate translation logic into pipeline
+  - Resolve conda dependency issues
+- Plans for today:
+  - Revise backend environment setup script
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Finished implementing lecture fetch unit tests
+- Plans for today:
+  - Implement multi-audio support
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Implemented Unit Test codes in frontend settings
+  - Modified the mechanism of subject folding to implement natural folding
+- Plans for today:
+  - Implement Unit Test codes in frontend subjects editing, tags editing
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Implemented Unit Test about player
+- Plans for today:
+  - Implement Unit Test about player
+  - Refactor player frontend(change dir, split widget)
+  - Add changing speed icon
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Implemented Unit Test for home screen
+  - Prepared TA Meeting Presentation Materials
+- Plans for today:
+  - Implement Unit Test for data models
+  - Design and implement loading UI widget
+- Existent blockers: None
