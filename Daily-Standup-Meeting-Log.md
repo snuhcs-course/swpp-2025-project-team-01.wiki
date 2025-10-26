@@ -1368,3 +1368,89 @@ Summarized by 최은우
   - Implement Unit Test for data models
   - Design and implement loading UI widget
 - Existent blockers: None
+
+
+
+# 2025-10-25 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Revise backend environment setup script
+- Plans for today:
+  - Implement backend multi worker logic
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Implemented multiaudio support
+- Plans for today:
+  - Prepare midterm presentation slides
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Implemented Unit Test codes in frontend subjects editing, tags editing
+- Plans for today:
+  - Complement Test codes in frontend edit (test/edit branch)
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Refactored player part(modify file directories, fix minor errors and fix data type due to some changing API type)
+  - Implemented new features of player; change transcript language, change speed
+  - Added some unit tests
+- Plans for today:
+  - Implement some unit tests
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Implemented Unit Test for data models
+  - Designed and implemented loading UI widget
+- Plans for today:
+  - Add details regarding loading UI widget (collapsing etc)
+- Existent blockers: None
+
+
+
+# 2025-10-26 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Implement backend multi worker logic
+- Plans for today:
+  - Implement backend multi worker logic
+  - Prepare for midterm presentation
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Created draft of midterm presentation slides
+- Plans for today:
+  - Finalize & submit presentation slides
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - Complement Test codes in frontend edit (test/edit branch)
+  - Make Figma UI design up-to-date (reflect lecture creating pop-up)
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Reviewed midterm presentation slides
+- Plans for today:
+  - Record demo video for midterm presentation
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Added details regarding loading UI widget
+- Plans for today:
+  - Revise diagram designs for mid-presentation
+  - Prepare and hold iter3 catchup meeting (9PM)
+- Existent blockers: None
