@@ -1454,3 +1454,136 @@ Summarized by 최은우
   - Revise diagram designs for mid-presentation
   - Prepare and hold iter3 catchup meeting (9PM)
 - Existent blockers: None
+
+
+
+# 2025-10-27 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Implement original audio timestamping
+  - Integrate audio timestamping into pipeline
+- Plans for today:
+  - Nothing
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Filmed midterm presentation demo video
+  - Finished midterm presentation slides
+- Plans for today:
+  - Nothing
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Complemented Test codes in frontend edit (test/edit branch)
+  - Made Figma UI design up-to-date (reflect lecture creating pop-up)
+- Plans for today:
+  - (Cont’d) Complement Test codes in frontend edit (test/edit branch)
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Tested our application before taking a demo video
+- Plans for today:
+  - Nothing
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Revised diagram designs for mid-presentation
+  - Prepared and held iter3 catchup meeting
+- Plans for today:
+  - Peer Review
+- Existent blockers: None
+
+
+# 2025-10-28 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Conduct the ablation study
+- Plans for today:
+  - Participate in midterm presentation
+  - Make ablation study result document
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - Review existing PRs
+  - Midterm presentation
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - (Cont’d) Complement Test codes in frontend edit (test/edit branch)
+  - Select & refine dark mode colors (Figma)
+  - Write the draft of tutorial dialog/Help screen scenario
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - Implemented additional unit tests for player
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Conducted peer reviews
+- Plans for today:
+  - Participate in mid-presentation rehearsal, provide feedback
+- Existent blockers: None
+
+
+
+# 2025-10-29 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Participate in midterm presentation
+  - Make ablation study result document
+- Plans for today:
+  - (Cont’d) Make ablation study result document
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - PR reviews
+  - Midterm presentation
+- Plans for today:
+  - Study on possible causes of memory leaks of flutter-based apps
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - (Cont’d) Complement Test codes in frontend edit (test/edit branch)
+- Plans for today:
+  - (Cont’d) Complement Test codes in frontend edit (test/edit branch)
+  - Select & refine dark mode colors (Figma)
+  - Write the draft of tutorial dialog/Help screen scenario
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Implemented unit test about frontend player
+- Plans for today:
+  - (Con'd) Implement unit test about frontend player
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Participated in mid-presentation rehearsal, provide feedback
+- Plans for today:
+  - Reschedule leftover tasks over the duration of iter3, redistribute the tasks among members
+  - Revise tutorial scenario
+  - Design tutorial screens
+- Existent blockers: None
