@@ -24,6 +24,7 @@ Given a lecture transcript split into sentences and a set of lecture slides in P
 The MaViLS (Matching Videos to Lecture Slides) benchmark [Anderer et al., 2024] presents a multimodal algorithm for aligning **lecture videos** with PDF slides. The original MaViLS system:
 
 **Input**: Lecture video frames (not audio transcripts)
+
 **Features**:
 - Text features via OCR (Tesseract) from video frames
 - Image features from video frames using transformer models
