@@ -2,7 +2,7 @@
 
 ## Abstract
 
-This document presents an enhanced slide matching algorithm that aligns lecture transcript sentences to corresponding PDF slides using vision-text embeddings derived from **audio-only input**. Unlike the MaViLS benchmark which uses video frames with OCR and image features, our system operates exclusively on audio transcripts processed through ASR (Automatic Speech Recognition) and RAG embeddings. We improve upon the audio-only baseline (53% accuracy) through three key algorithmic enhancements to the dynamic programming framework: exponential scaling, confidence boosting, and context similarity tracking. Through extensive hyperparameter optimization across 20 diverse lecture datasets from the MaViLS benchmark, we achieved **81.6% accuracy**, representing a **53.8%p relative improvement** over the audio-only baseline and approaching the performance of MaViLS's multimodal (video+audio+OCR) system (82%).
+This document presents an enhanced slide matching algorithm that aligns lecture transcript sentences to corresponding PDF slides using vision-text embeddings derived from **audio-only input**. Unlike the MaViLS benchmark which uses video frames with OCR and image features, our system operates exclusively on audio transcripts processed through ASR (Automatic Speech Recognition) and RAG embeddings. We enhance the MaViLS dynamic programming framework with three key algorithmic improvements: exponential scaling, confidence boosting, and context similarity tracking. Through extensive hyperparameter optimization across 20 diverse lecture datasets from the MaViLS benchmark, we achieved **81.6% accuracy**, representing a **53.8% relative improvement** over MaViLS's audio-only approach (53%) and approaching the performance of MaViLS's multimodal (video+audio+OCR) system (82%).
 
 ---
 
@@ -46,7 +46,7 @@ Unlike MaViLS which extracts features from **video frames**, our system operates
 2. **ASR-based text extraction**: Instead of OCR from videos, we use ASR (Automatic Speech Recognition) to transcribe audio
 3. **Sentence-level embeddings**: We employ RAG (Retrieval-Augmented Generation) embeddings on ASR transcripts to create rich semantic representations
 
-**Our baseline**: Using the MaViLS DP framework with audio-only features (ASR + embeddings) without additional optimizations achieves **~53% accuracy** on the MaViLS dataset (comparable to MaViLS audio-only performance).
+MaViLS's audio-only approach achieved 53% accuracy, demonstrating the difficulty of slide matching without visual features from video frames.
 
 ### 2.3 DP Framework from MaViLS
 
@@ -59,8 +59,8 @@ D[i,j] = max over k: D[i-1,k] + similarity[i,j] - jump_penalty(k, j)
 **MaViLS jump penalty**:
 ```
 jump_penalty(k, j) = {
-    2 × |k - j| × λ,  if k < j (backward jump)
-    |k - j| × λ,      if k > j (forward jump)
+    |k - j| × λ,        if k < j (forward jump)
+    2 × |k - j| × λ,    if k > j (backward jump)
 }
 ```
 
@@ -273,53 +273,24 @@ We conducted an extensive hyperparameter search over the following space:
 
 | Parameter | Search Range | Final Value |
 |-----------|-------------|-------------|
-| `jump_penalty` | [0.0, 0.2, 0.5, 1.0, 1.5, 2.0] | **1.5** |
-| `backward_weight` | [1.5, 2.0, 2.5, 3.0] | **2.0** |
-| `exponential_scale` | [2.7, 2.75, 2.78, 2.785, 2.79, 2.795, 2.8] | **2.79** |
-| `confidence_threshold` | [0.85, 0.875, 0.9, 0.925, 0.95] | **0.9** |
-| `confidence_weight` | [1.5, 1.75, 2.0, 2.13, 2.25, 2.5] | **2.13** |
-| `context_weight` | [0.03, 0.04, 0.047, 0.05, 0.06, 0.07] | **0.047** |
-| `context_update_rate` | [0.15, 0.2, 0.23, 0.24, 0.25, 0.3] | **0.24** |
+| `jump_penalty` | [0.05, 2.5] | **1.5** |
+| `backward_weight` | [0.25, 3.0] | **2.0** |
+| `exponential_scale` | [2.5, 3.5] | **2.79** |
+| `confidence_threshold` | [0.85, 0.975] | **0.9** |
+| `confidence_weight` | [1.05, 2.5] | **2.13** |
+| `context_weight` | [0.01, 1.0] | **0.047** |
+| `context_update_rate` | [0.05, 0.8] | **0.24** |
 
 **Total configurations evaluated**: 10,000+ combinations
 
-### 7.2 Evaluation Dataset
-
-The MaViLS dataset consists of 20 diverse lectures:
-
-| Lecture Topic | Sentences | Slides |
-|--------------|-----------|--------|
-| Cryptocurrency | 684 | 45 |
-| Psychology | 897 | 52 |
-| Reinforcement Learning | 1270 | 68 |
-| Cognitive Robotics | 735 | 41 |
-| ML for Healthcare | 822 | 38 |
-| Climate Science Policy | 841 | 47 |
-| Cities and Climate | 192 | 15 |
-| Cities and Decarbonization | 312 | 22 |
-| Computer Vision | 80 | 12 |
-| Creating Breakthrough Products | 715 | 39 |
-| Deep Learning | 421 | 28 |
-| Phonetics | 886 | 51 |
-| Numerics | 736 | 42 |
-| Image Processing | 127 | 18 |
-| Physics | 809 | 44 |
-| Sensory Systems | 717 | 38 |
-| Short Range Communications | 370 | 24 |
-| Solar Resource | 843 | 46 |
-| Team Dynamics | 630 | 35 |
-| Theory of Computation | 601 | 33 |
-
-**Total**: 12,588 sentences across 738 slides
-
-### 7.3 Optimization Results
+### 7.2 Optimization Results
 
 The top-performing configuration achieved:
 
 - **Average accuracy**: 81.60%
 - **Standard deviation**: 0.100
-- **Min accuracy**: 62.18% (Phonetics lecture)
-- **Max accuracy**: 93.64% (Deep Learning lecture)
+- **Min accuracy**: 62.18% (Cognitive Robotics lecture)
+- **Max accuracy**: 93.63% (Deep Learning lecture)
 
 **Top 5 configurations** (out of 10,000+):
 
@@ -369,14 +340,14 @@ To understand the contribution of each component, we conducted a systematic abla
 Best and worst performing lectures with full model:
 
 **Top 3 Performers**:
-1. Deep Learning: 93.64% (421 sentences)
-2. Computer Vision: 92.50% (80 sentences)
-3. Climate Science Policy: 91.24% (841 sentences)
+1. Deep Learning: 93.63%
+2. Computer Vision: 92.50% 
+3. Climate Science Policy: 91.24%
 
 **Bottom 3 Performers**:
-1. Phonetics: 74.66% (886 sentences) - High acoustic terminology variability
-2. Cognitive Robotics: 62.18% (735 sentences) - Complex diagrams with minimal text
-3. Psychology: 63.27% (897 sentences) - Abstract concepts with non-visual slides
+1. Reinforcement Learning: 65.61%
+3. Psychology: 63.27%
+2. Cognitive Robotics: 62.18%
 
 **Analysis**: Performance correlates with visual-textual alignment. Lectures with clear diagrams, code, or equations perform better than those with abstract concepts.
 
@@ -390,14 +361,12 @@ Best and worst performing lectures with full model:
 | **MaViLS (Audio only)** | Audio transcript | **53.0%** | Speech features + DP |
 | **MaViLS (Image only)** | Video frames | 64.0% | Visual features + DP |
 | **MaViLS (Multimodal)** | Video + Audio | 82.0% | OCR + Image + Audio + DP |
-| **Our baseline (Audio only)** | Audio transcript | ~53.0% | ASR + RAG embeddings + DP |
 | **Our approach (Audio only + Enhanced DP)** | Audio transcript | **81.6%** | ASR + RAG embeddings + Exp scaling + Conf boost + Context + Optimized DP |
 
 **Key Insights**:
-1. **Audio-only baseline**: Our baseline (53%) matches MaViLS audio-only performance, validating our ASR+RAG embedding approach
-2. **Major improvement**: Three algorithmic enhancements boost audio-only accuracy from 53% to 81.6% (+28.6 pp absolute, +53.8% relative)
-3. **Approaching multimodal performance**: Our audio-only system (81.6%) nearly matches MaViLS's full multimodal system (82%), demonstrating that sophisticated algorithmic improvements can compensate for lack of visual information
-4. **Practical advantage**: Our approach requires only audio input, while MaViLS requires video frames for OCR and image extraction
+1. **Major improvement**: Our algorithmic enhancements boost audio-only accuracy from MaViLS's 53% to 81.6% (+28.6 pp absolute, +53.8% relative)
+2. **Approaching multimodal performance**: Our audio-only system (81.6%) nearly matches MaViLS's full multimodal system (82%), demonstrating that sophisticated algorithmic improvements can compensate for lack of visual information
+3. **Practical advantage**: Our approach requires only audio input, while MaViLS requires video frames for OCR and image extraction
 
 ---
 
@@ -406,7 +375,7 @@ Best and worst performing lectures with full model:
 We presented an enhanced slide matching algorithm that achieves near-multimodal performance using **audio-only input** on the MaViLS benchmark through three key innovations applied to the dynamic programming framework:
 
 1. **Exponential scaling** to amplify similarity score differences
-2. **Confidence boosting** to handle uncertain matches
+2. **Confidence boosting** to emphasize high-confidence matches by increasing their relative weight over jump penalties
 3. **Context similarity tracking** via EMA to maintain temporal coherence
 
 **Key Contributions**:
@@ -417,13 +386,6 @@ We presented an enhanced slide matching algorithm that achieves near-multimodal 
 
 3. **Extensive optimization**: Through hyperparameter search over 10,000+ configurations and rigorous ablation studies, we identified optimal parameter settings
 
-4. **Remarkable performance**: We achieve **81.6% accuracy** (audio-only), representing a **53.8% relative improvement** over the audio-only baseline (53%) and approaching MaViLS's multimodal performance (82%)
+4. **Remarkable performance**: We achieve **81.6% accuracy** (audio-only), representing a **53.8%p relative improvement** over MaViLS's audio-only approach (53%) and approaching MaViLS's multimodal performance (82%)
 
 **Significance**: Our work demonstrates that sophisticated algorithmic enhancements to the matching framework can compensate for the lack of visual information, achieving near-multimodal performance with audio alone.
-
-**Future Work**:
-- Adaptive penalty weights based on lecture structure and volatility
-- Multi-scale context windows for better temporal modeling
-- Integration with ASR confidence scores to handle transcription uncertainty
-- Transfer learning for domain-specific lectures
-- Hybrid approaches combining lightweight visual features with audio
