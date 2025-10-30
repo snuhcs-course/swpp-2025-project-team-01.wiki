@@ -1,4 +1,4 @@
-# Slide Matching Algorithm: Audio-Only Alignment with Enhanced Dynamic Programming
+# Slide Matching Algorithm Explanation
 
 ## Abstract
 
@@ -76,85 +76,29 @@ where λ is a small constant (MaViLS used λ=0.1 optimally, achieving 82% with m
 
 ---
 
-## 3. Proposed Algorithm Enhancements
+## 3. Dynamic Programming Framework
 
-We introduce three complementary techniques to improve matching accuracy:
+The core matching algorithm uses dynamic programming to find the globally optimal slide sequence while penalizing excessive slide jumps. We adopt the DP formulation from MaViLS and enhance it with three key improvements to the scoring mechanism.
 
-### 3.1 Exponential Scaling
+### 3.1 Basic DP Formulation
 
-**Motivation**: Raw similarity scores from embedding models often have small differences between correct and incorrect matches. Linear scoring doesn't sufficiently amplify these differences.
-
-**Method**:
-```
-score_scaled = exp(α · (score_norm - 1))
-```
-
-where:
-- `score_norm`: Normalized similarity score (divided by max score per token)
-- `α`: Exponential scale factor (default: 2.79)
-
-**Effect**: Amplifies differences between high and low similarity scores exponentially, making the best matches stand out more clearly.
-
-### 3.2 Confidence Boosting
-
-**Motivation**: When the top two candidate slides have very similar scores, the model is uncertain. Boosting scores in low-confidence scenarios helps the DP algorithm make better decisions.
-
-**Method**:
-```
-if second_best_score < threshold:
-    scores *= confidence_weight
-```
-
-where:
-- `threshold`: Confidence threshold (default: 0.9)
-- `confidence_weight`: Score multiplier when confidence is low (default: 2.13)
-
-**Effect**: Increases all scores for uncertain sentences, allowing the DP algorithm to give more weight to matching patterns over penalty costs.
-
-### 3.3 Context Similarity (EMA-based)
-
-**Motivation**: Lectures typically spend multiple consecutive sentences on the same slide. Tracking which slides have been recently discussed provides valuable context.
-
-**Method**: Maintain exponential moving average (EMA) of similarity scores for each slide:
-
-```
-context_scores[j] += β · (current_score[j] - context_scores[j])
-final_score[j] = base_score[j] + γ · context_scores[j]
-```
-
-where:
-- `β`: EMA update rate (default: 0.24)
-- `γ`: Context weight (default: 0.047)
-- `j`: Slide index
-
-**Effect**: Slides that have been recently matched receive a small boost, encouraging temporal coherence.
-
----
-
-## 4. Dynamic Programming Framework
-
-The core matching algorithm uses dynamic programming to find the globally optimal slide sequence while penalizing excessive slide jumps.
-
-### 4.1 State Definition
-
+**State Definition**:
 ```
 dp[i][j] = maximum cumulative score for assigning sentences 0..i
            where sentence i is matched to slide j
 ```
 
-### 4.2 Transition Function
-
+**Transition Function**:
 ```
 dp[i][j] = max over k of:
     dp[i-1][k] + score[i][j] - jump_penalty(k, j)
 ```
 
-### 4.3 Jump Penalty
-
+**Jump Penalty**:
 ```
 jump_penalty(k, j) = {
-    (j - k - 1) × penalty_base,           if k < j (forward jump)
-    (k - j) × penalty_base × backward_weight,  if k ≥ j (backward jump)
+    (j - k - 1) × penalty_base,                    if k < j (forward jump)
+    (k - j) × penalty_base × backward_weight,      if k ≥ j (backward jump)
 }
 ```
 
@@ -162,27 +106,170 @@ jump_penalty(k, j) = {
 - `penalty_base`: Base penalty for slide jumps (default: 1.5)
 - `backward_weight`: Multiplier for backward jumps (default: 2.0)
 
-**Rationale**: Forward jumps (skipping slides) are natural, but backward jumps (returning to earlier slides) should be penalized more heavily since they are less common.
+**Rationale**: Forward jumps (skipping slides) are natural in lectures, but backward jumps (returning to earlier slides) should be penalized more heavily since they are less common.
+
+### 3.2 Baseline Limitations
+
+The basic DP framework with raw similarity scores has several limitations:
+
+1. **Small score differences**: Embedding models produce scores with small numerical differences between correct and incorrect matches
+2. **No confidence modeling**: All matches treated equally regardless of how certain they are
+3. **No temporal context**: Each sentence matched independently without considering lecture flow
+4. **Balance issues**: Raw scores may not be properly balanced against jump penalties
 
 ---
 
-## 5. Complete Algorithm
+## 4. Proposed Enhancements to DP Scoring
 
-### Pipeline Overview
+We introduce three complementary techniques that modify the `score[i][j]` term in the DP transition to improve matching accuracy. These enhancements are applied sequentially to the similarity scores before the DP algorithm runs.
 
-Our system differs from MaViLS by operating on **audio-only input**:
+### 4.1 Enhancement 1: Exponential Scaling
+
+**Motivation**: Raw similarity scores from embedding models often have small differences between correct and incorrect matches. Linear scoring doesn't sufficiently amplify these differences, making it hard for the DP algorithm to distinguish between good and mediocre matches.
+
+**Applied to DP**: Modify the base similarity scores before they enter the DP transition:
 
 ```
-Audio Recording → ASR (Speech-to-Text) → Sentence Embeddings → Slide Matching
+# Original DP transition
+dp[i][j] = max_k [ dp[i-1][k] + score[i][j] - jump_penalty(k, j) ]
+
+# With exponential scaling
+score_norm[i][j] = score[i][j] / max(score[i])           # Normalize (1st = 1.0)
+score_scaled[i][j] = exp(α · (score_norm[i][j] - 1))     # Amplify differences
+dp[i][j] = max_k [ dp[i-1][k] + score_scaled[i][j] - jump_penalty(k, j) ]
+```
+
+**Parameters**:
+- `α`: Exponential scale factor (default: 2.79)
+
+**Effect**:
+- High-scoring matches get exponentially boosted (closer to 1.0 → higher boost)
+- Low-scoring matches get exponentially suppressed (farther from 1.0 → lower score)
+- This makes the best matches "stand out" more clearly in the DP optimization
+
+### 4.2 Enhancement 2: Confidence Boosting
+
+**Motivation**: After normalization, the second-best score represents the relative strength of the runner-up candidate. When the second-best score is low (below threshold), it indicates a large gap between the top two candidates, meaning the first choice is highly confident. In such cases, we should amplify all scores to let the DP prioritize the strong similarity match over jump penalties.
+
+**Applied to DP**: Conditionally boost all scores for high-confidence sentences:
+
+```
+# After exponential scaling
+score_norm[i][j] = score[i][j] / max(score[i])           # 1st place = 1.0
+second_best[i] = top2_scores[i][1]                        # 2nd place score
+
+if second_best[i] < threshold:                            # Large gap = high confidence
+    score_boosted[i][:] = score[i][:] * confidence_weight
+else:
+    score_boosted[i][:] = score[i][:]
+
+dp[i][j] = max_k [ dp[i-1][k] + score_boosted[i][j] - jump_penalty(k, j) ]
+```
+
+**Parameters**:
+- `threshold`: Confidence threshold for second-best score (default: 0.9)
+- `confidence_weight`: Score multiplier when confidence is high (default: 2.13)
+
+**Effect**:
+- When the top match is significantly better than alternatives (second < 0.9), boost all scores
+- This increases the relative weight of similarity vs. jump penalty
+- Allows the DP to "trust" clear matches more strongly and make necessary jumps when confident
+
+### 4.3 Enhancement 3: Context Similarity (EMA-based)
+
+**Motivation**: Lectures typically spend multiple consecutive sentences on the same slide. By tracking which slides have been recently discussed using an exponential moving average (EMA), we can provide temporal context to the DP algorithm and encourage it to stay on recently-visited slides.
+
+**Applied to DP**: Add context-aware bonus to scores during DP iteration:
+
+```
+# Initialize context
+context_scores[j] = 0  for all slides j
+
+# During DP loop (for each sentence i)
+for i in range(num_sentences):
+    # Add context bonus to current scores
+    score_final[i][j] = score_boosted[i][j] + γ · context_scores[j]
+
+    # DP transition with context-aware scores
+    dp[i][j] = max_k [ dp[i-1][k] + score_final[i][j] - jump_penalty(k, j) ]
+
+    # Update context EMA after matching sentence i
+    context_scores[j] += β · (score_boosted[i][j] - context_scores[j])
+```
+
+**Parameters**:
+- `β`: EMA update rate (default: 0.24)
+- `γ`: Context weight (default: 0.047)
+
+**Effect**:
+- Slides recently matched receive a small bonus (context_scores[j] > 0)
+- This bonus decays exponentially if the slide isn't matched for a while
+- Encourages temporal coherence while still allowing jumps when similarity is strong
+
+---
+
+## 5. Complete Enhanced DP Algorithm
+
+Putting all three enhancements together, the complete DP transition becomes:
+
+```
+# 1. Compute raw similarity scores
+scores = cosine_similarity(query_embeddings, image_embeddings)
+
+# 2. Normalize scores (per-query)
+scores = scores / max(scores, dim=1)
+
+# 3. Enhancement 1: Exponential Scaling
+scores = exp(α · (scores - 1))
+
+# 4. Enhancement 2: Confidence Boosting
+top2 = top2_scores(scores, dim=1)
+if top2[:, 1] < confidence_threshold:
+    scores *= confidence_weight
+
+# 5. Initialize DP and context
+dp[0, :] = scores[0, :]
+context_scores = zeros(num_pages)
+
+# 6. DP with Enhancement 3: Context Similarity
+for i in range(1, num_sentences):
+    # Add context bonus
+    current_scores = scores[i, :] + γ · context_scores
+
+    # DP transition
+    for j in range(num_pages):
+        dp[i][j] = max over k:
+            dp[i-1][k] + current_scores[j] - jump_penalty(k, j)
+
+    # Update context EMA
+    context_scores += β · (scores[i, :] - context_scores)
+
+# 7. Backtrack to find optimal path
+best_path = backtrack(dp)
+```
+
+**Key Insight**: Each enhancement addresses a different aspect of the scoring mechanism:
+1. **Exponential scaling** → Amplifies score differences (better signal)
+2. **Confidence boosting** → Adjusts score-penalty balance (adaptive trust)
+3. **Context similarity** → Adds temporal coherence (lecture flow)
+
+---
+
+## 6. Full Pipeline
+
+Our system differs from MaViLS by operating on **audio-only input** and applying the enhanced DP algorithm described above:
+
+```
+Audio Recording → ASR (Speech-to-Text) → Sentence Embeddings → Enhanced DP Matching
 ```
 
 **Key differences from MaViLS**:
 - **Input**: Audio transcript (not video frames)
 - **Text extraction**: ASR model (not OCR from video)
 - **Embeddings**: RAG embeddings on ASR transcript (not OCR text from slides)
-- **Matching**: Enhanced DP with three optimizations (not just basic penalty)
+- **Matching**: Enhanced DP with three scoring optimizations (not just basic penalty)
 
-### Pseudocode
+### Complete Pseudocode
 
 ```python
 # 1. Audio to Text (ASR)
@@ -193,42 +280,42 @@ sentences = split_into_sentences(transcript)
 pages = extract_pdf_pages(pdf_path)
 
 # 3. Compute embeddings
-# Text embeddings from ASR transcript
-query_emb = encode_text(sentences)  # RAG embeddings
-# Image embeddings from PDF slides
-image_emb = encode_images(pages)    # Vision-text model
+query_emb = encode_text(sentences)     # Text embeddings from ASR transcript
+image_emb = encode_images(pages)       # Image embeddings from PDF slides
 
 # 4. Compute similarity scores
 scores = cosine_similarity(query_emb, image_emb)
 
-# 5. Normalize scores
+# 5. Normalize scores (per sentence, 1st place = 1.0)
 scores = scores / max(scores, dim=1)
 
-# 6. Apply exponential scaling (ENHANCEMENT 1)
+# 6. ENHANCEMENT 1: Exponential Scaling
 if use_exponential_scaling:
     scores = exp(exponential_scale * (scores - 1))
 
-# 7. Apply confidence boosting (ENHANCEMENT 2)
+# 7. ENHANCEMENT 2: Confidence Boosting
 if use_confidence_boost:
     top2 = get_top2_scores(scores)
-    low_confidence = (top2[:, 1] < confidence_threshold)
-    scores[low_confidence] *= confidence_weight
+    high_confidence = (top2[:, 1] < confidence_threshold)  # Large gap = confident
+    scores[high_confidence] *= confidence_weight
 
-# 8. Dynamic programming with context similarity (ENHANCEMENT 3)
+# 8. ENHANCEMENT 3: DP with Context Similarity
 dp = initialize_dp_table(num_sentences, num_pages)
 context_scores = zeros(num_pages)
 
 for i in range(num_sentences):
-    # Add context similarity
+    # Add context bonus
     if use_context_similarity:
-        adjusted_scores = scores[i] + context_weight * context_scores
+        current_scores = scores[i] + context_weight * context_scores
+    else:
+        current_scores = scores[i]
 
-    # DP transition (inherited from MaViLS)
+    # DP transition
     for j in range(num_pages):
         dp[i][j] = max over k of:
-            dp[i-1][k] + adjusted_scores[j] - jump_penalty(k, j)
+            dp[i-1][k] + current_scores[j] - jump_penalty(k, j)
 
-    # Update context (EMA)
+    # Update context EMA
     if use_context_similarity:
         context_scores += context_update_rate * (scores[i] - context_scores)
 
@@ -237,15 +324,15 @@ matches = backtrack(dp)
 return matches
 ```
 
-**Comparison with MaViLS**:
-- MaViLS: Uses video frames → OCR/Image features → Simple DP
-- Our approach: Uses audio → ASR → RAG embeddings → Enhanced DP with 3 optimizations
+**Comparison Summary**:
+- **MaViLS**: Video frames → OCR/Image features → Basic DP → 82% (multimodal), 53% (audio-only)
+- **Our approach**: Audio → ASR → RAG embeddings → Enhanced DP → **81.6% (audio-only)**
 
 ---
 
-## 6. Hyperparameter Optimization
+## 7. Hyperparameter Optimization
 
-### 6.1 Search Space
+### 7.1 Search Space
 
 We conducted an extensive hyperparameter search over the following space:
 
@@ -261,7 +348,7 @@ We conducted an extensive hyperparameter search over the following space:
 
 **Total configurations evaluated**: 10,000+ combinations
 
-### 6.2 Evaluation Dataset
+### 7.2 Evaluation Dataset
 
 The MaViLS dataset consists of 20 diverse lectures:
 
@@ -290,7 +377,7 @@ The MaViLS dataset consists of 20 diverse lectures:
 
 **Total**: 12,588 sentences across 738 slides
 
-### 6.3 Optimization Results
+### 7.3 Optimization Results
 
 The top-performing configuration achieved:
 
@@ -317,11 +404,11 @@ The top-performing configuration achieved:
 
 ---
 
-## 7. Ablation Study
+## 8. Ablation Study
 
 To understand the contribution of each component, we conducted a systematic ablation study on 20 lectures.
 
-### 7.1 Ablation Configurations
+### 8.1 Ablation Configurations
 
 | Configuration | Exponential Scaling | Confidence Boost | Context Similarity | Avg Accuracy | Improvement |
 |---------------|:-------------------:|:----------------:|:------------------:|:------------:|:-----------:|
@@ -334,7 +421,7 @@ To understand the contribution of each component, we conducted a systematic abla
 | + Conf + Context | ✗ | ✓ | ✓ | 78.90% | +0.67% |
 | **Full Model (All)** | ✓ | ✓ | ✓ | **81.60%** | **+4.12%** |
 
-### 7.2 Key Findings
+### 8.2 Key Findings
 
 1. **Synergistic effects**: Individual components show limited improvement, but combining all three yields the best results
 2. **Critical combination**: Exponential scaling + Confidence boosting provides 3.66% improvement alone
@@ -342,7 +429,7 @@ To understand the contribution of each component, we conducted a systematic abla
 4. **Exponential scaling alone is insufficient**: Actually decreases accuracy slightly without confidence boosting
 5. **Full model best**: All three components together achieve 81.60% accuracy
 
-### 7.3 Per-Lecture Performance
+### 8.3 Per-Lecture Performance
 
 Best and worst performing lectures with full model:
 
@@ -360,9 +447,9 @@ Best and worst performing lectures with full model:
 
 ---
 
-## 8. Computational Performance
+## 9. Computational Performance
 
-### 8.1 Runtime Analysis
+### 9.1 Runtime Analysis
 
 **Benchmark setup**: NVIDIA A100 GPU, batch size 4
 
@@ -377,7 +464,7 @@ Best and worst performing lectures with full model:
 
 **Scalability**: The algorithm scales linearly with the number of sentences and pages. The DP step is extremely fast (~50ms) thanks to vectorized PyTorch operations.
 
-### 8.2 Memory Usage
+### 9.2 Memory Usage
 
 - **Model loading**: ~6.5 GB GPU memory (ColEmbedder 3B model in bfloat16)
 - **Peak processing**: ~8.2 GB (for largest lecture with 1270 sentences)
@@ -387,28 +474,28 @@ Best and worst performing lectures with full model:
 
 ---
 
-## 9. Implementation Details
+## 10. Implementation Details
 
-### 9.1 Model Architecture
+### 10.1 Model Architecture
 
 - **Base model**: `nvidia/llama-nemoretriever-colembed-3b-v1`
 - **Precision**: bfloat16 for efficiency
 - **Attention**: Flash Attention 2 for faster inference
 - **Device**: CUDA (GPU recommended)
 
-### 9.2 PDF Processing
+### 10.2 PDF Processing
 
 - **Library**: PyMuPDF (fitz)
 - **DPI**: 150 (balance between quality and memory)
 - **Format**: RGB images
 
-### 9.3 DP Implementation
+### 10.3 DP Implementation
 
 - **Framework**: PyTorch for GPU-accelerated vectorized operations
 - **Penalty matrix**: Precomputed for all slide pairs
 - **Backtracking**: Efficient single-pass reconstruction
 
-### 9.4 Code Reference
+### 10.4 Code Reference
 
 The complete implementation is available in:
 - `backend/inference_models/slide_matching_processor.py` - Main algorithm
@@ -417,7 +504,7 @@ The complete implementation is available in:
 
 ---
 
-## 10. Comparison with Prior Work
+## 11. Comparison with Prior Work
 
 | Method | Modality | Accuracy | Key Features |
 |--------|----------|----------|--------------|
@@ -436,7 +523,7 @@ The complete implementation is available in:
 
 ---
 
-## 11. Conclusion
+## 12. Conclusion
 
 We presented an enhanced slide matching algorithm that achieves near-multimodal performance using **audio-only input** on the MaViLS benchmark through three key innovations applied to the dynamic programming framework:
 
