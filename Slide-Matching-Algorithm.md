@@ -1,4 +1,4 @@
-# Slide Matching Algorithm Explanation
+# Slide Matching Algorithm
 
 ## Abstract
 
