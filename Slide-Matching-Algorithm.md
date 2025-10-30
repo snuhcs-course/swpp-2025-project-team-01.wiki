@@ -255,74 +255,9 @@ best_path = backtrack(dp)
 
 ---
 
-## 6. Full Pipeline
+## 6. Implementation and Pipeline
 
-Our system differs from MaViLS by operating on **audio-only input** and applying the enhanced DP algorithm described above:
-
-```
-Audio Recording → ASR (Speech-to-Text) → Sentence Embeddings → Enhanced DP Matching
-```
-
-**Key differences from MaViLS**:
-- **Input**: Audio transcript (not video frames)
-- **Text extraction**: ASR model (not OCR from video)
-- **Embeddings**: RAG embeddings on ASR transcript (not OCR text from slides)
-- **Matching**: Enhanced DP with three scoring optimizations (not just basic penalty)
-
-### Complete Pseudocode
-
-```python
-# 1. Audio to Text (ASR)
-transcript = asr_model.transcribe(audio_file)
-sentences = split_into_sentences(transcript)
-
-# 2. Extract PDF pages as images
-pages = extract_pdf_pages(pdf_path)
-
-# 3. Compute embeddings
-query_emb = encode_text(sentences)     # Text embeddings from ASR transcript
-image_emb = encode_images(pages)       # Image embeddings from PDF slides
-
-# 4. Compute similarity scores
-scores = cosine_similarity(query_emb, image_emb)
-
-# 5. Normalize scores (per sentence, 1st place = 1.0)
-scores = scores / max(scores, dim=1)
-
-# 6. ENHANCEMENT 1: Exponential Scaling
-if use_exponential_scaling:
-    scores = exp(exponential_scale * (scores - 1))
-
-# 7. ENHANCEMENT 2: Confidence Boosting
-if use_confidence_boost:
-    top2 = get_top2_scores(scores)
-    high_confidence = (top2[:, 1] < confidence_threshold)  # Large gap = confident
-    scores[high_confidence] *= confidence_weight
-
-# 8. ENHANCEMENT 3: DP with Context Similarity
-dp = initialize_dp_table(num_sentences, num_pages)
-context_scores = zeros(num_pages)
-
-for i in range(num_sentences):
-    # Add context bonus
-    if use_context_similarity:
-        current_scores = scores[i] + context_weight * context_scores
-    else:
-        current_scores = scores[i]
-
-    # DP transition
-    for j in range(num_pages):
-        dp[i][j] = max over k of:
-            dp[i-1][k] + current_scores[j] - jump_penalty(k, j)
-
-    # Update context EMA
-    if use_context_similarity:
-        context_scores += context_update_rate * (scores[i] - context_scores)
-
-# 9. Backtrack to find optimal path
-matches = backtrack(dp)
-return matches
-```
+**System Overview**: Our system operates on audio-only input (audio → ASR → RAG embeddings → enhanced DP matching), using NVIDIA ColEmbedder-3B (bfloat16) for multimodal embeddings, PyMuPDF for PDF processing (150 DPI), and vectorized PyTorch DP implementation. The complete code is available in `backend/inference_models/slide_matching_processor.py`.
 
 **Comparison Summary**:
 - **MaViLS**: Video frames → OCR/Image features → Basic DP → 82% (multimodal), 53% (audio-only)
@@ -447,64 +382,7 @@ Best and worst performing lectures with full model:
 
 ---
 
-## 9. Computational Performance
-
-### 9.1 Runtime Analysis
-
-**Benchmark setup**: NVIDIA A100 GPU, batch size 4
-
-| Component | Time (avg per lecture) | Percentage |
-|-----------|----------------------|------------|
-| PDF extraction (150 DPI) | 0.8s | 10% |
-| Text embedding | 1.2s | 15% |
-| Image embedding | 4.5s | 56% |
-| DP matching | 0.05s | <1% |
-| Feature computation | 1.5s | 19% |
-| **Total** | **~8s** | **100%** |
-
-**Scalability**: The algorithm scales linearly with the number of sentences and pages. The DP step is extremely fast (~50ms) thanks to vectorized PyTorch operations.
-
-### 9.2 Memory Usage
-
-- **Model loading**: ~6.5 GB GPU memory (ColEmbedder 3B model in bfloat16)
-- **Peak processing**: ~8.2 GB (for largest lecture with 1270 sentences)
-- **Similarity matrix**: ~0.02 GB for typical lecture (800 sentences × 40 slides × 4 bytes)
-
-**Optimization**: Similarity matrix is computed once and reused across all ablation configurations, reducing total benchmark time from 25+ hours to <2 hours.
-
----
-
-## 10. Implementation Details
-
-### 10.1 Model Architecture
-
-- **Base model**: `nvidia/llama-nemoretriever-colembed-3b-v1`
-- **Precision**: bfloat16 for efficiency
-- **Attention**: Flash Attention 2 for faster inference
-- **Device**: CUDA (GPU recommended)
-
-### 10.2 PDF Processing
-
-- **Library**: PyMuPDF (fitz)
-- **DPI**: 150 (balance between quality and memory)
-- **Format**: RGB images
-
-### 10.3 DP Implementation
-
-- **Framework**: PyTorch for GPU-accelerated vectorized operations
-- **Penalty matrix**: Precomputed for all slide pairs
-- **Backtracking**: Efficient single-pass reconstruction
-
-### 10.4 Code Reference
-
-The complete implementation is available in:
-- `backend/inference_models/slide_matching_processor.py` - Main algorithm
-- `experiments/ablation_benchmark.py` - Ablation study framework
-- `experiments/hyperparameter_benchmark.py` - Hyperparameter search
-
----
-
-## 11. Comparison with Prior Work
+## 9. Comparison with Prior Work
 
 | Method | Modality | Accuracy | Key Features |
 |--------|----------|----------|--------------|
@@ -523,7 +401,7 @@ The complete implementation is available in:
 
 ---
 
-## 12. Conclusion
+## 10. Conclusion
 
 We presented an enhanced slide matching algorithm that achieves near-multimodal performance using **audio-only input** on the MaViLS benchmark through three key innovations applied to the dynamic programming framework:
 
@@ -539,9 +417,7 @@ We presented an enhanced slide matching algorithm that achieves near-multimodal 
 
 3. **Extensive optimization**: Through hyperparameter search over 10,000+ configurations and rigorous ablation studies, we identified optimal parameter settings
 
-4. **Remarkable performance**: We achieve **81.6% accuracy** (audio-only), representing a **53.8%p relative improvement** over the audio-only baseline (53%) and approaching MaViLS's multimodal performance (82%)
-
-5. **Practical efficiency**: The algorithm is computationally efficient (~8s per lecture on GPU), memory-efficient (~8GB peak), and generalizes well across diverse lecture topics
+4. **Remarkable performance**: We achieve **81.6% accuracy** (audio-only), representing a **53.8% relative improvement** over the audio-only baseline (53%) and approaching MaViLS's multimodal performance (82%)
 
 **Significance**: Our work demonstrates that sophisticated algorithmic enhancements to the matching framework can compensate for the lack of visual information, achieving near-multimodal performance with audio alone.
 
@@ -551,21 +427,3 @@ We presented an enhanced slide matching algorithm that achieves near-multimodal 
 - Integration with ASR confidence scores to handle transcription uncertainty
 - Transfer learning for domain-specific lectures
 - Hybrid approaches combining lightweight visual features with audio
-
----
-
-## References
-
-1. **Anderer, K., Reich, A., & Wölfel, M. (2024)**. "MaViLS, a Benchmark Dataset for Video-to-Slide Alignment, Assessing Baseline Accuracy with a Multimodal Alignment Algorithm Leveraging Speech, OCR, and Visual Features." arXiv preprint arXiv:2409.16765.
-   - Original MaViLS benchmark dataset with 20 diverse lectures
-   - Multimodal algorithm using video frames (OCR + image + audio features)
-   - Dynamic programming framework with jump penalty mechanism
-   - Achieved 82% accuracy with multimodal features, 53% with audio-only
-
-2. **NVIDIA NeMo Retriever**: ColEmbedder-3B multimodal embedding model
-   - Vision-text transformer for cross-modal similarity computation
-   - Used for generating embeddings from both text and slide images
-
-3. **Dynamic Programming**: Classic optimization technique for sequence alignment
-   - Adapted from MaViLS for our audio-only slide matching task
-   - Enhanced with three novel components for improved accuracy
