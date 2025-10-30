@@ -89,7 +89,7 @@ score_scaled = exp(α · (score_norm - 1))
 ```
 
 where:
-- `score_norm`: Normalized similarity score (divided by max score per sentence)
+- `score_norm`: Normalized similarity score (divided by max score per token)
 - `α`: Exponential scale factor (default: 2.79)
 
 **Effect**: Amplifies differences between high and low similarity scores exponentially, making the best matches stand out more clearly.
