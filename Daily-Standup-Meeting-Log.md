@@ -1674,3 +1674,47 @@ Summarized by 최은우
   - Implement tag color themes
 - Existent blockers: None
 
+
+
+# 2025-11-01 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Implement multi worker system
+- Plans for today:
+  - Fix error on original timestamp
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Implemented async lecture generation
+- Plans for today:
+  - Nothing
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Fixed tutorial error (tutorial appears although it's not the first running)
+- Plans for today:
+  - Finish implementing test code of subjects_edit_screen.dart, tags_edit_screen.dart
+  - Implement feature changing subjects' order
+  - Refine tags_edit_screen.dart UI design
+  - Remove TTS speed feature
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - Implement button for playing original audio
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Implemented tag color themes
+- Plans for today:
+  - Add features to loading ui (user-friendly messages, make collapsed widget movable, add routing)
+  - Implement 'unclassified' lecture functionality
+  - Debug tutorial screen error
+- Existent blockers: None
