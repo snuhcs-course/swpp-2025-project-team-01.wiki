@@ -1587,3 +1587,90 @@ Summarized by 최은우
   - Revise tutorial scenario
   - Design tutorial screens
 - Existent blockers: None
+
+
+# 2025-10-30 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - (Cont’d) Make ablation study result document
+- Plans for today:
+  - Make slide matching algorithm document
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Study on possible causes of memory leaks of flutter-based apps
+- Plans for today:
+  - Reorganize data models to fully support multiaudio lecture generation
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - (Cont’d) Complement Test codes in frontend edit (test/edit branch)
+  - Write the draft of tutorial/Help screen scenario
+- Plans for today:
+  - Implement tutorial screen
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Implemented unit test about player
+- Plans for today:
+  - Prepare for TA meeting
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Reschedule leftover tasks over the duration of iter3, redistribute the tasks among members
+  - Revise tutorial scenario
+  - Design tutorial screens
+- Plans for today:
+  - Design and implement dark mode
+  - Add custom fonts to the app
+  - Implement unit tests for /utils
+- Existent blockers: None
+
+
+# 2025-10-31 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Prepared TA meeting
+- Plans for today:
+  - Implement multi worker system
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Reorganize data models to fully support multiaudio lecture generation
+- Plans for today:
+  - Implement async lecture generation
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Implement tutorial screen
+- Plans for today:
+  - Refactor Test codes in frontend edit using mockito(test/edit branch)
+  - Fix tutorial error (tutorial appears although it's not the first running)
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Prepared TA meeting
+- Plans for today:
+  - Implement button for playing original audio
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Designed and implemented dark mode
+  - Added custom fonts to the app
+  - Implemented unit tests for /utils
+- Plans for today:
+  - Implement tag color themes
+- Existent blockers: None
+
