@@ -438,8 +438,6 @@ We have came up with some relevant metrics and a comprehensive pipeline to measu
 
 ## 3.4 Acceptance Testing
 
-## 3.4 Acceptance Testing
-
 We will use 5 following user stories for the user acceptance test:
 
 ### 3.4.1 Synchronized seeking
