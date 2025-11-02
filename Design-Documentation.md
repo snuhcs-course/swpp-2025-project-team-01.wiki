@@ -438,3 +438,69 @@ We have came up with some relevant metrics and a comprehensive pipeline to measu
 
 ## 3.4 Acceptance Testing
 
+## 3.4 Acceptance Testing
+
+We will use 5 following user stories for the user acceptance test:
+
+### 3.4.1 Synchronized seeking
+- User Story
+  - As a user who only wants to review some specific part of the lecture, I want to seek to a specific slide or a sentence, so that I can save my time trying to find where the wanted part is.
+
+- User Acceptance Criteria (slide-wise seek)
+  - Given: The slide roll is visible to the user.
+  - When: The user taps at an arbitrary slide that he or she wants to seek to.
+  - Then: The lecture is played synchronously from the first sentence that matched to the selected slide.
+
+- User Acceptance Criteria (sentence-wise seek)
+  - Given: The transcript is visible to the user.
+  - When: The user taps at an arbitrary sentence that he or she wants to seek to.
+  - Then: The lecture is played synchronously from the selected sentence.
+
+
+### 3.4.2 Bilingual subtitles
+- User Story
+  - As a Korean user who has difficulties with English, I want to watch the lecture with Korean subtitles.
+
+- User Acceptance Criteria
+  - Given: The user is playing the lecture in a horizontal view with subtitles turned on in English.
+  - When: The user taps the blue button at the top of the transcript section (ENG->KOR).
+  - Then: The subtitles start to show in Korean.
+
+
+### 3.4.3 Searching lectures
+- User Story
+  - As a user who cannot find my desired lecture, I want to get some help finding my lecture, so that I can start watching my lecture.
+
+- User Acceptance Criteria (search by title)
+  - Given: The user knows the title of the lecture.
+  - When: The user taps at the search icon and types the title.
+  - Then: The desired lecture appears, and is ready for playing.
+
+- User Acceptance Criteria (search by subject)
+  - Given: The user knows the subject of the lecture.
+  - When: The user taps at the search icon and types the subject.
+  - Then: The lectures within searched subject appears, and the user can find the desired lecture.
+
+- User Acceptance Criteria (search by filter)
+  - Given: The user knows some characteristics that are present as subject tags in the app.
+  - When: The user opens the filter tab and selects relevant tags.
+  - Then: Only the subjects containing all of the selected tags remain on the main screen, including the one that contains the user's desired lecture.
+
+### 3.4.4 Changing between TTS/original audio
+- User Story
+  - As a user who thinks the transcribed sentence is a bit odd, I want to clarify it by listening to the original audio of the moment.
+
+- User Acceptance Criteria
+  - Given: The user is playing the lecture with the TTS audio.
+  - When: The user taps the audio change button.
+  - Then: The lecture is played with original audio of the moment.
+
+
+### 3.4.5 High-contrast mode
+- User Story
+  - As a user with bad eyesight, I want the contents to be high-contrasted with respect to the background, so that the contents are more clearly visible.
+
+- User Acceptance Criteria
+  - Given: The user is at the accessibility features screen of settings section.
+  - When: The user enables high contrast mode by tapping at the switch.
+  - Then: All contents of the app (including lecture slides) becomes high-contrast.
