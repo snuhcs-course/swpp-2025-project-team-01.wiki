@@ -15,7 +15,7 @@ We divided the system architecture of Re:View into two parts, frontend and backe
 - Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models from NVIDIA (Parakeet TDT 0.6B for ASR and NeMo Retriever ColEmbedder for slide matching), Tencent Hunyuan-MT-7B-fp8 (FP8 quantized translation model), and Kokoro TTS.
 
 <p align="center">
-<img width="678" height="320" alt="system architecture" src="https://github.com/user-attachments/assets/cbe3dc2e-47d9-41de-8ab5-3ff0cf288c37" />
+<img width="678" height="320" alt="System Architecture" src="https://github.com/user-attachments/assets/cbe3dc2e-47d9-41de-8ab5-3ff0cf288c37" />
 </p>
 
 ## 2.2. Class Diagrams and Data Models
@@ -23,12 +23,12 @@ We divided the system architecture of Re:View into two parts, frontend and backe
 ### 2.2.1. Frontend
 
 <p align="center">
-<img width="1200" alt="class_diag_front" src="https://github.com/user-attachments/assets/beb6bc1d-1bf6-4bf9-8782-d33fd4121f44" />
+<img width="1200" alt="Class Diagram (Frontend)" src="https://github.com/user-attachments/assets/beb6bc1d-1bf6-4bf9-8782-d33fd4121f44" />
 </p>
 
 ### 2.2.2. Backend
 <p align="center">
-<img width="1200" alt="class_diag_back" src="https://github.com/user-attachments/assets/76ce51c2-7995-4b3b-84a5-f0c3014e08a5" />
+<img width="1200" alt="Class Diagram (Backend)" src="https://github.com/user-attachments/assets/76ce51c2-7995-4b3b-84a5-f0c3014e08a5" />
 </p>
 
 ## 2.3. API Specifications
@@ -269,7 +269,7 @@ flutter pub run build_runner build --delete-conflicting-outputs
 Unit tests verify the correctness of individual components, functions, and classes in isolation. They ensure that each unit of code performs as expected.
 
 ### Testing Results
-<img width="1192" height="624" alt="Screenshot 2025-11-02 at 1 31 24 PM" src="https://github.com/user-attachments/assets/a4e772f7-1cfa-4954-a844-aa03739cd2c0" />
+<img width="1192" height="624" alt="Testing Results" src="https://github.com/user-attachments/assets/a4e772f7-1cfa-4954-a844-aa03739cd2c0" />
 
 
 ## 3.1.6 Integration Testing
