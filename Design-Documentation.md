@@ -5,7 +5,7 @@
 |v1.1.0|2025-10-16|Update API specifications|
 |v1.2.0|2025-10-18|Update class diagram according to modification of data model architectures|
 |v1.2.1|2025-10-26|Update system architecture according to modification in inference pipeline|
-|v2.0.0|2025-11-02|Update Testing Plans & Class diagrams|
+|v1.3.0|2025-11-02|Update Testing Plans & Class diagrams|
 
 # 2. System Design
 
