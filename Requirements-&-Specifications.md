@@ -503,7 +503,6 @@ We will use 5 following user stories for the user acceptance test:
 |Target Devices|Mobile phones with Android (Tablets as well, if time permits)|
 
 # 7. User Interface (UI) Requirements
-<img width="7316" alt="Final UI" src="https://github.com/user-attachments/assets/2559c2e5-4d62-492c-9f71-8881a2a4d844" />
-
+<img width="2560" alt="Final UI" src="https://github.com/user-attachments/assets/7eb05d74-48f7-4e6e-83ea-f98812803a7d" />
 
 
