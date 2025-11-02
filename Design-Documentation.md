@@ -269,7 +269,7 @@ flutter pub run build_runner build --delete-conflicting-outputs
 Unit tests verify the correctness of individual components, functions, and classes in isolation. They ensure that each unit of code performs as expected.
 
 ### Testing Results
-<img width="1192" height="624" alt="Testing Results" src="https://github.com/user-attachments/assets/a4e772f7-1cfa-4954-a844-aa03739cd2c0" />
+<img width="1192" alt="Testing Results" src="https://github.com/user-attachments/assets/a4e772f7-1cfa-4954-a844-aa03739cd2c0" />
 
 
 ## 3.1.6 Integration Testing
