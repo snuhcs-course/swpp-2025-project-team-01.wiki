@@ -5,6 +5,7 @@
 |v1.1.0|2025-10-16|Update API specifications|
 |v1.2.0|2025-10-18|Update class diagram according to modification of data model architectures|
 |v1.2.1|2025-10-26|Update system architecture according to modification in inference pipeline|
+|v2.0.0|2025-11-02|Update Testing Plans|
 
 # 2. System Design
 
@@ -171,15 +172,229 @@ The response should be a zip file that includes:
 # 3. Testing Plan
 We will integrate all relevant test-running scripts to our CI pipeline as we finish implementing a compartment, and log the results (coverage) for each push to `main`. The testing plan covers three main components: Frontend (Flutter), Backend (FastAPI), and AI Inference Pipeline (Python).
 
-## 3.1. Unit Tests
-Since we use Flutter as our main framework, we decided to utilize the built-in `flutter_test` library for unit testing in the frontend. We'll strictly separate the testing scripts by functional compartments constituting the frontend, so that we can recognize the problematic compartment from the results of the CI pipeline.
+## 3.1 Frontend
 
-For backend compartments, we will use `pytest`, for unit tests regarding FastAPI components.
+### 3.1.1 Dependencies
 
-## 3.2. Integration Tests
-Again, we'll utilize the built-in `integration_test` package of Flutter for integration tests. We will also derive several behavior-driven scenarios for BDD (Behavior-Driven-Design) testing, and run the tests via `flutter_gherkin` package.
+The following testing packages are used in this project:
 
-We'll make some dummy lectures, and send POST requests with `httpx` package for backend integration testing.
+```yaml
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  mockito: ^5.4.4
+  build_runner: ^2.4.13
+```
 
-## 3.3. Performance Assessment
+
+### 3.1.2 Setup Requirements
+```
+Flutter SDK: ^3.9.2
+Dart SDK: ^3.9.2
+Testing Framework: flutter_test (built-in)
+Mocking Framework: Mockito 5.4.4
+Test Runner: Flutter test runner
+```
+
+### 3.1.3 Directory Structure
+```
+frontend/
+├── test/                          # Unit tests
+│   ├── core/                      # Core functionality tests
+│   │   ├── localization/          # Localization tests
+│   │   └── theme/                 # Theme-related tests
+│   ├── data/                      # Data layer tests
+│   │   ├── hive_manager_test.dart
+│   │   ├── hive_models_test.dart
+│   │   └── models_test.dart
+│   └── features/                  # Feature-specific tests
+│       ├── edit/                  # Edit feature tests
+│       ├── home/                  # Home screen tests
+│       ├── player/                # Player feature tests
+│       │   ├── models/
+│       │   ├── service/
+│       │   ├── mocks.dart
+│       │   └── mocks.mocks.dart
+│       ├── search/                # Search feature tests
+│       ├── settings/              # Settings tests
+│       ├── subjects/              # Subject management tests
+│       └── tags/                  # Tag management tests
+└── integration_test/              # Integration tests
+    └── main_test.dart
+```
+
+### 3.1.4 Running Tests
+
+**Run All Unit Tests**
+```
+flutter test
+```
+**Run Specific Test File**
+```
+flutter test test/features/player/player_controller_test.dart
+```
+
+**Run Tests with Coverage**
+```
+flutter test --coverage
+```
+
+**Run Integration Tests**
+```
+flutter test integration_test/main_test.dart
+```
+
+**Run Tests on a Specific Device**
+```
+flutter test integration_test/main_test.dart -d <device_id>
+```
+
+**Generate Mocks**
+Before running tests that use mocks, ensure mocks are generated:
+```
+flutter pub run build_runner build --delete-conflicting-outputs
+```
+
+## 3.1.5 Unit Tests
+
+Unit tests verify the correctness of individual components, functions, and classes in isolation. They ensure that each unit of code performs as expected.
+
+### Testing Results
+<img width="1192" height="624" alt="Screenshot 2025-11-02 at 1 31 24 PM" src="https://github.com/user-attachments/assets/a4e772f7-1cfa-4954-a844-aa03739cd2c0" />
+
+
+## 3.1.6 Integration Testing
+
+Integration tests verify that different parts of the application work together correctly. They test the app as a whole, including user flows and feature interactions.
+
+### Planned Testing Approach
+
+Integration tests will validate complete user workflows and cross-feature interactions:
+
+**1. User Flow Testing**
+- Onboarding: Tutorial completion and initial setup
+- Lecture Import: Full workflow from file selection to lecture playback
+- Subject Organization: Creating subjects, assigning tags, organizing lectures
+- Playback Session: Loading lecture, adjusting settings, navigating slides
+
+
+**2. Feature Integration**
+- Data flow between layers (UI → Controller → Service → Data)
+- State persistence across screen transitions
+- Settings propagation throughout the app
+- Cross-feature data synchronization
+
+
+**3. Platform Integration**
+- File picker integration
+- Audio playback with device controls
+- PDF rendering and caching
+- Local notifications
+- Background service functionality
+
+
+**4. Data Persistence Scenarios**
+- App state preservation across restarts
+- Settings persistence and restoration
+- Lecture progress tracking
+- Database migration scenarios
+
+
+
+### Planned Test Execution Strategy
+
+**Execution Environment:**
+- Tests run on physical devices or emulators
+- Requires full app initialization with all dependencies
+- Uses real file system and database (not mocked)
+- May include network simulation for offline scenarios
+
+**Test Data Management:**
+- Pre-seeded test data for consistent scenarios
+- Test asset files (sample PDFs, audio files)
+- Cleanup procedures to reset app state between tests
+
+
+
+## 3.2 Backend
+
+### 3.2.1 Dependencies
+```
+requests==2.32.5
+sseclient-py==1.8.0
+fastapi==0.118.3
+sse-starlette==3.0.2
+```
+
+### 3.2.2 Setup Requirements
+
+- Python 3.x
+- FastAPI server running on localhost:8000
+- Test data files (audio and PDF)
+
+
+### 3.2.3 Directory Structure
+```
+backend/
+├── test_api.py                    # API integration tests
+└── test_lecture/                  # Test data files
+    ├── lecture_recording.mp3
+    └── lecture_slides.pdf
+```
+
+
+### 3.2.4 Running Tests
+
+1. Start the backend server:
+```
+cd backend
+uvicorn main:app --reload
+```
+2. Ensure test files exist in backend/test_lecture/:
+```
+lecture_recording.mp3
+lecture_slides.pdf
+```
+3. Run Tests:
+```
+cd backend
+python test_api.py
+```
+
+### 3.2.5 Testing Approach
+
+The backend uses integration testing approach with a single comprehensive test script that validates the entire API workflow. 
+```
+Test File: test_api.py
+```
+
+### 3.2.6 Test Coverage
+
+We have checked all functionalities and endpoints reached, and covered 100% of our backend code.
+
+**Endpoints Tested:**
+- GET / - Root redirect endpoint
+- POST /api/synchronize/stream - Main processing endpoint with SSE
+- GET /api/synchronize/status/{job_id} - Job status query
+- GET /api/synchronize/download/{job_id} - Result download
+
+**Functionality Validated:**
+- Multipart file upload (audio + PDF)
+- Server-Sent Events (SSE) streaming
+- Progress tracking across pipeline stages
+- Asynchronous processing with job IDs
+- ZIP file generation and download
+- Output file structure validation
+- Error handling and reporting
+
+**Pipeline Components Tested:**
+- ASR (Automatic Speech Recognition)
+- Slide-audio matching/synchronization
+- TTS (Text-to-Speech) generation
+- Audio format conversion (to Opus)
+- JSON timestamp generation
+
+## 3.3 AI Pipeline Performance Assessment
 We plan to come up with some relevant metrics and setup a comprehensive pipeline to measure the performance of our AI-powered synchronization. The testing scripts will be written using `pytest` framework.
