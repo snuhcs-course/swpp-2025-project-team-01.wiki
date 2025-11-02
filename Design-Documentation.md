@@ -206,31 +206,7 @@ Test Runner: Flutter test runner
 ```
 
 ### 3.1.3 Directory Structure
-```
-frontend/
-├── test/                          # Unit tests
-│   ├── core/                      # Core functionality tests
-│   │   ├── localization/          # Localization tests
-│   │   └── theme/                 # Theme-related tests
-│   ├── data/                      # Data layer tests
-│   │   ├── hive_manager_test.dart
-│   │   ├── hive_models_test.dart
-│   │   └── models_test.dart
-│   └── features/                  # Feature-specific tests
-│       ├── edit/                  # Edit feature tests
-│       ├── home/                  # Home screen tests
-│       ├── player/                # Player feature tests
-│       │   ├── models/
-│       │   ├── service/
-│       │   ├── mocks.dart
-│       │   └── mocks.mocks.dart
-│       ├── search/                # Search feature tests
-│       ├── settings/              # Settings tests
-│       ├── subjects/              # Subject management tests
-│       └── tags/                  # Tag management tests
-└── integration_test/              # Integration tests
-    └── main_test.dart
-```
+Identical to frontend/lib file directory structure, each test file in the format *_test.dart.
 
 ### 3.1.4 Running Tests
 
