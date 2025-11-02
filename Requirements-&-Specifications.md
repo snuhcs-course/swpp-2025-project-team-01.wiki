@@ -45,7 +45,7 @@ We have explored several note-taking helper applications and audio transcription
 |Main Scenario|1. User starts the app|
 ||2. User taps the menu button to open the menu bar|
 ||3. User taps 'create lecture' button|
-||4. User provides the identifiers (subject, week, name), an audio file (m4a), and a lecture slide file (pdf)|
+||4. User provides the identifiers (subject, week, name), one or more audio files (m4a), and a lecture slide file (pdf)|
 ||5. User waits for the synchronized lecture material to be generated (presumably in background)|
 ||6. User taps the lecture in the main screen and plays the synchronized lecture material|
 |Extensions|3a. If user did not provide the audio file in m4a format, throw an error message|
@@ -69,7 +69,7 @@ We have explored several note-taking helper applications and audio transcription
 ||3. Everything disappears from the screen except the lecture and toggle bar for viewing the transcript|
 ||4. User can tap the screen to view the play/pause button and the play bar|
 |Extensions|3a. User can tap the button to the right to view the lecture transcript|
-||3b. User can select to view the transcript in either Korean or English using the blue button at the top of the transcript window.|
+||3b. User can select to view the transcript in either Korean or English using the button at the top of the transcript window.|
 ||4a. User can toggle the subtitles (lecture transcript, sentence by sentence) on or off|
 ||4b. User can swipe up from the bottom to open the lecture slide bar, then tap a slide to jump to that point in the lecture|
 ||4c. User can skip 15 seconds forward or backward using buttons placed on either side of the play/pause button.|
@@ -141,10 +141,10 @@ We have explored several note-taking helper applications and audio transcription
 |Main Scenario|1. User taps the menu button to open the menu bar|
 ||2. User taps 'settings' menu to enter settings mode|
 ||3. User taps 'display mode'/'TTS'/'accessibility'/'language' to enter each modes|
-|Extensions|3-a. User can change display mode (light/dark/system setting) in display mode screen|
-||3-b. User can change the gender of TTS in TTS screen|
-||3-c. User can toggle high contrast/reduce actions/highlighting subtitle on or off in accessibility screen|
-||3-d. User can modify the language of the app (Korean/English) in language screen|
+|Extensions|3a. User can change display mode (light/dark/system setting) in display mode screen|
+||3b. User can change the gender of TTS in TTS screen|
+||3c. User can toggle high contrast/reduce actions/highlighting subtitle on or off in accessibility screen|
+||3d. User can modify the language of the app (Korean/English) in language screen|
 
 |Goal|User wants to see help on how to use the app|
 |:---:|:---|
