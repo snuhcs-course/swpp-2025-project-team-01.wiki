@@ -12,7 +12,7 @@
 ## 2.1. System Architecture
 We divided the system architecture of Re:View into two parts, frontend and backend.
 - Frontend: We decided to use Flutter for cross-platform framework of our application Re:View.
-- Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models from NVIDIA, Hunyuan-7B, and Kokoro TTS model.
+- Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models from NVIDIA (Parakeet TDT 0.6B for ASR and NeMo Retriever ColEmbedder for slide matching), Tencent Hunyuan-MT-7B-fp8 (FP8 quantized translation model), and Kokoro TTS.
 
 <p align="center">
 <img width="678" height="320" alt="system architecture" src="https://github.com/user-attachments/assets/cbe3dc2e-47d9-41de-8ab5-3ff0cf288c37" />
@@ -99,7 +99,8 @@ Server-Sent Events (SSE) stream with JSON data.
 - `uploading` - Files uploaded, waiting for processing
 - `processing_asr` - ASR (speech-to-text) in progress (10-40%)
 - `processing_matching` - Slide matching in progress (40-70%)
-- `processing_tts` - TTS (text-to-speech) generation in progress (70-95%)
+- `processing_translation` - Translation (English to Korean) in progress (70-80%)
+- `processing_tts` - TTS (text-to-speech) generation in progress (80-95%)
 - `creating_output` - Creating final output ZIP file (95-100%)
 - `completed` - Job completed successfully
 - `failed` - Job failed with error
@@ -134,7 +135,7 @@ The response should be a zip file that includes:
 {
   "metadata": {
     "total_sentences": 421,
-    "total_duration": 3293.6,
+    "total_duration": 3293600,
     "voice": "af_heart",
     "speed": 1.0,
     "language_code": "a",
@@ -144,10 +145,13 @@ The response should be a zip file that includes:
     {
       "sentence_id": 1,
       "text": " Hello, everybody.",
+      "text_kor": " 안녕하세요, 여러분.",
       "slide_number": 1,
-      "start_time": 0.0,
-      "end_time": 1.95,
-      "duration": 1.95
+      "start_time": 0,
+      "end_time": 1950,
+      "duration": 1950,
+      "original_start_time": 120,
+      "original_end_time": 3450
     }
   ]
 }
@@ -155,7 +159,7 @@ The response should be a zip file that includes:
 
 **Metadata Fields**
 - `total_sentences` (number): Total number of sentences processed
-- `total_duration` (number): Total audio duration in seconds
+- `total_duration` (integer): Total audio duration in milliseconds
 - `voice` (string): Voice model used for TTS
 - `speed` (number): Playback speed multiplier
 - `language_code` (string): Language code
@@ -163,11 +167,14 @@ The response should be a zip file that includes:
 
 **Timestamp Fields**
 - `sentence_id` (number): Sequential identifier assigned to each sentence
-- `text` (string): Transcribed text of the sentence
+- `text` (string): Transcribed text of the sentence (English)
+- `text_kor` (string): Korean translation of the sentence (optional, if translation is enabled)
 - `slide_number` (number): Slide number most associated with the sentence
-- `start_time` (number): Start time in seconds
-- `end_time` (number): End time in seconds
-- `duration` (number): Sentence duration in seconds
+- `start_time` (integer): Start time in milliseconds (TTS-generated audio)
+- `end_time` (integer): End time in milliseconds (TTS-generated audio)
+- `duration` (integer): Sentence duration in milliseconds (TTS-generated audio)
+- `original_start_time` (integer): Original start time from ASR in milliseconds
+- `original_end_time` (integer): Original end time from ASR in milliseconds
 
 # 3. Testing Plan
 We have integrate all relevant test-running scripts to our CI pipeline, which is run every time a member opens a pull request. The test is done automatically, and its failure would mean potential pending before the PR is merged. The testing plan covers three main components: Frontend (Flutter & Linter), Backend (FastAPI), and AI Inference Pipeline (Python).
@@ -366,7 +373,7 @@ sse-starlette==3.0.2
 ### 3.2.3 Directory Structure
 ```
 backend/
-├── test_api.py                    # API integration tests
+├── test.py                        # API integration tests
 └── test_lecture/                  # Test data files
     ├── lecture_recording.mp3
     └── lecture_slides.pdf
@@ -388,14 +395,14 @@ lecture_slides.pdf
 3. Run Tests:
 ```
 cd backend
-python test_api.py
+python test.py
 ```
 
 ### 3.2.5 Testing Approach
 
-The backend uses integration testing approach with a single comprehensive test script that validates the entire API workflow. 
+The backend uses integration testing approach with a single comprehensive test script that validates the entire API workflow.
 ```
-Test File: test_api.py
+Test File: test.py
 ```
 
 ### 3.2.6 Test Coverage
@@ -420,6 +427,7 @@ We have checked all functionalities and endpoints reached, and covered 100% of o
 **Pipeline Components Tested:**
 - ASR (Automatic Speech Recognition)
 - Slide-audio matching/synchronization
+- Translation (English to Korean)
 - TTS (Text-to-Speech) generation
 - Audio format conversion (to Opus)
 - JSON timestamp generation
