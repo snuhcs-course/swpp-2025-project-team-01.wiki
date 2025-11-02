@@ -15,7 +15,7 @@ We divided the system architecture of Re:View into two parts, frontend and backe
 - Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models from NVIDIA, Hunyuan-7B, and Kokoro TTS model.
 
 <p align="center">
-<img width="498" height="352" alt="image" src="https://github.com/user-attachments/assets/1f7c5b3d-8d13-429a-8b50-6adfd89710b8" />
+<img width="678" height="320" alt="system architecture" src="https://github.com/user-attachments/assets/cbe3dc2e-47d9-41de-8ab5-3ff0cf288c37" />
 </p>
 
 ## 2.2. Class Diagrams and Data Models
