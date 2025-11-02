@@ -211,6 +211,36 @@ We have explored several note-taking helper applications and audio transcription
   - When: The user taps the button corresponding to the desired lecture at the main screen and rotates the phone to a horizontal orientation.
   - Then: The lecture is played horizontally with only the essential toggle buttons for a focused review.
 
+**Changing transcript language**
+
+- User Story
+  - As a Korean user who has difficulties with English, I want to view the transcript in Korean.
+
+- User Acceptance Criteria
+  - Given: The user is playing the lecture.
+  - When: The user taps the blue button at the top of the transcript section (ENG->KOR).
+  - Then: The transcript is modified to Korean.
+
+**Changing original/TTS audio mode**
+
+- User Story
+  - As a user who has difficulty understanding the original audio, I want to take the lecture with TTS audio.
+
+- User Acceptance Criteria
+  - Given: The user is playing the lecture with the original audio.
+  - When: The user taps the TTS button.
+  - Then: The lecture is played with TTS audio.
+
+**Changing the play speed**
+
+- User Story
+  - As a user, I want to take the lecture with higher speed.
+
+- User Acceptance Criteria
+  - Given: The user is playing the lecture.
+  - When: The user taps the lecture speed button, and select the prefered speed.
+  - Then: The lecture is played with that modified speed.
+
 ### 5.2.3. Organizing the Lectures
 
 **Category (Subject) annotation**
@@ -252,6 +282,86 @@ We have explored several note-taking helper applications and audio transcription
   - Given: The user has some subjects marked as favorites.
   - When: The user taps at 'favorites' button located next to the 'filter' button.
   - Then: Only the subjects marked as favorites should remain on the main screen.
+
+**Editing lectures**
+
+- User Story
+  - As a user, I want to edit the identifier of the lecture.
+
+- User Acceptance Criteria
+  - Given: The user has the lecture to be edited, and at the home screen.
+  - When: The user tap-and-holds the lecture, and edit the name/week or subject.
+  - Then: The lecture's name/week should be modified, and the lecture should appear in changed subject.
+
+**Deleting lectures**
+
+- User Story
+  - As a user, I want to delete the lecture.
+
+- User Acceptance Criteria
+  - Given: The user has the lecture to be deleted, and at the home screen.
+  - When: The user tap-and-holds the lecture, and delete the lecture.
+  - Then: The lecture should be deleted.
+
+**Editing subjects**
+
+- User Story
+  - As a user, I want to edit the names of the subjects/the order of the subjects/the order of the lectures in the subject.
+
+- User Acceptance Criteria
+  - Given: The user has the subject to be edited, and at the subjects edit screen.
+  - When: The user enters to subject edit screen, reorders lectures/subjects by drag-and-drop ,and edit name/tags in dialog (long-press the subject's header).
+  - Then: The subjects' name/tags/order and the order of lectures in the subject should be modified.
+
+**Creating subjects**
+
+- User Story
+  - As a user, I want to create a subject.
+
+- User Acceptance Criteria
+  - Given: The user wants to create a new subject, and at the subjects edit screen.
+  - When: The user taps the top-right plus button, and enter appropriate name/tags.
+  - Then: The new lecture should be made.
+
+**Deleting subjects**
+
+- User Story
+  - As a user, I want to delete the lecture.
+
+- User Acceptance Criteria
+  - Given: The user has the lecture to be deleted, and at the subjects edit screen.
+  - When: The user tap-and-holds the subject's header, and delete the lecture.
+  - Then: The subject should be deleted.
+
+**Editing tags**
+
+- User Story
+  - As a user, I want to edit the color theme and the name of a tag.
+
+- User Acceptance Criteria
+  - Given: The user has the color theme/tag to be edited, and at the tags edit screen.
+  - When: The user taps a new color theme, select the tag, and edit the name.
+  - Then: The tag color theme should be changed, and the name of the tag should be modified.
+
+**Deleting tags**
+
+- User Story
+  - As a user, I want to delete the lecture.
+
+- User Acceptance Criteria
+  - Given: The user has the tag to be deleted, and at the tags edit screen.
+  - When: The user select the tag, and taps the tag deleting button.
+  - Then: The tag should be deleted.
+
+**Creating tags**
+
+- User Story
+  - As a user, I want to create a new tag.
+
+- User Acceptance Criteria
+  - Given: The user wants to create a new tag, and at the tags edit screen.
+  - When: The user taps plus button beside the existing tags, and enter the name.
+  - Then: The new tag should be made.
 
 ### 5.2.4. Accessibility Features
 
@@ -305,13 +415,12 @@ TBD
 **TTS configurations**
 
 - User Story
-  - As a user who thinks current lecture audio is too fast/slow, I want to control the TTS speed, so that I can better understand the lecture.
-  - As a user who is unpleasant with current lecture audio, I want to listen to TTS audio in a different gender or accent, so that the experience is more enjoyable.
+  - As a user who is unpleasant with current lecture audio, I want to listen to TTS audio in a different gender, so that the experience is more enjoyable.
 
 - User Acceptance Criteria
   - Given: The user is at the settings screen.
-  - When: The user taps the TTS configurations button, and chooses the preferred configurations.
-  - Then: From now on, the generated lecture materials should follow the selected configurations (not applied retroactively)
+  - When: The user taps the TTS gender button, and chooses the preferred gender.
+  - Then: From now on, the generated lecture materials should follow the selected gender TTS (not applied retroactively)
 
 **Help**
 
