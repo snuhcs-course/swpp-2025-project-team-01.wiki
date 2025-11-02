@@ -170,7 +170,7 @@ The response should be a zip file that includes:
 - `duration` (number): Sentence duration in seconds
 
 # 3. Testing Plan
-We will integrate all relevant test-running scripts to our CI pipeline as we finish implementing a compartment, and log the results (coverage) for each push to `main`. The testing plan covers three main components: Frontend (Flutter), Backend (FastAPI), and AI Inference Pipeline (Python).
+We have integrate all relevant test-running scripts to our CI pipeline, which is run every time a member opens a pull request. The test is done automatically, and its failure would mean potential pending before the PR is merged. The testing plan covers three main components: Frontend (Flutter & Linter), Backend (FastAPI), and AI Inference Pipeline (Python).
 
 ## 3.1 Frontend
 
@@ -316,6 +316,34 @@ Integration tests will validate complete user workflows and cross-feature intera
 - Test asset files (sample PDFs, audio files)
 - Cleanup procedures to reset app state between tests
 
+
+## 3.1.7 Static Analysis (Linter)
+
+### Purpose
+Static analysis ensures code quality, consistency, and adherence to best practices through automated linting rules. The Flutter project uses `flutter_lints` for comprehensive Dart and Flutter-specific code analysis. Every member is encouraged to run `dart format .` before making a commit, and resolve every linter warning before pushing.
+
+### Linter Configuration
+
+**Package:** `flutter_lints: ^5.0.0`
+
+**Configuration File:** `analysis_options.yaml`
+
+**Base Rule Set:** `package:flutter_lints/flutter.yaml`
+
+### Analyzer Settings
+
+**Excluded Files:**
+- `**/*.g.dart` - Generated files (build_runner)
+- `**/*.freezed.dart` - Freezed generated files
+- `**/*.gr.dart` - AutoRoute generated files
+- `lib/generated/**` - All generated code
+- `build/**` - Build artifacts
+
+**Strict Mode:**
+```yaml
+language:
+  strict-casts: true        # Forbid implicit casting
+  strict-raw-types: true    # Require type arguments
 
 
 ## 3.2 Backend
