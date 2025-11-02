@@ -1718,3 +1718,62 @@ Summarized by 최은우
   - Implement 'unclassified' lecture functionality
   - Debug tutorial screen error
 - Existent blockers: None
+
+
+
+# 2025-11-02 (10:00 - 10:10)
+Summarized by 최은우
+
+**곽민수**
+- Progress of yesterday:
+  - Fix error on original timestamp
+- Plans for today:
+  - Prepare the iter 3 submission
+  - Revise backend docs
+  - Implement batch processing
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - Film the demo video for iteration 3 submission
+  - Prepare schedule for iteration 4
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Finished implementing test code of subjects_edit_screen.dart, tags_edit_screen.dart
+  - Implemented feature changing subjects' order
+  - Refined tags_edit_screen.dart UI design
+  - Removed TTS speed feature
+- Plans for today:
+  - Fix tutorial screen bugs (it appears when lecture form has done)
+  - Unify widgets’ designs
+  - Write design docs (frontend class diagram, UAC, Figma)
+  - Plan for iteration 4
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Add audio source toggle button
+  - Fix minor error in player
+  - Connect between thumbnail cache and pdf cache
+  - Enhance player view
+- Plans for today:
+  - Review our app
+  - Prepare demo video
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Added features to loading ui (user-friendly messages, make collapsed widget movable, add routing)
+  - Implemented 'unclassified' lecture functionality
+  - Debugged tutorial screen error
+  - Implemented thumbnail caching manager
+- Plans for today:
+  - Fix bugs on subjects_edit_screen
+  - Participate in iter3 wrapup meeting
+  - Prepare for iter3 submission
+- Existent blockers: None
+
