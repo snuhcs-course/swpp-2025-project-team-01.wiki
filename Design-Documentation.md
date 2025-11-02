@@ -23,7 +23,7 @@ We divided the system architecture of Re:View into two parts, frontend and backe
 ### 2.2.1. Frontend
 
 <p align="center">
-<img width="4800" alt="class_diag_front" src="https://github.com/user-attachments/assets/1237b568-aa92-4850-bc8c-e196f421648b" />
+<img width="5671" height="5672" alt="Untitled diagram-2025-11-02-141713" src="https://github.com/user-attachments/assets/fbb3daac-7a74-4fea-aa6c-83430aa07969" />
 </p>
 
 ### 2.2.2. Backend
