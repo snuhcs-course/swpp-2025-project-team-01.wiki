@@ -397,4 +397,4 @@ We have checked all functionalities and endpoints reached, and covered 100% of o
 - JSON timestamp generation
 
 ## 3.3 AI Pipeline Performance Assessment
-We plan to come up with some relevant metrics and setup a comprehensive pipeline to measure the performance of our AI-powered synchronization. The testing scripts will be written using `pytest` framework.
+We have came up with some relevant metrics and a comprehensive pipeline to measure the performance of our AI-powered synchronization. Because it is one of the most important technical points of our project, we have allocated a separate document to explain this metric. Please refer to https://github.com/snuhcs-course/swpp-2025-project-team-01/wiki/Slide-Matching-Algorithm .
