@@ -434,7 +434,13 @@ We have explored several note-taking helper applications and audio transcription
 
 **Emphasize subtitles**
 
-TBD
+- User Story
+  - As a user who has highly nearsighted, I want the subtitles to be in larger & bolder font, so that I can read the subtitles better.
+
+- User Acceptance Criteria
+  - Given: The user is at the accessibility features screen of settings section.
+  - When: The user enables emphasized subtitles, and then plays a lecture with subtitles enabled.
+  - Then: The subtitles are enhanced in readability due to changes in the size and boldness of the font.
 
 ### 5.2.5. Settings
 
