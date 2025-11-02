@@ -344,7 +344,7 @@ Static analysis ensures code quality, consistency, and adherence to best practic
 language:
   strict-casts: true        # Forbid implicit casting
   strict-raw-types: true    # Require type arguments
-
+```
 
 ## 3.2 Backend
 
