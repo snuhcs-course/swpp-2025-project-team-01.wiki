@@ -3,7 +3,8 @@
 |:---:|:---:|:---:|
 |v1.0.0|2025-10-02|Initial Document|
 |v1.1.0|2025-10-19|Update user stories & UI wireframe|
-|v1.2.0|2025-11-02|Update use case & UAC |
+|v1.2.0|2025-11-02|Update use cases|
+|v1.2.1|2025-11-02|Choose user stories for UAT|
 
 # 2. Project Abstract
 Currently, students who wish to use lecture recordings for later review suffer from background noise, poor audio quality, or the blending of digressions with core lecture contents. These issues become even more significant for students with language barriers, disabilities, or difficulties keeping up with fast-paced content. In addition, lecturers also face diverse problems when having to deliver online lectures produced from screen recordings. To address these challenges, we present Re:View, a mobile application that takes in raw lecture recordings and lecture slides to refine them into structured, accessible study materials. By combining audio cleanup, accurate transcription, and alignment with lecture slides, our program turns scattered contents into a clear, reusable and comprehensive lecture resource presented in a video-like format. Re:View also provides refined lecture transcripts along with automatic annotations for those with disabilities. To summarize, Re:View is a seamless review tool that makes learning easier, more efficient, and more inclusive for everyone involved in education, regardless of their role.
@@ -212,6 +213,21 @@ We have explored several note-taking helper applications and audio transcription
   - When: The user taps the button corresponding to the desired lecture at the main screen and rotates the phone to a horizontal orientation.
   - Then: The lecture is played horizontally with only the essential toggle buttons for a focused review.
 
+**Synchronized seeking**
+
+- User Story
+  - As a user who only wants to review some specific part of the lecture, I want to seek to a specific slide or a sentence, so that I can save my time trying to find where the wanted part is.
+
+- User Acceptance Criteria (slide-wise seek)
+  - Given: The slide roll is visible to the user.
+  - When: The user taps at an arbitrary slide that he or she wants to seek to.
+  - Then: The lecture is played synchronously from the first sentence that matched to the selected slide.
+
+- User Acceptance Criteria (sentence-wise seek)
+  - Given: The transcript is visible to the user.
+  - When: The user taps at an arbitrary sentence that he or she wants to seek to.
+  - Then: The lecture is played synchronously from the selected sentence.
+
 **Changing transcript language**
 
 - User Story
@@ -222,15 +238,25 @@ We have explored several note-taking helper applications and audio transcription
   - When: The user taps the blue button at the top of the transcript section (ENG->KOR).
   - Then: The transcript is modified to Korean.
 
-**Changing original/TTS audio mode**
+**Bilingual subtitles**
 
 - User Story
-  - As a user who has difficulty understanding the original audio, I want to take the lecture with TTS audio.
+  - As a Korean user who has difficulties with English, I want to watch the lecture with Korean subtitles.
 
 - User Acceptance Criteria
-  - Given: The user is playing the lecture with the original audio.
-  - When: The user taps the TTS button.
-  - Then: The lecture is played with TTS audio.
+  - Given: The user is playing the lecture in a horizontal view with subtitles turned on in English.
+  - When: The user taps the blue button at the top of the transcript section (ENG->KOR).
+  - Then: The subtitles start to show in Korean.
+
+**Changing between TTS/original audio**
+
+- User Story
+  - As a user who thinks the transcribed sentence is a bit odd, I want to clarify it by listening to the original audio of the moment.
+
+- User Acceptance Criteria
+  - Given: The user is playing the lecture with the TTS audio.
+  - When: The user taps the audio change button.
+  - Then: The lecture is played with original audio of the moment.
 
 **Changing the play speed**
 
@@ -272,7 +298,7 @@ We have explored several note-taking helper applications and audio transcription
 - User Acceptance Criteria
   - Given: The user has already annotated the subjects with various tags.
   - When: The user opens the filter tab, and taps at the desired tags.
-  - Then: Only the subjects with all of the specified tags should remain on the main screen.
+  - Then: Only the subjects with all of the specified tags remain on the main screen.
 
 **Viewing subjects by favorites**
 
@@ -283,6 +309,26 @@ We have explored several note-taking helper applications and audio transcription
   - Given: The user has some subjects marked as favorites.
   - When: The user taps at 'favorites' button located next to the 'filter' button.
   - Then: Only the subjects marked as favorites should remain on the main screen.
+
+**Searching lectures**
+
+- User Story
+  - As a user who cannot find my desired lecture, I want to get some help finding my lecture, so that I can start watching my lecture.
+
+- User Acceptance Criteria (search by title)
+  - Given: The user knows the title of the lecture.
+  - When: The user taps at the search icon and types the title.
+  - Then: The desired lecture appears, and is ready for playing.
+
+- User Acceptance Criteria (search by subject)
+  - Given: The user knows the subject of the lecture.
+  - When: The user taps at the search icon and types the subject.
+  - Then: The lectures within searched subject appears, and the user can find the desired lecture.
+
+- User Acceptance Criteria (search by filter)
+  - Given: The user knows some characteristics that are present as subject tags in the app.
+  - When: The user opens the filter tab and selects relevant tags.
+  - Then: Only the subjects containing all of the selected tags remain on the main screen, including the one that contains the user's desired lecture.
 
 **Editing lectures**
 
@@ -366,15 +412,15 @@ We have explored several note-taking helper applications and audio transcription
 
 ### 5.2.4. Accessibility Features
 
-**High contrast mode**
+**High-contrast mode**
 
 - User Story
-  - As a user with bad eyesight, I want the text to be high-contrasted with respect to the background, so that the text to be more clearly visible.
+  - As a user with bad eyesight, I want the contents to be high-contrasted with respect to the background, so that the contents are more clearly visible.
 
 - User Acceptance Criteria
   - Given: The user is at the accessibility features screen of settings section.
   - When: The user enables high contrast mode by tapping at the switch.
-  - Then: The contrast between the background and the text becomes higher, so that the text is better visible.
+  - Then: All contents of the app (including lecture slides) becomes high-contrasted.
 
 **Diminish animation & motion effects**
 
@@ -433,8 +479,14 @@ TBD
   - When: The user taps the help button.
   - Then: The screen should display the help document in the set language.
 
-## 5.3. User Acceptance Test
-TBD
+## 5.3. User Acceptance Test (UAT)
+We will use 5 following user stories for the user acceptance test:
+
+- **Synchronized seeking**
+- **Bilingual subtitles**
+- **Searching lectures**
+- **Changing between TTS/original audio**
+- **High-contrast mode**
 
 # 6. Non-Functional Requirements
 |Requirement|Description|
