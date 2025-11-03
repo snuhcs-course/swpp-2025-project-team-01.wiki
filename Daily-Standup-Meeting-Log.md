@@ -1,5 +1,8 @@
-# 2025-09-24 (10:00 - 10:10)
-Summarized by 곽민수
+# Iteration 1(09/24 ~ 10/05, PM: 곽민수)
+<details>
+<summary>2025-09-24 (10:00 - 10:10)</summary>
+
+#### Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
@@ -46,8 +49,12 @@ Summarized by 곽민수
   - image extraction is a tiring task - it faces a lot of network/cookie related errors, to which there isn't really direct solvency
   -> will take too long for me alone to finish this task, and so will distribute the task to team members
 
-# 2025-09-25 (10:00 - 10:10)
-Summarized by 곽민수
+</details>
+
+<details>
+<summary>2025-09-25 (10:00 - 10:10)</summary>
+
+#### Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
@@ -96,8 +103,12 @@ Summarized by 곽민수
   - Write user story
 - Existent Blockers: none
 
-# 2025-09-26 (10:00 - 10:10)
-Summarized by 곽민수
+</details>
+
+<details>
+<summary>2025-09-26 (10:00 - 10:10)</summary>
+
+#### Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
@@ -136,8 +147,12 @@ Summarized by 곽민수
   - Research about asr models and sentence recognition within scripts
 - Existent Blockers: none
 
-# 2025-09-27 (10:00 - 10:10)
-Summarized by 곽민수
+</details>
+
+<details>
+<summary>2025-09-27 (10:00 - 10:10)</summary>
+
+#### Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
@@ -176,8 +191,12 @@ Summarized by 곽민수
   - Research about asr models and sentence recognition within scripts
 - Existent Blockers: none
 
-# 2025-09-28 (10:00 - 10:10)
-Summarized by 곽민수
+</details>
+
+<details>
+<summary>2025-09-28 (10:00 - 10:10)</summary>
+
+#### Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
@@ -213,8 +232,12 @@ Summarized by 곽민수
   - Edit Figma UI
 - Existent Blockers: none
 
-# 2025-09-29 (10:00 - 10:10)
-Summarized by 곽민수
+</details>
+
+<details>
+<summary>2025-09-29 (10:00 - 10:10)</summary>
+
+#### Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
@@ -248,8 +271,12 @@ Summarized by 곽민수
   - Run tests of defluency / sentence wise summarization models
 - Existent Blockers: none
 
-# 2025-09-30 (10:00 - 10:10)
-Summarized by 곽민수
+</details>
+
+<details>
+<summary>2025-09-30 (10:00 - 10:10)</summary>
+
+#### Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
@@ -291,8 +318,12 @@ Summarized by 곽민수
   - Create frontend page files according to UI wireframe such that co-coding is possible without having to face conflicts & distribute the work
 - Existent Blockers: none
 
-# 2025-10-01 (10:00 - 10:10)
-Summarized by 곽민수
+</details>
+
+<details>
+<summary>2025-10-01 (10:00 - 10:10)</summary>
+
+#### Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
@@ -335,8 +366,12 @@ Summarized by 곽민수
   - Create frontend page files according to UI wireframe such that co-coding is possible without having to face conflicts & distribute the work
 - Existent Blockers: Incomplete UI wireframe - unable to configure frontend
 
-# 2025-10-02 (10:00 - 10:10)
-Summarized by 곽민수
+</details>
+
+<details>
+<summary>2025-10-02 (10:00 - 10:10)</summary>
+
+#### Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
@@ -380,8 +415,12 @@ Summarized by 곽민수
   - Discuss and fill out parts of design documentation
 - Existent Blockers: none
 
-# 2025-10-03 (10:00 - 10:10)
-Summarized by 곽민수
+</details>
+
+<details>
+<summary>2025-10-03 (10:00 - 10:10)</summary>
+
+#### Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
@@ -427,8 +466,12 @@ Summarized by 곽민수
   - Improve frontend / figma design
 - Existent Blockers: none
 
-# 2025-10-04 (10:00 - 10:10)
-Summarized by 곽민수
+</details>
+
+<details>
+<summary>2025-10-04 (10:00 - 10:10)</summary>
+
+#### Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
@@ -474,8 +517,12 @@ Summarized by 곽민수
   - Review demo app to submit for iter1
 - Existent Blockers: none
 
-# 2025-10-05 (10:00 - 10:10)
-Summarized by 곽민수
+</details>
+
+<details>
+<summary>2025-10-05 (10:00 - 10:10)</summary>
+
+#### Summarized by 곽민수
 
 **곽민수**
 - Progress of Yesterday:
@@ -521,8 +568,13 @@ Summarized by 곽민수
   - Add logo & captions to the demo video
 - Existent Blockers: none
 
-# 2025-10-06 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+# Iteration 2(10/06 ~ 10/19, PM: 정상현)
+<details>
+<summary>2025-10-06 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**
 - Progress of Yesterday:
@@ -571,8 +623,12 @@ Summarized by 정상현
   - Try running google ars
 - Existent Blockers:
 
-# 2025-10-07 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-07 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**
 - Progress of Yesterday:
@@ -615,8 +671,12 @@ Summarized by 정상현
   - Review dp algorithm for slide-matching
 - Existent Blockers: None
 
-# 2025-10-08 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-08 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**
 - Progress of Yesterday:
@@ -659,8 +719,12 @@ Summarized by 정상현
   - Look through slide-matching algorithm
 - Existent Blockers: None
 
-# 2025-10-09 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-09 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**
 - Progress of Yesterday:
@@ -702,8 +766,12 @@ Summarized by 정상현
   - Continue to review dp algorithm for slide-matching
 - Existent Blockers: None
 
-# 2025-10-10 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-10 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**
 - Progress of Yesterday:
@@ -745,8 +813,12 @@ Summarized by 정상현
   - Finish patching frontend home, search, shared files
 - Existent Blockers: None
 
-# 2025-10-11 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-11 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
@@ -794,8 +866,12 @@ Summarized by 정상현
 
 ---
 
-# 2025-10-12 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-12 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
@@ -837,8 +913,12 @@ Summarized by 정상현
 
 ---
 
-# 2025-10-13 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-13 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
@@ -877,8 +957,12 @@ Summarized by 정상현
 
 ---
 
-# 2025-10-14 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-14 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
@@ -921,8 +1005,12 @@ Summarized by 정상현
 
 ---
 
-# 2025-10-15 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-15 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
@@ -968,8 +1056,12 @@ Summarized by 정상현
 
 ---
 
-# 2025-10-16 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-16 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
@@ -1015,8 +1107,12 @@ Summarized by 정상현
 
 ---
 
-# 2025-10-17 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-17 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
@@ -1058,8 +1154,12 @@ Summarized by 정상현
 
 ---
 
-# 2025-10-18 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-18 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
@@ -1106,8 +1206,12 @@ Summarized by 정상현
 
 ---
 
-# 2025-10-19 (10:00 - 10:10)
-Summarized by 정상현
+</details>
+
+<details>
+<summary>2025-10-19 (10:00 - 10:10)</summary>
+
+#### Summarized by 정상현
 
 **곽민수**  
 - Progress of Yesterday:  
@@ -1152,10 +1256,13 @@ Summarized by 정상현
   - Review iter2 submission 
 - Existent Blockers: None
 
+</details>
 
+# Iteration 3(10/20 ~ 11/02, PM: 최은우)
+<details>
+<summary>2025-10-20 (10:00 - 10:10)</summary>
 
-# 2025-10-20 (10:00 - 10:10)
-Summarized by 최은우
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1196,10 +1303,12 @@ Summarized by 최은우
   - Participate in iter3 kickoff meeting
 - Existent blockers: None
 
+</details>
 
+<details>
+<summary>2025-10-21 (10:00 - 10:10)</summary>
 
-# 2025-10-21 (10:00 - 10:10)
-Summarized by 최은우
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1237,9 +1346,12 @@ Summarized by 최은우
   - List up Unit Test for home, search screen
 - Existent blockers: None
 
+</details>
 
-# 2025-10-22 (10:00 - 10:10)
-Summarized by 최은우
+<details>
+<summary>2025-10-22 (10:00 - 10:10)</summary>
+
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1278,9 +1390,12 @@ Summarized by 최은우
   - Implement Unit Test for search screen
 - Existent blockers: None
 
+</details>
 
-# 2025-10-23 (10:00 - 10:10)
-Summarized by 최은우
+<details>
+<summary>2025-10-23 (10:00 - 10:10)</summary>
+
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1323,9 +1438,12 @@ Summarized by 최은우
   - Prepare TA Meeting Presentation Materials
 - Existent blockers: None
 
+</details>
 
-# 2025-10-24 (10:00 - 10:10)
-Summarized by 최은우
+<details>
+<summary>2025-10-24 (10:00 - 10:10)</summary>
+
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1369,10 +1487,12 @@ Summarized by 최은우
   - Design and implement loading UI widget
 - Existent blockers: None
 
+</details>
 
+<details>
+<summary>2025-10-25 (10:00 - 10:10)</summary>
 
-# 2025-10-25 (10:00 - 10:10)
-Summarized by 최은우
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1412,10 +1532,12 @@ Summarized by 최은우
   - Add details regarding loading UI widget (collapsing etc)
 - Existent blockers: None
 
+</details>
 
+<details>
+<summary>2025-10-26 (10:00 - 10:10)</summary>
 
-# 2025-10-26 (10:00 - 10:10)
-Summarized by 최은우
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1455,10 +1577,12 @@ Summarized by 최은우
   - Prepare and hold iter3 catchup meeting (9PM)
 - Existent blockers: None
 
+</details>
 
+<details>
+<summary>2025-10-27 (10:00 - 10:10)</summary>
 
-# 2025-10-27 (10:00 - 10:10)
-Summarized by 최은우
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1499,9 +1623,12 @@ Summarized by 최은우
   - Peer Review
 - Existent blockers: None
 
+</details>
 
-# 2025-10-28 (10:00 - 10:10)
-Summarized by 최은우
+<details>
+<summary>2025-10-28 (10:00 - 10:10)</summary>
+
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1542,10 +1669,12 @@ Summarized by 최은우
   - Participate in mid-presentation rehearsal, provide feedback
 - Existent blockers: None
 
+</details>
 
+<details>
+<summary>2025-10-29 (10:00 - 10:10)</summary>
 
-# 2025-10-29 (10:00 - 10:10)
-Summarized by 최은우
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1588,9 +1717,12 @@ Summarized by 최은우
   - Design tutorial screens
 - Existent blockers: None
 
+</details>
 
-# 2025-10-30 (10:00 - 10:10)
-Summarized by 최은우
+<details>
+<summary>2025-10-30 (10:00 - 10:10)</summary>
+
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1632,9 +1764,12 @@ Summarized by 최은우
   - Implement unit tests for /utils
 - Existent blockers: None
 
+</details>
 
-# 2025-10-31 (10:00 - 10:10)
-Summarized by 최은우
+<details>
+<summary>2025-10-31 (10:00 - 10:10)</summary>
+
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1674,10 +1809,12 @@ Summarized by 최은우
   - Implement tag color themes
 - Existent blockers: None
 
+</details>
 
+<details>
+<summary>2025-11-01 (10:00 - 10:10)</summary>
 
-# 2025-11-01 (10:00 - 10:10)
-Summarized by 최은우
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1719,10 +1856,12 @@ Summarized by 최은우
   - Debug tutorial screen error
 - Existent blockers: None
 
+</details>
 
+<details>
+<summary>2025-11-02 (10:00 - 10:10)</summary>
 
-# 2025-11-02 (10:00 - 10:10)
-Summarized by 최은우
+#### Summarized by 최은우
 
 **곽민수**
 - Progress of yesterday:
@@ -1777,3 +1916,4 @@ Summarized by 최은우
   - Prepare for iter3 submission
 - Existent blockers: None
 
+</details>
