@@ -1,4 +1,4 @@
-# Iteration 1(09/24 ~ 10/05, PM: 곽민수)
+# Iteration 1 (09/24 ~ 10/05, PM: 곽민수)
 <details>
 <summary>2025-09-24 (10:00 - 10:10)</summary>
 
@@ -558,7 +558,7 @@
 
 </details>
 
-# Iteration 2(10/06 ~ 10/19, PM: 정상현)
+# Iteration 2 (10/06 ~ 10/19, PM: 정상현)
 <details>
 <summary>2025-10-06 (10:00 - 10:10)</summary>
 
@@ -1232,7 +1232,7 @@
 
 </details>
 
-# Iteration 3(10/20 ~ 11/02, PM: 최은우)
+# Iteration 3 (10/20 ~ 11/02, PM: 최은우)
 <details>
 <summary>2025-10-20 (10:00 - 10:10)</summary>
 
@@ -1874,6 +1874,55 @@
   - Fix bugs on subjects_edit_screen
   - Participate in iter3 wrapup meeting
   - Prepare for iter3 submission
+- Existent blockers: None
+
+</details>
+
+# Iteration 4 (11/03 ~ 11/16, PM: 김한들)
+<details>
+<summary>2025-11-03 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of yesterday:
+  - Prepare the iter 3 submission
+  - Revise backend docs
+  - Implement batch processing
+- Plans for today:
+  - Implement multi worker system
+  - Improve backend clean up logic
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Film iteration 3 demo video
+  - Update requirements & specifications document (UAT)
+- Plans for today:
+  - Investigate communication errors
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Updated design docs (class diagram, UAC, Figma)
+- Plans for today:
+  - Fix audio file upload errors in emulator
+  - Unify button designs
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Revise docs
+  - Fix player unit tests
+- Plans for today:
+  - Fix minor player bugs
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Fixed bugs on subjects_edit_screen
+  - Prepared for iteration 3 submission
+- Plans for today:
+  - Configure iPad on-device & code settings to run the app on iPad
 - Existent blockers: None
 
 </details>
