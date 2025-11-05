@@ -1926,3 +1926,54 @@
 - Existent blockers: None
 
 </details>
+
+<details>
+<summary>2025-11-04 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of yesterday:
+  - Implement multi worker system
+  - Improve backend clean up logic
+- Plans for today:
+  - Debug multi worker system
+  - Prepare for heuristic evaluation
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Investigate communication errors
+- Plans for today:
+  - Implement help screen
+  - Process six demo lectures
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - Fix emulator audio file upload error
+  - Refine UI design(unify the designs of buttons, etc.)
+  - Write the draft of player tutorial / Make the tutorial screen for iPad
+  - Prepare for HE
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Deleted unnecessary class in our code
+- Plans for today:
+  - Prepare for HE
+  - Fix bugs
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Configured iPad on-device & code settings to run the app on iPad
+- Plans for today:
+  - Generate HE scenario
+  - Select and refine dummy lectures for HE
+  - Fix frontend bugs
+  - Modify tag color themes to unify tag letters
+- Existent blockers: None
+
+</details>
