@@ -1977,3 +1977,196 @@
 - Existent blockers: None
 
 </details>
+
+<details>
+<summary>2025-11-05 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of yesterday:
+  - Debugged multi worker system
+  - HE preparation
+- Plans for today:
+  - HE preparation
+  - Debug server-side issues (vLLM assertions & batch processing errors)
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Implemented help screen
+  - Processed six demo lectures for HE
+- Plans for today:
+  - HE preparation
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Implemented player tutorial
+  - Implemented landscape mode of initial/player tutorials
+- Plans for today:
+  - Fix bugs in test codes created by implementing tutorials
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - HE preparation
+  - Small bugfixes
+- Plans for today:
+  - Continue on bugfixes
+  - Enhance UX
+  - Fix tutorial-related issues
+- Existent blockers: Complex tutorial code
+
+**최은우**
+- Progress of yesterday:
+  - Prepare HE
+  - Select and refine dummy lectures for HE
+  - Fix frontend bugs
+  - Modify tag color themes to unify tag letters
+- Plans for today:
+  - Fix bugs of tutorial screen for iPad / horizontal view
+  - Modify, refactor, fix frontend
+  - Install app on iPad device
+- Existent blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-06 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of yesterday:
+  - HE preparation
+  - Debug server-side issues (vLLM assertions & batch processing errors)
+- Plans for today:
+  - Participate in Heuristic Evaluation
+  - Participate in weekly TA meeting
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - HE preparation
+- Plans for today:
+  - Participate in HE
+  - Prepare materials for TA meeting presentation
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Fixed tutorial images
+- Plans for today:
+  - Participate in Heuristic Evaluation
+  - Participate in weekly TA meeting
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Refined tutorial page
+  - Fixes minor error
+- Plans for today:
+  - Participate in Heuristic Evaluation
+  - Participate in weekly TA meeting
+- Existent blockers: Complex tutorial code
+
+**최은우**
+- Progress of yesterday:
+  - Fix bugs of tutorial screen for iPad / horizontal view
+  - Modify, refactor, fix frontend
+  - Install app on iPad device
+- Plans for today:
+  - Participate in HE & TA meeting
+- Existent blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-07 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of yesterday:
+  - Participated in HE
+  - Participated in TA Meeting
+- Plans for today:
+  - Implement Korean TTS (fish-speech)
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Participate in HE
+  - Prepare materials for TA meeting presentation
+- Plans for today:
+  - Remove tutorial screen components
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Participated in Heuristic Evaluation
+  - Participated in weekly TA meeting
+- Plans for today:
+  - Implement Unit Tests for lecture_form_screen.dart using mockito
+  - Modify Unit Tests for settings/ and tags_edit_screen.dart from fake to mockito
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Participated in Heuristic Evaluation
+  - Participated in weekly TA meeting
+- Plans for today:
+  - Nothing
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Participated in HE & TA meeting
+- Plans for today:
+  - Nothing
+- Existent blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-08 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of yesterday:
+  - Implement Korean TTS (fish-speech)
+- Plans for today:
+  - (Cont'd) Implement Korean TTS (fish-speech)
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Remove tutorial screen components
+- Plans for today:
+  - Enhance home screen usability
+  - Remove subject edit screen and integrate its features to the home screen
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Implemented Unit Tests for lecture_form_screen.dart using mockito
+  - Modified Unit Tests for settings/ and tags_edit_screen.dart from fake to mockito
+- Plans for today:
+  - (Cont’d) Implement Unit Tests for lecture_form_screen.dart using mockito
+  - (Cont’d) Modify Unit Tests for settings/ and tags_edit_screen.dart from fake to mockito
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - Refine player screen
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - Implement double-tap skip feature on player
+  - Refine tag color themes & dark mode color configs
+- Existent blockers: None
+
+</details>
