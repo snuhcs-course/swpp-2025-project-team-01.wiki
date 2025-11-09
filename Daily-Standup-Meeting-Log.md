@@ -2170,3 +2170,48 @@
 - Existent blockers: None
 
 </details>
+
+<details>
+<summary>2025-11-09 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of yesterday:
+  - Implement Korean TTS (fish-speech)
+- Plans for today:
+  - (Cont'd) Implement Korean TTS
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Enhance home screen usability
+  - Remove subject edit screen and integrate its features to the home screen
+- Plans for today:
+  - Fix lecture generation cancelling logic
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Implemented Unit Tests for lecture_form_screen.dart using mockito
+  - Modified Unit Tests for settings/ and tags_edit_screen.dart from fake to mockito
+- Plans for today:
+  - (Cont’d) Implement Unit Tests for lecture_form_screen.dart using mockito
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Refined player screen
+- Plans for today:
+  - Review PRs
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Refine tag color themes & dark mode color configs
+- Plans for today:
+  - Fix reorganized UI details (home screen)
+  - Implement double-tap skip on player screen
+  - Implement & modify unit tests for player screen
+- Existent blockers: None
+
+</details>
