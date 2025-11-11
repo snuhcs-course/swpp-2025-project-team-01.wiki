@@ -2215,3 +2215,47 @@
 - Existent blockers: None
 
 </details>
+
+<details>
+<summary>2025-11-10 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of yesterday:
+  - Finish the implementation of Korean lecture pipeline
+- Plans for today:
+  - Prepare for case study
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Enhance home screen usability
+  - Remove subject edit screen and integrate its features to the home screen
+- Plans for today:
+  - Fix lecture generation cancelling logic
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - (Cont’d) Implement Unit Tests for lecture_form_screen.dart using mockito
+- Plans for today:
+  - (Cont’d) Implement Unit Tests for lecture_form_screen.dart using mockito
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Review PRs
+- Plans for today:
+  - Design tutorial slides
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Fix reorganized UI details (home screen)
+  - Implement double-tap skip on player screen
+- Plans for today:
+  - Unify subject edit dialogue design to lecture edit dialogue
+  - Inspect high-contrast mode per screen
+- Existent blockers: None
+
+</details>
