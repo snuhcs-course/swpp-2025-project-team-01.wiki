@@ -2229,10 +2229,9 @@
 
 **김한들**
 - Progress of yesterday:
-  - Enhance home screen usability
-  - Remove subject edit screen and integrate its features to the home screen
-- Plans for today:
   - Fix lecture generation cancelling logic
+- Plans for today:
+  - Nothing
 - Existent blockers: None
 
 **윤수**
@@ -2256,6 +2255,51 @@
 - Plans for today:
   - Unify subject edit dialogue design to lecture edit dialogue
   - Inspect high-contrast mode per screen
+- Existent blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-11 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of yesterday:
+  - Prepare for case study
+- Plans for today:
+  - Prepare for case study
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - Apply new JSON specs to frontend (excluding player)
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - (Cont’d) Implement Unit Tests for lecture_form_screen.dart using mockito
+- Plans for today:
+  - Integrate every KOR/ENG text into app_localization.dart
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Made tutorial slides
+- Plans for today:
+  - Fix minor bugs
+  - Change lecture format to fit changed backend output
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Unify subject edit dialogue design to lecture edit dialogue
+  - Inspect high-contrast mode per screen
+- Plans for today:
+  - Apply high-contrast mode to every screen
+  - Refactor dialogue popups and widgets & fix collected frontend bugs
+  - Improve dark mode color scheme
 - Existent blockers: None
 
 </details>
