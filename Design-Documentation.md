@@ -6,14 +6,14 @@
 |v1.2.0|2025-10-18|Update class diagram according to modification of data model architectures|
 |v1.2.1|2025-10-26|Update system architecture according to modification in inference pipeline|
 |v1.3.0|2025-11-02|Update Testing Plans & Class diagrams|
-|v1.4.0|2025-11-15|Update class diagrams|
+|v1.4.0|2025-11-15|Update class diagrams & API specs for multilingual support|
 
 # 2. System Design
 
 ## 2.1. System Architecture
 We divided the system architecture of Re:View into two parts, frontend and backend.
 - Frontend: We decided to use Flutter for cross-platform framework of our application Re:View.
-- Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models from NVIDIA (Parakeet TDT 0.6B for ASR and NeMo Retriever ColEmbedder for slide matching), Tencent Hunyuan-MT-7B-fp8 (FP8 quantized translation model), and Kokoro TTS.
+- Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models including OpenAI Whisper (for multilingual ASR supporting both English and Korean), NVIDIA NeMo Retriever ColEmbedder (for slide matching), Tencent Hunyuan-MT-7B-fp8 (FP8 quantized bidirectional translation model for English↔Korean), and Kokoro TTS (for English lecture audio generation).
 
 <p align="center">
 <img width="678" height="320" alt="System Architecture" src="https://github.com/user-attachments/assets/cbe3dc2e-47d9-41de-8ab5-3ff0cf288c37" />
@@ -44,21 +44,11 @@ We divided the system architecture of Re:View into two parts, frontend and backe
 
 **Request**
 
-The request body should contain a list with the following elements:
-
-- `lecture_note` (file, PDF): Lecture note document in PDF format
-- `audio` (file, M4A): Recorded audio file in M4A format
-
-**Request Example**
-
-```
-[
-  {
-    "lecture_note": "lecture.pdf",
-    "audio": "recording.m4a"
-  }
-]
-```
+- **Content-Type**: `multipart/form-data`
+- **Body Parameters**:
+  - `audio` (file, required): Lecture audio file (mp3, wav, m4a, etc.)
+  - `lecture_note` (file, required): Lecture slides PDF file
+  - `lang` (string, optional): Lecture language code (`en` for English, `ko` for Korean). Default: `en`
 
 **Response**
 
@@ -99,15 +89,25 @@ Server-Sent Events (SSE) stream with JSON data.
 **Status Values:**
 - `pending` - Job created, waiting to start
 - `uploading` - Files uploaded, waiting for processing
-- `processing_asr` - ASR (speech-to-text) in progress (10-40%)
-- `processing_matching` - Slide matching in progress (40-70%)
-- `processing_translation` - Translation (English to Korean) in progress (70-80%)
-- `processing_tts` - TTS (text-to-speech) generation in progress (80-95%)
+- `processing_asr` - ASR (speech-to-text) in progress
+  - English lectures: 10-40%
+  - Korean lectures: 10-50%
+- `processing_matching` - Slide matching in progress
+  - English lectures: 40-70%
+  - Korean lectures: 50-80%
+- `processing_translation` - Translation in progress (bidirectional: English↔Korean)
+  - English lectures (en → ko): 70-80%
+  - Korean lectures (ko → en): 80-95%
+- `processing_tts` - TTS generation or timestamp creation
+  - English lectures (TTS): 80-95%
+  - Korean lectures (timestamps only): 95-99%
 - `creating_output` - Creating final output ZIP file (95-100%)
 - `completed` - Job completed successfully
 - `failed` - Job failed with error
 
 **Progress Range:** 0.0 to 100.0
+
+**Note:** Progress percentages are allocated differently for English and Korean lectures to account for TTS being skipped in Korean lectures.
 
 ### /api/synchronize/download/{job_id}
 
@@ -115,8 +115,8 @@ Server-Sent Events (SSE) stream with JSON data.
 
 The response should be a zip file that includes:
 
-- `audio_file` (file): TTS-generated audio file (OPUS)
-- `metadata_json` (object): JSON object containing metadata and timestamps
+- `audio.opus` (file): Reconstructed audio file in Opus format (English lectures only, empty for Korean lectures)
+- `timestamps.json` (object): JSON object containing metadata and timestamps
 
 **Status Codes**
 
@@ -133,50 +133,70 @@ The response should be a zip file that includes:
 
 **Metadata structure**
 
-```
-{
-  "metadata": {
-    "total_sentences": 421,
-    "total_duration": 3293600,
-    "voice": "af_heart",
-    "speed": 1.0,
-    "language_code": "a",
-    "sample_rate": 24000
+The `timestamps.json` file contains an array of timestamp entries:
+
+**For English Lectures:**
+```json
+[
+  {
+    "text_eng": "Welcome to this lecture on deep learning.",
+    "text_kor": "딥러닝에 관한 이 강의에 오신 것을 환영합니다.",
+    "slide_number": 1,
+    "tts_start_time": 0,
+    "tts_end_time": 3200,
+    "original_start_time": 120,
+    "original_end_time": 4500
   },
-  "timestamps": [
-    {
-      "sentence_id": 1,
-      "text": " Hello, everybody.",
-      "text_kor": " 안녕하세요, 여러분.",
-      "slide_number": 1,
-      "start_time": 0,
-      "end_time": 1950,
-      "duration": 1950,
-      "original_start_time": 120,
-      "original_end_time": 3450
-    }
-  ]
-}
+  {
+    "text_eng": "Today we will discuss neural networks.",
+    "text_kor": "오늘 우리는 신경망에 대해 논의할 것입니다.",
+    "slide_number": 1,
+    "tts_start_time": 3400,
+    "tts_end_time": 6800,
+    "original_start_time": 4600,
+    "original_end_time": 8200
+  }
+]
 ```
 
-**Metadata Fields**
-- `total_sentences` (number): Total number of sentences processed
-- `total_duration` (integer): Total audio duration in milliseconds
-- `voice` (string): Voice model used for TTS
-- `speed` (number): Playback speed multiplier
-- `language_code` (string): Language code
-- `sample_rate` (number): Audio sample rate in Hz
+**For Korean Lectures:**
+```json
+[
+  {
+    "text_eng": "Welcome to this lecture on deep learning.",
+    "text_kor": "딥러닝에 관한 이 강의에 오신 것을 환영합니다.",
+    "slide_number": 1,
+    "tts_start_time": 0,
+    "tts_end_time": 0,
+    "original_start_time": 120,
+    "original_end_time": 4500
+  },
+  {
+    "text_eng": "Today we will discuss neural networks.",
+    "text_kor": "오늘 우리는 신경망에 대해 논의할 것입니다.",
+    "slide_number": 1,
+    "tts_start_time": 0,
+    "tts_end_time": 0,
+    "original_start_time": 4600,
+    "original_end_time": 8200
+  }
+]
+```
 
 **Timestamp Fields**
-- `sentence_id` (number): Sequential identifier assigned to each sentence
-- `text` (string): Transcribed text of the sentence (English)
-- `text_kor` (string): Korean translation of the sentence (optional, if translation is enabled)
-- `slide_number` (number): Slide number most associated with the sentence
-- `start_time` (integer): Start time in milliseconds (TTS-generated audio)
-- `end_time` (integer): End time in milliseconds (TTS-generated audio)
-- `duration` (integer): Sentence duration in milliseconds (TTS-generated audio)
-- `original_start_time` (integer): Original start time from ASR in milliseconds
-- `original_end_time` (integer): Original end time from ASR in milliseconds
+- `text_eng` (string): English text (original for English lectures, translation for Korean lectures)
+- `text_kor` (string): Korean text (translation for English lectures, original for Korean lectures)
+- `slide_number` (number): Corresponding slide page number (1-indexed)
+- `tts_start_time` (integer): Sentence start time in reconstructed TTS audio in milliseconds (0 for Korean lectures)
+- `tts_end_time` (integer): Sentence end time in reconstructed TTS audio in milliseconds (0 for Korean lectures)
+- `original_start_time` (integer): Sentence start time in original lecture audio in milliseconds
+- `original_end_time` (integer): Sentence end time in original lecture audio in milliseconds
+
+**Notes:**
+- For **English lectures**: `text_eng` is the original ASR output, `text_kor` is the translation
+- For **Korean lectures**: `text_kor` is the original ASR output, `text_eng` is the translation
+- Korean lectures do not generate TTS audio, so `tts_start_time` and `tts_end_time` are 0
+- The translation processor automatically organizes results into `text_eng` and `text_kor` fields based on the source language
 
 # 3. Testing Plan
 We have integrate all relevant test-running scripts to our CI pipeline, which is run every time a member opens a pull request. The test is done automatically, and its failure would mean potential pending before the PR is merged. The testing plan covers three main components: Frontend (Flutter & Linter), Backend (FastAPI), and AI Inference Pipeline (Python).
