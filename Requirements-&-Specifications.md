@@ -5,6 +5,7 @@
 |v1.1.0|2025-10-19|Update user stories & UI wireframe|
 |v1.2.0|2025-11-02|Update use cases|
 |v1.2.1|2025-11-02|Choose user stories for UAT|
+|v1.3.0|2025-11-15|Update user stories for multilingual support|
 
 # 2. Project Abstract
 Currently, students who wish to use lecture recordings for later review suffer from background noise, poor audio quality, or the blending of digressions with core lecture contents. These issues become even more significant for students with language barriers, disabilities, or difficulties keeping up with fast-paced content. In addition, lecturers also face diverse problems when having to deliver online lectures produced from screen recordings. To address these challenges, we present Re:View, a mobile application that takes in raw lecture recordings and lecture slides to refine them into structured, accessible study materials. By combining audio cleanup, accurate transcription, and alignment with lecture slides, our program turns scattered contents into a clear, reusable and comprehensive lecture resource presented in a video-like format. Re:View also provides refined lecture transcripts along with automatic annotations for those with disabilities. To summarize, Re:View is a seamless review tool that makes learning easier, more efficient, and more inclusive for everyone involved in education, regardless of their role.
@@ -188,7 +189,22 @@ We have explored several note-taking helper applications and audio transcription
 - User Acceptance Criteria
   - Given: The user provides a slide PDF file, and a lecture recording that covers only a portion of the slide PDF file.
   - When: The user adds the files and confirms the files and identifiers for the lecture.
-  - Then: The generated lecture transcript & TTS audio should only be aligned to the slides of given range.
+  - Then: The generated lecture transcript should be aligned to the slides of given range. For English lectures, TTS audio is also generated and aligned.
+
+**Supporting multilingual lectures (English and Korean)**
+
+- User Story
+  - As a student attending both English and Korean lectures, I want to process lecture recordings in both languages with accurate transcription and translation, so that I can review lectures regardless of the language they were delivered in.
+
+- User Acceptance Criteria (English lectures)
+  - Given: The user provides an English lecture recording and PDF slides, and selects language as 'English' (or uses default).
+  - When: The user confirms the files and starts generation.
+  - Then: The system generates English transcript (original), Korean translation, slide alignment, and TTS audio in English.
+
+- User Acceptance Criteria (Korean lectures)
+  - Given: The user provides a Korean lecture recording and PDF slides, and selects language as 'Korean'.
+  - When: The user confirms the files and starts generation.
+  - Then: The system generates Korean transcript (original), English translation, and slide alignment. TTS audio is not generated, and the original audio is used for playback.
 
 ### 5.2.2. Lecture Playback
 
@@ -231,32 +247,49 @@ We have explored several note-taking helper applications and audio transcription
 **Changing transcript language**
 
 - User Story
-  - As a Korean user who has difficulties with English, I want to view the transcript in Korean.
+  - As a user who wants to view the lecture transcript in a different language, I want to toggle between English and Korean transcripts, so that I can better understand the lecture content.
 
-- User Acceptance Criteria
-  - Given: The user is playing the lecture.
-  - When: The user taps the blue button at the top of the transcript section (ENG->KOR).
-  - Then: The transcript is modified to Korean.
+- User Acceptance Criteria (English lectures)
+  - Given: The user is playing an English lecture with the English transcript displayed.
+  - When: The user taps the language toggle button (ENG → KOR).
+  - Then: The transcript is changed to show the Korean translation.
+
+- User Acceptance Criteria (Korean lectures)
+  - Given: The user is playing a Korean lecture with the Korean transcript displayed.
+  - When: The user taps the language toggle button (KOR → ENG).
+  - Then: The transcript is changed to show the English translation.
 
 **Bilingual subtitles**
 
 - User Story
-  - As a Korean user who has difficulties with English, I want to watch the lecture with Korean subtitles.
+  - As a user watching lectures in horizontal view, I want to toggle subtitle language between English and Korean, so that I can better follow the lecture content.
 
-- User Acceptance Criteria
-  - Given: The user is playing the lecture in a horizontal view with subtitles turned on in English.
-  - When: The user taps the blue button at the top of the transcript section (ENG->KOR).
-  - Then: The subtitles start to show in Korean.
+- User Acceptance Criteria (English lectures)
+  - Given: The user is playing an English lecture in horizontal view with English subtitles turned on.
+  - When: The user taps the language toggle button (ENG → KOR).
+  - Then: The subtitles are changed to show the Korean translation.
 
-**Changing between TTS/original audio**
+- User Acceptance Criteria (Korean lectures)
+  - Given: The user is playing a Korean lecture in horizontal view with Korean subtitles turned on.
+  - When: The user taps the language toggle button (KOR → ENG).
+  - Then: The subtitles are changed to show the English translation.
+
+**Changing between TTS/original audio (English lectures only)**
 
 - User Story
-  - As a user who thinks the transcribed sentence is a bit odd, I want to clarify it by listening to the original audio of the moment.
+  - As a user reviewing an English lecture, I want to switch between the clean TTS audio and the original recording, so that I can clarify unclear transcriptions or hear the lecturer's original voice when needed.
 
 - User Acceptance Criteria
-  - Given: The user is playing the lecture with the TTS audio.
-  - When: The user taps the audio change button.
-  - Then: The lecture is played with original audio of the moment.
+  - Given: The user is playing an English lecture with the TTS audio.
+  - When: The user taps the audio source toggle button.
+  - Then: The lecture playback switches to the original audio while maintaining the current position.
+
+- User Acceptance Criteria (returning to TTS)
+  - Given: The user is playing an English lecture with the original audio.
+  - When: The user taps the audio source toggle button again.
+  - Then: The lecture playback switches back to the TTS audio while maintaining the current position.
+
+**Note:** Korean lectures only support original audio playback, as TTS is not generated for Korean lectures.
 
 **Changing the play speed**
 
@@ -465,15 +498,17 @@ We have explored several note-taking helper applications and audio transcription
   - When: The user taps the languages button, and chooses the preferred language.
   - Then: The app’s interface should adapt to the selected language.
 
-**TTS configurations**
+**TTS configurations (English lectures only)**
 
 - User Story
-  - As a user who is unpleasant with current lecture audio, I want to listen to TTS audio in a different gender, so that the experience is more enjoyable.
+  - As a user processing English lecture recordings, I want to choose the TTS voice gender, so that the generated audio is more pleasant and suitable for my preference.
 
 - User Acceptance Criteria
   - Given: The user is at the settings screen.
   - When: The user taps the TTS gender button, and chooses the preferred gender.
-  - Then: From now on, the generated lecture materials should follow the selected gender TTS (not applied retroactively)
+  - Then: From now on, newly generated English lecture materials will use the selected TTS voice. This setting does not apply retroactively to existing lectures.
+
+**Note:** TTS is only generated for English lectures. Korean lectures use the original audio and are not affected by this setting.
 
 **Help**
 
