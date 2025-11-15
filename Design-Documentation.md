@@ -6,6 +6,7 @@
 |v1.2.0|2025-10-18|Update class diagram according to modification of data model architectures|
 |v1.2.1|2025-10-26|Update system architecture according to modification in inference pipeline|
 |v1.3.0|2025-11-02|Update Testing Plans & Class diagrams|
+|v1.4.0|2025-11-15|Update class diagrams|
 
 # 2. System Design
 
@@ -28,8 +29,9 @@ We divided the system architecture of Re:View into two parts, frontend and backe
 
 ### 2.2.2. Backend
 <p align="center">
-<img width="1200" alt="Class Diagram (Backend)" src="https://github.com/user-attachments/assets/76ce51c2-7995-4b3b-84a5-f0c3014e08a5" />
+<img width="1200" alt="Class Diagram (Backend)" src="https://github.com/user-attachments/assets/10ab6547-5595-4241-a0de-c3f6eb26e080" />
 </p>
+
 
 ## 2.3. API Specifications
 
