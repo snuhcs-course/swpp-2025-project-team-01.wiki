@@ -2303,3 +2303,98 @@
 - Existent blockers: None
 
 </details>
+
+<details>
+<summary>2025-11-12 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of yesterday:
+  - Prepare for case study
+- Plans for today:
+  - Conduct and distribute case study
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Apply new JSON specs to frontend (excluding player)
+- Plans for today:
+  - Nothing
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Implement Unit Tests for fetch_lecture.dart
+  - Implement Unit Tests for lecture_loading_service.dart
+- Plans for today:
+  - (Cont’d) Implement Unit Tests for fetch_lecture.dart
+  - (Cont’d) Implement Unit Tests for lecture_loading_service.dart
+  - Integrate every KOR/ENG text into app_localization.dart
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Fixed minor issues
+  - Refactor lecture format
+- Plans for today:
+  - Record tutorial demo
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Apply high-contrast mode to every screen
+  - Refactor dialogue popups and widgets & fix collected frontend bugs
+  - Improve dark mode color scheme
+- Plans for today:
+  - Create English ver. tutorial demo slide
+  - Write transcripts for demo lecture (kor & eng)
+- Existent blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-13 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of yesterday:
+  - Conduct and distribute case study
+- Plans for today:
+  - Conduct case study
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Apply new JSON specs to frontend (excluding player)
+- Plans for today:
+  - Prepare for TA Meeting
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - (Cont’d) Implement Unit Tests for fetch_lecture.dart
+  - (Cont’d) Implement Unit Tests for lecture_loading_service.dart
+- Plans for today:
+  - (Cont’d) Implement Unit Tests for fetch_lecture.dart
+  - (Cont’d) Implement Unit Tests for lecture_loading_service.dart
+  - Integrate every KOR/ENG text into app_localization.dart
+  - Update Figma to reflect the current app implementation
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Found the reason for cache errors
+- Plans for today:
+  - Fix cache error
+  - Record demo lecture
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Create English ver. tutorial demo slide
+  - Write transcripts for demo lecture (kor & eng)
+- Plans for today:
+  - Modify player unit tests to meet current implementation & increase code coverage
+- Existent blockers: None
+
+</details>
