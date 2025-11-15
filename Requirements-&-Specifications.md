@@ -197,12 +197,12 @@ We have explored several note-taking helper applications and audio transcription
   - As a student attending both English and Korean lectures, I want to process lecture recordings in both languages with accurate transcription and translation, so that I can review lectures regardless of the language they were delivered in.
 
 - User Acceptance Criteria (English lectures)
-  - Given: The user provides an English lecture recording and PDF slides, and selects language as 'English' (or uses default).
+  - Given: The user provides an English lecture recording and PDF slides, and selects language as English.
   - When: The user confirms the files and starts generation.
   - Then: The system generates English transcript (original), Korean translation, slide alignment, and TTS audio in English.
 
 - User Acceptance Criteria (Korean lectures)
-  - Given: The user provides a Korean lecture recording and PDF slides, and selects language as 'Korean'.
+  - Given: The user provides a Korean lecture recording and PDF slides, and selects language as Korean.
   - When: The user confirms the files and starts generation.
   - Then: The system generates Korean transcript (original), English translation, and slide alignment. TTS audio is not generated, and the original audio is used for playback.
 
@@ -533,7 +533,7 @@ We will use 5 following user stories for the user acceptance test:
 |Requirement|Description|
 |:---:|:---:|
 |End-to-End Latency|No more than 5 minutes|
-|Synchronization Accuracy|F1 score higher than 0.90|
+|Synchronization Accuracy|F1 score higher than 0.80|
 |Storage Memory Consumption|Light enough for the user to store at least all the materials for a full semester|
 |Target Devices|Mobile phones with Android (Tablets as well, if time permits)|
 
