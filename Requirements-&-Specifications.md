@@ -19,17 +19,19 @@ In principle, Re:View is designed for anyone engaged in verbal lectures accompan
 # 4. Competitive Landscape
 
 ## 4.1. Summary
-|Feature / Service|Goodnotes & Notability|ClovaNote & Noted|Re:View|
+|Feature / Service|Goodnotes|Notability|ClovaNote & Noted|Re:View|
 |:---:|:---:|:---:|:---:|
-|Support for Visual Materials|O|X|O|
-|Synchronization without Human Intervention|X|O|O|
-|Lecture Audio Refinement|X|X|O|
+|Support for Visual Materials|O|O|X|O|
+|Synchronization without Human Intervention|X|X|O|O|
+|Lecture Audio Refinement|X|X|X|O|
+|Cross-Platform Support|O|X|O|O|
 
 We have explored several note-taking helper applications and audio transcription applications. A common limitation among them was their innate real-time processing, which makes their performance highly dependent on the quality of the recorded audio. Re:View, by contrast, refines the audio before processing, ensuring that the final output remains clear and robust against background noise. Furthermore, Re:View filters out irrelevant digressions, helping users stay focused on the main content of the lecture.
 
 ## 4.2. Goodnotes & Notability
 - Popular note-taking helper applications.
 - These two applications support students to record the lecture audio while they take notes, and automatically synchronize the written/typed note to lecture audio. Students can therefore listen to lecture audio relevant to some specific note they've taken by tapping the desired note.
+- Notability lacks support for non-iOS platforms.
 - Unlike Re:View, these two applications rely on human activity for synchronization and are not capable of synchronizing pre-written texts present in the lecture slide to the lecture audio. Furthermore, these applications do not provide lecture audio refinement.
 
 ## 4.3. ClovaNote & Noted
