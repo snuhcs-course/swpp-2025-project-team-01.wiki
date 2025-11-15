@@ -498,7 +498,7 @@ We have explored several note-taking helper applications and audio transcription
   - When: The user taps the languages button, and chooses the preferred language.
   - Then: The app’s interface should adapt to the selected language.
 
-**TTS configurations (English lectures only)**
+**TTS configurations (Applies to English lectures only)**
 
 - User Story
   - As a user processing English lecture recordings, I want to choose the TTS voice gender, so that the generated audio is more pleasant and suitable for my preference.
