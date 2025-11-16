@@ -8,6 +8,7 @@
 |v1.3.0|2025-11-02|Update Testing Plans & Class diagrams|
 |v1.4.0|2025-11-15|Update class diagrams & API specs for multilingual support|
 |v1.5.0|2025-11-16|Update Integration Test architecture & requirements|
+|v1.5.1|2025-11-16|Update unit test coverage|
 
 # 2. System Design
 
@@ -271,7 +272,8 @@ flutter pub run build_runner build --delete-conflicting-outputs
 Unit tests verify the correctness of individual components, functions, and classes in isolation. They ensure that each unit of code performs as expected.
 
 ### Testing Results
-<img width="1192" alt="Testing Results" src="https://github.com/user-attachments/assets/a4e772f7-1cfa-4954-a844-aa03739cd2c0" />
+<img width="1148" alt="image" src="https://github.com/user-attachments/assets/07f24925-5ca9-4513-8e91-ba5f41ca5a1a" />
+
 
 
 
