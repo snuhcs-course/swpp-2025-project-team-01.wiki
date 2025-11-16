@@ -242,9 +242,12 @@ flutter test
 flutter test test/features/player/player_controller_test.dart
 ```
 
-**Run Tests with Coverage**
+**Run Tests with Coverage & Generate HTML Report**
+
+Note that `lcov` must be installed to execute `genhtml` commands.
 ```
 flutter test --coverage
+genhtml -o coverage coverage/lcov.info
 ```
 
 **Run Integration Tests**
