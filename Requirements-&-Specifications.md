@@ -211,6 +211,16 @@ We have explored several note-taking helper applications and audio transcription
   - When: The user confirms the files and starts generation.
   - Then: The system generates Korean transcript (original), English translation, and slide alignment. TTS audio is not generated, and the original audio is used for playback.
 
+**Shortcut from home screen**
+
+- User Story
+  - As a user at the home screen, I want a quick shortcut on the Home screen to start creating a new lecture, so that I can generate lectures without navigating through the menu.
+
+- User Acceptance Criteria
+  - Given: The user is at the home screen, and the add pill menu is open.
+  - When: The user taps on 'Add Lecture' of the add pill menu.
+  - Then: The screen is navigated to the lecture form screen.
+
 ### 5.2.2. Lecture Playback
 
 **Vertical playback (default)**
@@ -234,10 +244,10 @@ We have explored several note-taking helper applications and audio transcription
   - When: The user taps the button corresponding to the desired lecture at the main screen and rotates the phone to a horizontal orientation.
   - Then: The lecture is played horizontally with only the essential toggle buttons for a focused review.
 
-**Synchronized seeking**
+**Synchronous seeking**
 
 - User Story
-  - As a user who only wants to review some specific part of the lecture, I want to seek to a specific slide or a sentence, so that I can save my time trying to find where the wanted part is.
+  - As a user who only wants to review some specific part of the lecture, I want to seek to a specific part of the lecture, so that I can save my time trying to find where the wanted part is.
 
 - User Acceptance Criteria (slide-wise seek)
   - Given: The slide roll is visible to the user.
@@ -248,6 +258,11 @@ We have explored several note-taking helper applications and audio transcription
   - Given: The transcript is visible to the user.
   - When: The user taps at an arbitrary sentence that he or she wants to seek to.
   - Then: The lecture is played synchronously from the selected sentence.
+
+- User Acceptance Criteria (time-wise seek)
+  - Given: The lecture is being played.
+  - When: The user double-taps at right half (forward) or left half (backward) of the screen.
+  - Then: The lecture is played at 10 seconds ahead or behind (depending on the desired direction) without breaking the sync.
 
 **Changing transcript language**
 
@@ -374,9 +389,14 @@ We have explored several note-taking helper applications and audio transcription
   - As a user, I want to edit the identifier of the lecture.
 
 - User Acceptance Criteria
-  - Given: The user has the lecture to be edited, and at the home screen.
+  - Given: The user has the lecture to be edited, and is at the home screen.
   - When: The user tap-and-holds the lecture, and edit the name/week or subject.
   - Then: The lecture's name/week should be modified, and the lecture should appear in changed subject.
+
+- User Acceptance Criteria (Edit Mode)
+  - Given: The user has the lecture to be edited, and is at the home screen.
+  - When: The user taps the edit mode pill, and then taps at edit icon dedicated to the desired lecture.
+  - Then: The dialog to edit lecture identifiers should appear.
 
 **Deleting lectures**
 
@@ -384,9 +404,14 @@ We have explored several note-taking helper applications and audio transcription
   - As a user, I want to delete the lecture.
 
 - User Acceptance Criteria
-  - Given: The user has the lecture to be deleted, and at the home screen.
+  - Given: The user has the lecture to be deleted, and is at the home screen.
   - When: The user tap-and-holds the lecture, and delete the lecture.
   - Then: The lecture should be deleted.
+
+- User Acceptance Criteria (Edit Mode)
+  - Given: The user has the lecture to be deleted, and is at the home screen.
+  - When: The user taps the edit mode pill, and then taps at edit icon dedicated to the desired lecture.
+  - Then: The dialog to edit lecture identifiers that include delete button should appear.
 
 **Editing subjects**
 
@@ -394,8 +419,8 @@ We have explored several note-taking helper applications and audio transcription
   - As a user, I want to edit the names of the subjects/the order of the subjects/the order of the lectures in the subject.
 
 - User Acceptance Criteria
-  - Given: The user has the subject to be edited, and at the subjects edit screen.
-  - When: The user enters to subject edit screen, reorders lectures/subjects by drag-and-drop ,and edit name/tags in dialog (long-press the subject's header).
+  - Given: The user has the subject to be edited, and is at the home screen.
+  - When: The user enters edit mode by tapping the edit mode pill, reorders lectures/subjects by drag-and-drop, and edit name/tags in dialog (by tapping the edit icon at that subject's header).
   - Then: The subjects' name/tags/order and the order of lectures in the subject should be modified.
 
 **Creating subjects**
@@ -404,9 +429,9 @@ We have explored several note-taking helper applications and audio transcription
   - As a user, I want to create a subject.
 
 - User Acceptance Criteria
-  - Given: The user wants to create a new subject, and at the subjects edit screen.
+  - Given: The user wants to create a new subject, and is at the home screen.
   - When: The user taps the top-right plus button, and enter appropriate name/tags.
-  - Then: The new lecture should be made.
+  - Then: The new subject should be created.
 
 **Deleting subjects**
 
@@ -414,9 +439,9 @@ We have explored several note-taking helper applications and audio transcription
   - As a user, I want to delete the lecture.
 
 - User Acceptance Criteria
-  - Given: The user has the lecture to be deleted, and at the subjects edit screen.
-  - When: The user tap-and-holds the subject's header, and delete the lecture.
-  - Then: The subject should be deleted.
+  - Given: The user wants to create a new subject, and is at the home screen.
+  - When: The user enters edit mode by tapping the edit mode pill, taps the edit icon at that subject's header.
+  - Then: The subject edit dialog including delete button should appear.
 
 **Editing tags**
 
