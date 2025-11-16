@@ -40,6 +40,7 @@ We divided the system architecture of Re:View into two parts, frontend and backe
 | Endpoint | Method | Description |
 |----------|--------|-------------|
 | /api/synchronize/stream | POST | Request lecture synchronization and receive real-time progress updates via Server-Sent Events (SSE) |
+| /api/synchronize/status/{job_id} | GET | Query the current status of a synchronization job |
 | /api/synchronize/download/{job_id} | GET | Download the generated lecture materials and TTS audio |
 
 ### /api/synchronize/stream
@@ -110,6 +111,31 @@ Server-Sent Events (SSE) stream with JSON data.
 **Progress Range:** 0.0 to 100.0
 
 **Note:** Progress percentages are allocated differently for English and Korean lectures to account for TTS being skipped in Korean lectures.
+
+### /api/synchronize/status/{job_id}
+
+**Request**
+
+- **Path Parameter**: `job_id` (string) - Unique job identifier from the SSE stream
+
+**Response**
+
+```json
+{
+  "job_id": "550e8400-e29b-41d4-a716-446655440000",
+  "status": "processing_asr",
+  "progress": 45.2,
+  "message": "ASR: Processing chunk 3/10...",
+  "error": null,
+  "created_at": "2025-10-14T10:30:00.123456",
+  "completed_at": null
+}
+```
+
+**Status Codes**
+
+- `200` - Success
+- `404` - Job not found
 
 ### /api/synchronize/download/{job_id}
 
