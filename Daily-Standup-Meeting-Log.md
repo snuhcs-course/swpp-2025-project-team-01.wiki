@@ -2355,7 +2355,6 @@
 <details>
 <summary>2025-11-13 (10:00 - 10:10)</summary>
 
-
 **곽민수**
 - Progress of yesterday:
   - Conduct and distribute case study
@@ -2395,6 +2394,137 @@
   - Write transcripts for demo lecture (kor & eng)
 - Plans for today:
   - Modify player unit tests to meet current implementation & increase code coverage
+- Existent blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-14 (10:00 - 10:10)</summary>
+
+**곽민수**
+- Progress of yesterday:
+  - Conduct an case study
+- Plans for today:
+  - Conduct an case study
+  - Search for inference acceleration method
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Prepare for TA Meeting
+- Plans for today:
+  - Nothing
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - (Cont’d) Implemented Unit Tests for fetch_lecture.dart
+  - (Cont’d) Implemented Unit Tests for lecture_loading_service.dart
+- Plans for today:
+  - Integrate every KOR/ENG text into app_localization.dart
+  - Update Figma to reflect the current app implementation
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Fixed cache error
+- Plans for today:
+  - Relocate player widgets for ipad
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Modify player unit tests to meet current implementation & increase code coverage
+- Plans for today:
+  - Nothing
+- Existent blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-15 (10:00 - 10:10)</summary>
+
+**곽민수**
+- Progress of yesterday:
+  - Conduct an case study
+- Plans for today:
+  - Update design documentation
+  - Update requirements & specs
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - Implement shared widgets unit tests
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Integrated every KOR/ENG text into app_localization.dart
+  - Updated Figma to reflect the current app implementation
+- Plans for today:
+  - (Cont’d) Update Figma to reflect the current app implementation
+  - Update test/lecture-generation tests to reflect the current implementation
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Relocated player widgets for ipad
+- Plans for today:
+  - Implement home unit test
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - Implement integration tests
+- Existent blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-16 (10:00 - 10:10)</summary>
+
+**곽민수**
+- Progress of yesterday:
+  - Update design documentation
+  - Update requirements and specifications
+- Plans for today:
+  - Prepare for iter 4 submission
+- Existent blockers: None
+
+**김한들**
+- Progress of yesterday:
+  - Implement shared widgets unit tests
+  - Bugfix
+- Plans for today:
+  - Implement home screen unit tests
+- Existent blockers: None
+
+**윤수**
+- Progress of yesterday:
+  - Nothing
+- Plans for today:
+  - (Cont’d) Update Figma to reflect the current app implementation
+  - Write the frontend class diagram for iteration 4
+  - Modify User Story/UAC so that they are consistent with the current UI implementation
+- Existent blockers: None
+
+**정상현**
+- Progress of yesterday:
+  - Implement home unit tests
+- Plans for today:
+  - Finished home unit tests
+- Existent blockers: None
+
+**최은우**
+- Progress of yesterday:
+  - Implement integration tests
+- Plans for today:
+  - Finish implementing integration tests
+  - Write wiki docs on integration tests
 - Existent blockers: None
 
 </details>
