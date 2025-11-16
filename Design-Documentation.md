@@ -7,6 +7,7 @@
 |v1.2.1|2025-10-26|Update system architecture according to modification in inference pipeline|
 |v1.3.0|2025-11-02|Update Testing Plans & Class diagrams|
 |v1.4.0|2025-11-15|Update class diagrams & API specs for multilingual support|
+|v1.5.0|2025-11-16|Update Integration Test architecture & requirements|
 
 # 2. System Design
 
@@ -270,62 +271,180 @@ Unit tests verify the correctness of individual components, functions, and class
 <img width="1192" alt="Testing Results" src="https://github.com/user-attachments/assets/a4e772f7-1cfa-4954-a844-aa03739cd2c0" />
 
 
+
 ## 3.1.6 Integration Testing
 
 Integration tests verify that different parts of the application work together correctly. They test the app as a whole, including user flows and feature interactions.
 
-### Planned Testing Approach
+### Architecture
 
-Integration tests will validate complete user workflows and cross-feature interactions:
+#### Modular Design
+- **Separation of Concerns**: Each test scenario is in its own file
+- **Shared Utilities**: Common functions in `helpers/test_helpers.dart`
+- **Test Orchestration**: `main_test.dart` coordinates all tests
+- **Maintainability**: Easy to add, modify, or remove individual tests
 
-**1. User Flow Testing**
-- Onboarding: Tutorial completion and initial setup
-- Lecture Import: Full workflow from file selection to lecture playback
-- Subject Organization: Creating subjects, assigning tags, organizing lectures
-- Playback Session: Loading lecture, adjusting settings, navigating slides
+#### File Structure
 
-
-**2. Feature Integration**
-- Data flow between layers (UI → Controller → Service → Data)
-- State persistence across screen transitions
-- Settings propagation throughout the app
-- Cross-feature data synchronization
-
-
-**3. Platform Integration**
-- File picker integration
-- Audio playback with device controls
-- PDF rendering and caching
-- Local notifications
-- Background service functionality
-
-
-**4. Data Persistence Scenarios**
-- App state preservation across restarts
-- Settings persistence and restoration
-- Lecture progress tracking
-- Database migration scenarios
+```
+integration_test/
+├── main_test.dart                                 # Main orchestrator (132 lines)
+├── README.md                                      # Documentation
+├── IMPLEMENTATION_SUMMARY.md                      # This file
+├── helpers/
+│   └── test_helpers.dart                          # Utilities (180+ lines)
+└── scenarios/
+    ├── integration_1_home_hive_subject_test.dart  # Add subject test
+    ├── integration_2_home_player_test.dart        # Player navigation test
+    ├── integration_3_home_tag_hive_test.dart      # Add tag test
+    ├── integration_4_home_lecture_hive_test.dart  # Add lecture test
+    ├── integration_5_home_settings_language_test.dart  # Language change test
+    ├── integration_6_home_settings_motion_test.dart    # Reduced motion test
+    └── integration_7_home_edit_hive_test.dart     # Delete lecture test
+```
 
 
 
-### Planned Test Execution Strategy
+### Integration Test Scenarios
 
-**Execution Environment:**
-- Tests run on physical devices or emulators
-- Requires full app initialization with all dependencies
-- Uses real file system and database (not mocked)
-- May include network simulation for offline scenarios
+#### Integration 1: Home + Hive (Add Subject)
+- **File**: `integration_1_home_hive_subject_test.dart`
+- **Test Flow**:
+  1. Opens add menu via (+) button
+  2. Selects "Add subject" option
+  3. Enters subject title in dialog
+  4. Confirms creation
+  5. Verifies subject exists in Hive via `HiveManager.getSubject()`
+  6. Verifies subject appears in UI
 
-**Test Data Management:**
-- Pre-seeded test data for consistent scenarios
-- Test asset files (sample PDFs, audio files)
-- Cleanup procedures to reset app state between tests
+#### Integration 2: Home + Player (Tutorial Navigation)
+- **File**: `integration_2_home_player_test.dart`
+- **Test Flow**:
+  1. Finds tutorial lecture (`lec_demo_001`) from assets
+  2. Taps on lecture to navigate to player
+  3. Verifies player screen loaded
+  4. Checks for transcript/subtitle visibility
+  5. Toggles transcript panel if needed
+
+#### Integration 3: Home + Tag + Hive (Add Tag)
+- **File**: `integration_3_home_tag_hive_test.dart`
+- **Test Flow**:
+  1. Opens menu and navigates to "Manage Subjects & Tags"
+  2. Switches to Tags tab
+  3. Taps add tag button
+  4. Enters tag name
+  5. Saves tag
+  6. Verifies tag exists in Hive via `HiveManager.tags`
+
+#### Integration 4: Home + Lecture Fetch + Hive (Add Lecture)
+- **File**: `integration_4_home_lecture_hive_test.dart`
+- **Test Flow**:
+  1. Opens add menu via (+) button
+  2. Selects "Add lecture" option
+  3. Simulates lecture creation (since file picker can't be mocked)
+  4. Adds lecture directly via `HiveManager.addLecture()`
+  5. Verifies lecture exists in Hive
+  6. Verifies lecture is associated with subject
+
+**Note**: File picker and backend API cannot be fully mocked in integration tests, so the lecture is created programmatically to simulate the backend response.
+
+#### Integration 5: Home + Settings (Language Change)
+- **File**: `integration_5_home_settings_language_test.dart`
+- **Test Flow**:
+  1. Opens menu and navigates to Settings
+  2. Navigates to Language screen
+  3. Changes language (Korean ↔ English)
+  4. Verifies change via `HiveManager.settings.language`
+  5. Returns to home screen
+  6. Verifies UI reflects language change
+  7. Restores original language
+
+#### Integration 6: Home + Settings (Reduced Motion)
+- **File**: `integration_6_home_settings_motion_test.dart`
+- **Test Flow**:
+  1. Navigates to Settings → Accessibility
+  2. Measures transition time (motion enabled)
+  3. Navigates back to Settings
+  4. Returns to Accessibility
+  5. Enables "Reduce Motion"
+  6. Measures transition time (motion disabled)
+  7. Verifies reduced motion transition is faster
+  8. Restores original setting
+
+**Performance Verification**: Uses `measureTransitionTime()` to quantify the improvement.
+
+#### Integration 7: Home (Edit) + Hive (Delete Lecture)
+- **File**: `integration_7_home_edit_hive_test.dart`
+- **Test Flow**:
+  1. Creates dummy lecture via `HiveManager.addLecture()`
+  2. Verifies lecture exists in Hive
+  3. Enables edit mode on home screen
+  4. Finds and deletes the dummy lecture
+  5. Confirms deletion dialog
+  6. Verifies lecture removed from Hive via `HiveManager.getLecture()`
+  7. Verifies lecture removed from subject
+
+### Running the Tests
+
+#### Requirements
+- **Flutter Version**: 3.35.4 or higher (stable channel)
+- **Dart Version**: 3.9.2 or higher
+
+
+**Integration tests REQUIRE a running emulator or physical device before execution.**
+
+The tests will fail if no device is available:
+```
+Error: No devices found
+```
+
+#### Android Requirements
+
+#### Android Emulator
+- **Android Studio**: Arctic Fox (2020.3.1) or later
+- **Android SDK**: API Level 21 (Android 5.0) or higher
+- **Recommended API Level**: 33 (Android 13) or 34 (Android 14)
+- **Emulator Configuration**:
+  - RAM: At least 2GB (4GB recommended)
+  - Internal Storage: At least 2GB
+  - Hardware acceleration: Enabled (Intel HAXM or AMD-V)
+
+#### Physical Android Device
+- **Android Version**: 5.0 (API 21) or higher
+- **USB Debugging**: Enabled in Developer Options
+- **USB Connection**: Stable USB cable connection
+
+### All Tests
+```bash
+cd frontend
+flutter test integration_test/main_test.dart
+```
+
+### Individual Scenario
+```bash
+flutter test integration_test/main_test.dart --plain-name "Integration 1: Home + Hive (Add Subject)"
+
+flutter test integration_test/main_test.dart --plain-name "Integration 2: Home + Player (Tutorial Navigation)"
+
+flutter test integration_test/main_test.dart --plain-name "Integration 3: Home + Tag + Hive (Add Tag)"
+
+flutter test integration_test/main_test.dart --plain-name "Integration 4: Home + Lecture Fetch + Hive (Add Lecture)"
+
+flutter test integration_test/main_test.dart --plain-name "Integration 5: Home + Settings (Language Change)"
+
+flutter test integration_test/main_test.dart --plain-name "Integration 6: Home + Settings (Reduced Motion)"
+
+flutter test integration_test/main_test.dart --plain-name "Integration 7: Home (Edit) + Hive (Delete Lecture)"
+```
+Note that, individual scenario tests cannot be run on its own - it misses necessary utilities.
 
 
 ## 3.1.7 Static Analysis (Linter)
 
 ### Purpose
 Static analysis ensures code quality, consistency, and adherence to best practices through automated linting rules. The Flutter project uses `flutter_lints` for comprehensive Dart and Flutter-specific code analysis. Every member is encouraged to run `dart format .` before making a commit, and resolve every linter warning before pushing.
+
+
 
 ### Linter Configuration
 
