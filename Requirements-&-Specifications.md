@@ -47,22 +47,24 @@ We have explored several note-taking helper applications and audio transcription
 |Actor|All users of Re:View who would like to create new lecture|
 |Pre-conditions|User has a recording file and the slide for the lecture|
 |Main Scenario|1. User starts the app|
-||2. User taps the menu button to open the menu bar|
-||3. User taps 'create lecture' button|
-||4. User provides the identifiers (subject, week, name), one or more audio files (m4a), and a lecture slide file (pdf)|
+||2. User taps the menu button to open the menu bar.|
+||3. User taps 'create lecture' button.|
+||4. User provides the identifiers (subject, week, name), lecture's language, one or more audio files (m4a), and a lecture slide file (pdf)|
 ||5. User waits for the synchronized lecture material to be generated (presumably in background)|
 ||6. User taps the lecture in the main screen and plays the synchronized lecture material|
-|Extensions|3a. If user did not provide the audio file in m4a format, throw an error message|
+|Extensions|2a. User can also open lecture creating screen by tapping plus button at the home screen|
+||3a. If user did not provide the audio file in m4a format, throw an error message|
 ||4a. User may not select the subject for the lecture, then it is classified to unclassified lectures|
 ||5a. The pop-up informs the user of the creation progress|
 ||5b. Sliding the pop-up upwards minimizes it|
 ||5c. App sends notification when finished generating the material|
 ||6a. Default view is vertical; user can rotate the phone to view the lecture horizontally|
 ||6b. User can see the synchronized transcript & slides progressing sentence by sentence|
-||6c. User can select to view the transcript in either Korean or English using the blue button at the top of the transcript window.|
-||6d. User can adjust the playback speed using the button in the top-right corner.|
-||6e. User can choose between the original voice and the TTS (Text-to-Speech) using the TTS button.|
-||6f. User can tap a specific slide or sentence to jump directly to that point in the lecture|
+||6c. User can select to view the transcript in either Korean or English using the blue button at the top of the transcript window|
+||6d. User can adjust the playback speed using the button in the top-right corner|
+||6e. User can choose between the original voice and the TTS (Text-to-Speech) using the TTS button|
+||6f. User can toggle auto slide matching feature on or off by using the top rightmost button|
+||6g. User can tap a specific slide or sentence to jump directly to that point in the lecture|
 
 |Goal|User would like to view the lecture horizontally|
 |:---:|:---|
@@ -73,12 +75,13 @@ We have explored several note-taking helper applications and audio transcription
 ||3. Everything disappears from the screen except the lecture and toggle bar for viewing the transcript|
 ||4. User can tap the screen to view the play/pause button and the play bar|
 |Extensions|3a. User can tap the button to the right to view the lecture transcript|
-||3b. User can select to view the transcript in either Korean or English using the button at the top of the transcript window.|
+||3b. User can select to view the transcript in either Korean or English using the button at the top of the transcript window|
 ||4a. User can toggle the subtitles (lecture transcript, sentence by sentence) on or off|
 ||4b. User can swipe up from the bottom to open the lecture slide bar, then tap a slide to jump to that point in the lecture|
-||4c. User can skip 15 seconds forward or backward using buttons placed on either side of the play/pause button.|
-||4d. User can adjust the playback speed using the button in the top-right corner.|
-||4e. User can choose between the original voice and the TTS (Text-to-Speech) using the TTS button.|
+||4c. User can skip 15 seconds forward or backward using buttons placed on either side of the play/pause button|
+||4d. User can adjust the playback speed using the button in the top-right corner|
+||4e. User can choose between the original voice and the TTS (Text-to-Speech) using the TTS button|
+||4f. User can toggle auto slide matching feature on or off by using the top rightmost button|
 
 |Goal|User wants to view the categories (subjects) that is annotated with specific tags|
 |:---:|:---|
@@ -96,7 +99,7 @@ We have explored several note-taking helper applications and audio transcription
 |:---:|:---|
 |Actor|User who needs to view only the lectures that has set favorite|
 |Pre-conditions|User is at the main screen and already has several favorite subjects (starred)|
-|Main Scenario|1. User taps the favorite button|
+|Main Scenario|1. User taps the favorite button (star)|
 ||2. User can view only favorite (starred) subjects|
 |Extensions|2a. User can clear favorite button to view all the subjects|
 
@@ -105,7 +108,7 @@ We have explored several note-taking helper applications and audio transcription
 |Actor|User who wants to add/delete/add tags|
 |Pre-conditions|User is at the main screen|
 |Main Scenario|1. User taps the menu button to open the menu bar|
-||2. User taps 'edit tags' menu to enter tags editing mode|
+||2. User taps 'edit tags' menu to enter tags editing screen|
 ||3. User can select tag color theme with radio buttons|
 ||4. User can choose the tag to be edited, and can edit the name|
 ||5. User can delete the chosen tag using tag deleting button|
@@ -116,17 +119,16 @@ We have explored several note-taking helper applications and audio transcription
 |:---:|:---|
 |Actor|User who wants to add/delete/edit subjects|
 |Pre-conditions|The user is at the main screen|
-|Main Scenario|1. User taps the menu button to open the menu bar|
-||2. User taps 'edit subjects' menu to enter subject editing mode|
-||3. User can add subjects by tapping the top-right plus button|
-||4. User can modify the order of lectures in the subject by drag-and-drop|
-||5. User can modify the ordr of subjects by drag-and-drop (6 dots drag-handler)|
-||6. User can edit the subject by long-press of subject header|
-|Extensions|3a. User should enter the name of the subjects|
-||3b. User may select tags for the subject|
-||6a. In long-press dialog, user can modify the name of the subject|
-||6b. In long-press dialog, user can modify the tags of the subject|
-||6c. In long-press dialog, user can delete the subject by tapping subject deleting button|
+|Main Scenario|1. User taps the edit button (pencil) to enter editing mode|
+||2. User can modify the order of lectures in the subject by drag-and-drop|
+||3. User can modify the order of subjects by drag-and-drop (6 dots drag-handler)|
+||4. User can edit/delete the subject by tapping pencil button of subject header|
+||5. User can add subjects by tapping the top rightmost plus button|
+|Extensions|4a. In the editing dialog, user can modify the name of the subject|
+||4b. In the editing dialog, user can modify the tags of the subject|
+||4c. In the editing dialog, user can delete the subject by tapping subject deleting button|
+||5a. User should enter the name of the subjects|
+||5b. User may select tags for the subject|
 
 
 |Goal|User wants to edit the existing lectures|
@@ -137,6 +139,7 @@ We have explored several note-taking helper applications and audio transcription
 ||2. User can modify the name/week of the lecture in the dialog|
 ||3. User can change the subject of the lecture with the drop-down in the dialog|
 ||4. User can delete the lecture by tapping lecture deleting button|
+|Extensions|1a. User can also get into the editing dialog by tapping pencil button beside the lecture title in editing mode|
 
 |Goal|User wants to modify the existing settings|
 |:---:|:---|
@@ -152,7 +155,7 @@ We have explored several note-taking helper applications and audio transcription
 
 |Goal|User wants to see help on how to use the app|
 |:---:|:---|
-|Actor|User who wants to modify display mode/TTS/accessibility/language settings|
+|Actor|User who wants to see help on how to use the app|
 |Pre-conditions|The user is at the main screen|
 |Main Scenario|1. User taps the menu button to open the menu bar|
 ||2. User taps 'settings' menu to enter settings mode|
