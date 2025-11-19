@@ -2528,3 +2528,132 @@
 - Existent blockers: None
 
 </details>
+
+# Iteration 5 (11/17 ~ 11/30, PM: 윤수)
+<details>
+<summary>2025-11-17 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Prepare for iter 4 submission
+- Plan for Today:
+  - Nothing
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday: 
+  - Implement home screen unit tests
+  - Wrote documentations for demo of iteration 4
+- Plan for Today:
+  - Nothing
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - (Cont’d) Update Figma to reflect the current app implementation
+  - Write the frontend class diagram for iteration 4
+- Plan for Today:
+  - Review the schedule of iteration 5
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Implemented home unit test
+- Plan for Today:
+  - Find the reason player unit test error occurred
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - Finish implementing 7 integration tests
+  - Write wiki docs on integration tests
+- Plan for Today:
+  - Write 3 more integration test scenarios
+- Existent Blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-18 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Nothing
+- Plan for Today:
+  - Conduct & improve case study
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - Nothing
+- Plan for Today:
+  - Optimize filepicker cache
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - Review the schedule of iteration 5
+- Plan for Today:
+  - Nothing
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Fix player unit tests
+- Plan for Today:
+  - Nothing
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - Supplement integration test scenarios
+- Plan for Today:
+  - Implement new integration tests
+- Existent Blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-19 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Conduct an case study
+- Plan for Today:
+  - Implement merging short ASR result
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - Optimize filepicker cache usage
+- Plan for Today:
+  - Plan design pattern applications
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - Nothing
+- Plan for Today:
+  - Integrate every hardcoded text localization into app_localizations.dart
+  - Refine edit/warning dialogue UI design
+  - Update Figma (more specific, dialogues, and dark mode)
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Nothing
+- Plan for Today:
+  - Fix player minor error
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - Implement new integration tests
+- Plan for Today:
+  - (Cont'd) Implement new integration tests
+- Existent Blockers: None
+
+</details>
