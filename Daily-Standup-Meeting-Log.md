@@ -2657,3 +2657,51 @@
 - Existent Blockers: None
 
 </details>
+
+<details>
+<summary>2025-11-19 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Implement merging short ASR result
+- Plan for Today:
+  - Implement merging MaViLS data
+  - Improve slide matching algorithm
+  - Update design documentation
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - Plan design pattern applications
+- Plan for Today:
+  - Implement TTS configs in frontend
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - Updated Figma (more specific, dialogues, etc.)
+  - Refined edit/warning dialogue UI design
+- Plan for Today:
+  - Integrate every hardcoded text localization into app_localizations.dart
+  - Implement refined edit/warning dialogue UI design
+  - Update Figma (dark mode)
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Fixed player minor error
+- Plan for Today:
+  - Fix player minor error
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - Finish implementing integration tests
+- Plan for Today:
+  - Fix home edit mode update bug
+  - Fix home edit mode reordering render bug
+  - Update git wiki on integration tests
+- Existent Blockers: None
+
+</details>
