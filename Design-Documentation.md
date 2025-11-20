@@ -9,6 +9,8 @@
 |v1.4.0|2025-11-15|Update class diagrams & API specs for multilingual support|
 |v1.5.0|2025-11-16|Update Integration Test architecture & requirements|
 |v1.5.1|2025-11-16|Update unit test coverage|
+|v1.5.2|2025-11-20|Update added Integration Test Scenarios|
+
 
 # 2. System Design
 
@@ -305,7 +307,7 @@ Unit tests verify the correctness of individual components, functions, and class
 
 ## 3.1.6 Integration Testing
 
-Integration tests verify that different parts of the application work together correctly. They test the app as a whole, including user flows and feature interactions.
+Integration tests verify whether different parts of the application work together correctly. They test the app as a whole, including user flows and feature interactions. As they require real devices or emulators, they are excluded from the CI process, and will be run locally.
 
 ### Architecture
 
@@ -313,7 +315,7 @@ Integration tests verify that different parts of the application work together c
 - **Separation of Concerns**: Each test scenario is in its own file
 - **Shared Utilities**: Common functions in `helpers/test_helpers.dart`
 - **Test Orchestration**: `main_test.dart` coordinates all tests
-- **Maintainability**: Easy to add, modify, or remove individual tests
+- **Maintainability**: Easy to add, modify, or remove individual tests.
 
 #### File Structure
 
@@ -329,7 +331,9 @@ integration_test/
     ├── integration_4_home_lecture_hive_test.dart  # Add lecture test
     ├── integration_5_home_settings_language_test.dart  # Language change test
     ├── integration_6_home_settings_motion_test.dart    # Reduced motion test
-    └── integration_7_home_edit_hive_test.dart     # Delete lecture test
+    ├── integration_7_home_edit_hive_test.dart     # Delete lecture test
+    ├── integration_8_home_player_extended_test.dart     # Player widget test
+    └── integration_9_home_filter_tag_theme_test.dart     # Edit tag theme, tag filter test
 ```
 
 
@@ -412,6 +416,27 @@ integration_test/
   5. Confirms deletion dialog
   6. Verifies lecture removed from Hive via `HiveManager.getLecture()`
   7. Verifies lecture removed from subject
+
+
+#### Integration 8: Home + Player (Double tap, language transition)
+- **File**: `integration_8_home_player_extended_test.dart`
+- **Test Flow**:
+  1. Finds tutorial lecture (`lec_demo_001`) from assets
+  2. Confirm correct navigation to appropriate player screen
+  3. Double tap and confirm that the audio has skipped 10 seconds
+  4. Tap on the language button on transcript panel, and confirm that language has changed
+
+
+#### Integration 9: Home (Filter) + Tag Edit (color theme)
+- **File**: `integration_9_home_filter_tag_theme_test.dart`
+- **Test Flow**:
+  1. Tap on filter pill button to see all tags and their corresponding colors
+  2. Tap on one filter to see if the tag filter is effective
+  3. Navigate to tag screen from home
+  4. Change tag color theme
+  5. Navigate back to home screen, and tap on filter pill button again to confirm that i) the color theme has changed, ii) tap on one filter and confirm that tag filter functions the same
+
+
 
 ### Running the Tests
 
