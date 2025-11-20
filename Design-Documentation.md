@@ -10,6 +10,7 @@
 |v1.5.0|2025-11-16|Update Integration Test architecture & requirements|
 |v1.5.1|2025-11-16|Update unit test coverage|
 |v1.5.2|2025-11-20|Update added Integration Test Scenarios|
+|v1.6.0|2025-11-20|Update API specs for TTS gender selection & backend testing details|
 
 
 # 2. System Design
@@ -54,6 +55,7 @@ We divided the system architecture of Re:View into two parts, frontend and backe
   - `audio` (file, required): Lecture audio file (mp3, wav, m4a, etc.)
   - `lecture_note` (file, required): Lecture slides PDF file
   - `lang` (string, optional): Lecture language code (`en` for English, `ko` for Korean). Default: `en`
+  - `tts_gender` (string, optional): TTS voice gender for English lectures (`m` for male/am_michael, `f` for female/af_heart). Default: `f`. Note: This parameter only affects English lectures as Korean lectures do not generate TTS audio.
 
 **Response**
 
@@ -532,53 +534,78 @@ requests==2.32.5
 sseclient-py==1.8.0
 fastapi==0.118.3
 sse-starlette==3.0.2
+...
 ```
 
 ### 3.2.2 Setup Requirements
 
-- Python 3.x
-- FastAPI server running on localhost:8000
+- Python 3.12
+- Conda environment (swpp-backend)
+- FastAPI server running on localhost:8080
 - Test data files (audio and PDF)
 
 
 ### 3.2.3 Directory Structure
 ```
 backend/
-├── test.py                        # API integration tests
-└── test_lecture/                  # Test data files
-    ├── lecture_recording.mp3
-    └── lecture_slides.pdf
+├── test/                          # Test files directory
+│   ├── test.py                    # English lecture test (female voice, default)
+│   ├── test_korean.py             # Korean lecture test
+│   ├── test_male_voice.py         # English lecture test (male voice)
+│   ├── test_lecture/              # Test input files
+│   └── test_output/               # Test output files (auto-generated)
+└── inference_models/              # AI inference pipeline package
 ```
 
 
 ### 3.2.4 Running Tests
 
 1. Start the backend server:
-```
+```bash
 cd backend
-uvicorn main:app --reload
+conda activate swpp-backend
+python main.py
 ```
-2. Ensure test files exist in backend/test_lecture/:
+
+2. Ensure test files exist in `backend/test/test_lecture/`:
 ```
 lecture_recording.mp3
 lecture_slides.pdf
+kor_lecture_recording.mp3
+kor_lecture_slides.pdf
 ```
+
 3. Run Tests:
-```
+```bash
 cd backend
-python test.py
+
+# Test 1: English lecture with female voice (default)
+python test/test.py
+
+# Test 2: Korean lecture test
+python test/test_korean.py
+
+# Test 3: English lecture with male voice
+python test/test_male_voice.py
 ```
 
 ### 3.2.5 Testing Approach
 
-The backend uses integration testing approach with a single comprehensive test script that validates the entire API workflow.
-```
-Test File: test.py
-```
+The backend uses integration testing approach with comprehensive test scripts that validate the entire API workflow. Three test scripts cover different scenarios:
+
+- `test.py`: Tests English lecture processing with default female TTS voice
+- `test_korean.py`: Tests Korean lecture processing (no TTS generation)
+- `test_male_voice.py`: Tests English lecture processing with male TTS voice
+
+Each test script validates:
+- File upload and SSE streaming
+- Real-time progress updates
+- Job status queries
+- Result download and ZIP structure validation
 
 ### 3.2.6 Test Coverage
 
-We have checked all functionalities and endpoints reached, and covered 100% of our backend code.
+We have checked all functionalities and endpoints, covering 100% of our backend code.
 
 **Endpoints Tested:**
 - GET / - Root redirect endpoint
