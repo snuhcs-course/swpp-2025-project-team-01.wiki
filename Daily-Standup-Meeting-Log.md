@@ -2659,7 +2659,7 @@
 </details>
 
 <details>
-<summary>2025-11-19 (10:00 - 10:10)</summary>
+<summary>2025-11-20 (10:00 - 10:10)</summary>
 
 
 **곽민수**
@@ -2702,6 +2702,52 @@
   - Fix home edit mode update bug
   - Fix home edit mode reordering render bug
   - Update git wiki on integration tests
+- Existent Blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-21 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Implement merging MaViLS data
+  - Improve slide matching algorithm
+  - Update design documentation
+- Plan for Today:
+  - Implement job cancellation api
+  - Improve slide matching algorithm
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - Review PRs
+- Plan for Today:
+  - Nothing
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - (Cont'd) Implement refined edit/warning dialogue UI design
+- Plan for Today:
+  - Update Figma (details and dark mode)
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Fixed player error
+- Plan for Today:
+  - Fix player error
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - Fix home edit mode update bug
+  - Fix home edit mode reordering render bug
+  - Update git wiki on integration tests
+- Plan for Today:
+  - Nothing
 - Existent Blockers: None
 
 </details>
