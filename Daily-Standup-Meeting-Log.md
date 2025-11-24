@@ -2751,3 +2751,89 @@
 - Existent Blockers: None
 
 </details>
+
+<details>
+<summary>2025-11-22 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Implement job cancellation api
+  - Improve slide matching algorithm
+- Plan for Today:
+  - Improve slide matching algorithm
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - Nothing
+- Plan for Today:
+  - Implement cancellation calls
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - Updated Figma (details)
+- Plan for Today:
+  - Nothing
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Nothing
+- Plan for Today:
+  - Nothing
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - Nothing
+- Plan for Today:
+  - Include lecture creation date to lecture info dialogue
+  - Implement sticky loading widget ui
+- Existent Blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-23 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Improve slide matching algorithm
+- Plan for Today:
+  - Improve slide matching algorithm
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - Implement cancellation calls
+- Plan for Today:
+  - (Cont'd) Implement cancellation calls
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - Nothing
+- Plan for Today:
+  - Integrate every hardcoded strings into app_localizations.dart
+  - Eliminate the native splash screen
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Nothing
+- Plan for Today:
+  - Implement player unit test
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - Include lecture creation date to lecture info dialogue
+- Plan for Today:
+  - Implement sticky loading widget ui
+  - Update unit tests accordingly
+- Existent Blockers: None
+
+</details>
