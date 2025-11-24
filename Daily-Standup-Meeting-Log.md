@@ -2837,3 +2837,46 @@
 - Existent Blockers: None
 
 </details>
+
+<details>
+<summary>2025-11-24 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Improve slide matching algorithm
+- Plan for Today:
+  - Improve slide matching algorithm (hyperparameter search)
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - Implement cancellation calls
+- Plan for Today:
+  - Implement subject archiving
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - Integrated every hardcoded strings into app_localizations.dart
+- Plan for Today:
+  - Update Figma diagram
+  - Eliminate the native splash screen
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Implemented player unit test
+- Plan for Today:
+  - Implement player unit test
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - Implement sticky loading widget ui
+  - Update unit tests accordingly
+- Plan for Today:
+  - Study past final poster references
+- Existent Blockers: None
+
+</details>
