@@ -2880,3 +2880,88 @@
 - Existent Blockers: None
 
 </details>
+
+<details>
+<summary>2025-11-25 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Improve slide matching algorithm (hyperparameter search)
+- Plan for Today:
+  - Improve slide matching algorithm (hyperparameter search)
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - Implement subject archiving
+- Plan for Today:
+  - Nothing
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - Updated Figma diagram
+  - Eliminated the native splash screen
+- Plan for Today:
+  - Design the logo for the native splash screen
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Implemented player unit test
+- Plan for Today:
+  - Implement player unit test
+  - Fix player error
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - Study past final poster references
+- Plan for Today:
+  - Organize final poster sections
+- Existent Blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-26 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Improve slide matching algorithm (hyperparameter search)
+- Plan for Today:
+  - Improve slide matching algorithm (hyperparameter search)
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - Nothing
+- Plan for Today:
+  - Design pattern report outline
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - Designed the logo for the native splash screen
+- Plan for Today:
+  - Implement the native splash screen
+  - Implement the minor refinements of UI design
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Fixed player error
+- Plan for Today:
+  - Describe UAT scenario
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - Organize final poster sections
+- Plan for Today:
+  - Start designing final poster design template
+- Existent Blockers: None
+
+</details>
