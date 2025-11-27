@@ -2965,3 +2965,45 @@
 - Existent Blockers: None
 
 </details>
+
+<details>
+<summary>2025-11-27 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Improve slide matching algorithm
+- Plan for Today:
+  - Implement ASR Routing (use both parakeet & whisper)
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - Design pattern report outline
+- Plan for Today:
+  - Miscellaneous UI refinements
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - Implemented the native splash screen
+  - Implemented the minor refinements of UI design
+- Plan for Today:
+  - 
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Described UAT scenario
+- Plan for Today:
+  - Fix player error
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - Start designing final poster design template
+- Plan for Today:
+  - Fill out final poster sections
+- Existent Blockers: None
+
+</details>
