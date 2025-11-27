@@ -2989,7 +2989,7 @@
   - Implemented the native splash screen
   - Implemented the minor refinements of UI design
 - Plan for Today:
-  - 
+  - Reorganize DisplayModeScreen UI
 - Existent Blockers: None
 
 **정상현**
