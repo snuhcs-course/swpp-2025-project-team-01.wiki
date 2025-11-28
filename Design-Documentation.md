@@ -11,6 +11,7 @@
 |v1.5.1|2025-11-16|Update unit test coverage|
 |v1.5.2|2025-11-20|Update added Integration Test Scenarios|
 |v1.6.0|2025-11-20|Update API specs for TTS gender selection & backend testing details|
+|v1.7.0|2025-11-28|Update backend architecture for dual ASR models, job cancellation, and worker pool details|
 
 
 # 2. System Design
@@ -18,7 +19,17 @@
 ## 2.1. System Architecture
 We divided the system architecture of Re:View into two parts, frontend and backend.
 - Frontend: We decided to use Flutter for cross-platform framework of our application Re:View.
-- Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models including OpenAI Whisper (for multilingual ASR supporting both English and Korean), NVIDIA NeMo Retriever ColEmbedder (for slide matching), Tencent Hunyuan-MT-7B-fp8 (FP8 quantized bidirectional translation model for English↔Korean), and Kokoro TTS (for English lecture audio generation).
+- Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models including:
+  - **Dual ASR Models (Language-optimized)**: NVIDIA Parakeet TDT 0.6B v2 (for English lectures, higher accuracy) and OpenAI Whisper Turbo (for Korean lectures, multilingual support)
+  - **Slide Matching**: NVIDIA NeMo Retriever ColEmbedder (multimodal vision-text embeddings)
+  - **Translation**: Tencent Hunyuan-MT-7B-fp8 (FP8 quantized bidirectional translation model for English↔Korean)
+  - **TTS**: Kokoro TTS (for English lecture audio generation)
+
+**Backend Architecture Details:**
+- **Worker Pool**: 2 pipeline workers loaded sequentially to prevent CUDA initialization conflicts
+- **Concurrency Control**: Global CUDA initialization lock prevents simultaneous model loading across all processors
+- **Job Cancellation**: Graceful cancellation at stage boundaries (between ASR, Matching, Translation, TTS stages)
+- **File Lifecycle**: Automatic cleanup of uploaded files after processing and output files after download or 30-minute timeout
 
 <p align="center">
 <img width="678" height="320" alt="System Architecture" src="https://github.com/user-attachments/assets/cbe3dc2e-47d9-41de-8ab5-3ff0cf288c37" />
@@ -45,6 +56,7 @@ We divided the system architecture of Re:View into two parts, frontend and backe
 | /api/synchronize/stream | POST | Request lecture synchronization and receive real-time progress updates via Server-Sent Events (SSE) |
 | /api/synchronize/status/{job_id} | GET | Query the current status of a synchronization job |
 | /api/synchronize/download/{job_id} | GET | Download the generated lecture materials and TTS audio |
+| /api/synchronize/cancel/{job_id} | POST | Cancel a running synchronization job |
 
 ### /api/synchronize/stream
 
@@ -93,6 +105,16 @@ Server-Sent Events (SSE) stream with JSON data.
    }
    ```
 
+4. **`cancelled`** - Job cancelled by user
+   ```json
+   {
+     "job_id": "550e8400-e29b-41d4-a716-446655440000",
+     "status": "cancelled",
+     "progress": 45.0,
+     "message": "Job cancelled by user"
+   }
+   ```
+
 **Status Values:**
 - `pending` - Job created, waiting to start
 - `uploading` - Files uploaded, waiting for processing
@@ -111,6 +133,7 @@ Server-Sent Events (SSE) stream with JSON data.
 - `creating_output` - Creating final output ZIP file (95-100%)
 - `completed` - Job completed successfully
 - `failed` - Job failed with error
+- `cancelled` - Job cancelled by user request
 
 **Progress Range:** 0.0 to 100.0
 
@@ -229,6 +252,40 @@ The `timestamps.json` file contains an array of timestamp entries:
 - For **Korean lectures**: `text_kor` is the original ASR output, `text_eng` is the translation
 - Korean lectures do not generate TTS audio, so `tts_start_time` and `tts_end_time` are 0
 - The translation processor automatically organizes results into `text_eng` and `text_kor` fields based on the source language
+
+### /api/synchronize/cancel/{job_id}
+
+**Request**
+
+- **Path Parameter**: `job_id` (string) - Unique job identifier from the SSE stream
+
+**Response**
+
+```json
+{
+  "message": "Job cancellation requested",
+  "job_id": "550e8400-e29b-41d4-a716-446655440000",
+  "status": "processing_asr"
+}
+```
+
+**Status Codes**
+
+- `200` - Cancellation request accepted (job will be cancelled at next stage boundary)
+- `404` - Job not found
+- `400` - Job cannot be cancelled (already completed, failed, or cancelled)
+
+**Important Notes**
+
+- **Stage Boundary Cancellation**: Jobs are cancelled at stage boundaries (between ASR, Matching, Translation, TTS stages), not during GPU inference
+- **Graceful Cleanup**: All uploaded files and intermediate outputs are automatically cleaned up upon cancellation
+- **Cancellation Points**: The pipeline checks for cancellation:
+  1. Before ASR starts
+  2. After ASR completes, before Slide Matching
+  3. After Slide Matching completes, before Translation
+  4. After Translation completes, before TTS
+  5. Before creating output ZIP
+- **SSE Stream**: When cancelled, the SSE stream will send a `cancelled` event and close the connection
 
 # 3. Testing Plan
 We have integrate all relevant test-running scripts to our CI pipeline, which is run every time a member opens a pull request. The test is done automatically, and its failure would mean potential pending before the PR is merged. The testing plan covers three main components: Frontend (Flutter & Linter), Backend (FastAPI), and AI Inference Pipeline (Python).
@@ -587,21 +644,31 @@ python test/test_korean.py
 
 # Test 3: English lecture with male voice
 python test/test_male_voice.py
+
+# Test 4: Job cancellation functionality
+python test/test_cancellation.py
 ```
 
 ### 3.2.5 Testing Approach
 
-The backend uses integration testing approach with comprehensive test scripts that validate the entire API workflow. Three test scripts cover different scenarios:
+The backend uses integration testing approach with comprehensive test scripts that validate the entire API workflow. Four test scripts cover different scenarios:
 
 - `test.py`: Tests English lecture processing with default female TTS voice
 - `test_korean.py`: Tests Korean lecture processing (no TTS generation)
 - `test_male_voice.py`: Tests English lecture processing with male TTS voice
+- `test_cancellation.py`: Tests job cancellation functionality with 4 comprehensive scenarios
 
-Each test script validates:
+**Standard Test Scripts** validate:
 - File upload and SSE streaming
 - Real-time progress updates
 - Job status queries
 - Result download and ZIP structure validation
+
+**Cancellation Test Scenarios**:
+1. **Early Cancellation**: Cancel job immediately after submission (before ASR starts)
+2. **Mid-Processing Cancellation**: Cancel job during ASR processing (tests stage boundary cancellation)
+3. **Late Cancellation**: Cancel job during slide matching (tests cleanup of partial results)
+4. **Invalid Cancellation**: Attempt to cancel already completed/failed/cancelled jobs (tests error handling)
 
 ### 3.2.6 Test Coverage
 
@@ -612,6 +679,7 @@ We have checked all functionalities and endpoints, covering 100% of our backend 
 - POST /api/synchronize/stream - Main processing endpoint with SSE
 - GET /api/synchronize/status/{job_id} - Job status query
 - GET /api/synchronize/download/{job_id} - Result download
+- POST /api/synchronize/cancel/{job_id} - Job cancellation
 
 **Functionality Validated:**
 - Multipart file upload (audio + PDF)
@@ -621,12 +689,16 @@ We have checked all functionalities and endpoints, covering 100% of our backend 
 - ZIP file generation and download
 - Output file structure validation
 - Error handling and reporting
+- Job cancellation at stage boundaries
+- Graceful cleanup of uploaded and intermediate files
+- Language parameter handling (English vs Korean)
 
 **Pipeline Components Tested:**
-- ASR (Automatic Speech Recognition)
+- **Dual ASR Models**: NVIDIA Parakeet TDT 0.6B v2 (English) and OpenAI Whisper Turbo (Korean)
+- **Language-specific routing**: Automatic selection of appropriate ASR model based on lecture language
 - Slide-audio matching/synchronization
-- Translation (English to Korean)
-- TTS (Text-to-Speech) generation
+- Bidirectional Translation (English↔Korean)
+- TTS (Text-to-Speech) generation (English lectures only)
 - Audio format conversion (to Opus)
 - JSON timestamp generation
 
