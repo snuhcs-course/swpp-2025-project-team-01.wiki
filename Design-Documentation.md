@@ -12,6 +12,7 @@
 |v1.5.2|2025-11-20|Update added Integration Test Scenarios|
 |v1.6.0|2025-11-20|Update API specs for TTS gender selection & backend testing details|
 |v1.7.0|2025-11-28|Update backend architecture for dual ASR models, job cancellation, and worker pool details|
+|v1.7.1|2025-11-28|Update backend class diagram|
 
 
 # 2. System Design
@@ -45,8 +46,9 @@ We divided the system architecture of Re:View into two parts, frontend and backe
 
 ### 2.2.2. Backend
 <p align="center">
-<img width="1200" alt="Class Diagram (Backend)" src="https://github.com/user-attachments/assets/10ab6547-5595-4241-a0de-c3f6eb26e080" />
+<img width="6689" alt="Class Diagram (Backend)" src="https://github.com/user-attachments/assets/095adcec-7d10-4457-b8ab-720ede23e9dd" />
 </p>
+
 
 
 ## 2.3. API Specifications
