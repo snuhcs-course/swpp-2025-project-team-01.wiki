@@ -3007,3 +3007,94 @@
 - Existent Blockers: None
 
 </details>
+
+<details>
+<summary>2025-11-28 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Implement ASR Routing
+- Plan for Today:
+  - Debug ASR Routing
+  - Update design docs
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - Miscellaneous UI refinements
+- Plan for Today:
+  - Miscellaneous error handling
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - Reorganized DisplayModeScreen UI
+- Plan for Today:
+  - Update Figma diagram
+  - Update frontend class diagram
+  - Add UAT (Generate a lecture)
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Fixed player error
+- Plan for Today:
+  - Fix adhoc error(A21, A22, A23)
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - Fill out final poster sections
+- Plan for Today:
+  - Nothing
+- Existent Blockers: None
+
+</details>
+
+<details>
+<summary>2025-11-29 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - Debug ASR Routing
+  - Update design docs
+- Plan for Today:
+  - Update docs
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - Miscellaneous error handling
+- Plan for Today:
+  - Block multiple lecture generation requests
+  - Enhance unit test coverage
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - Updated Figma diagram
+  - Updated frontend class diagram
+  - Added UAT (Generate a lecture)
+- Plan for Today:
+  - Refine UAT
+  - Simulate UAT
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Fixed adhoc error(A22, A23)
+- Plan for Today:
+  - Fix adhoc error(A20, A21)
+  - Check UAT
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - 
+- Plan for Today:
+  - 
+- Existent Blockers: None
+
+</details>
