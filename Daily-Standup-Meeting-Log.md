@@ -3092,9 +3092,9 @@
 
 **최은우**
 - Progress of Yesterday:
-  - 
+  - Fill out final poster sections
 - Plan for Today:
-  - 
+  - Nothing
 - Existent Blockers: None
 
 </details>
