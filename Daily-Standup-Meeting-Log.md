@@ -3092,9 +3092,12 @@
 
 **최은우**
 - Progress of Yesterday:
-  - Fill out final poster sections
-- Plan for Today:
   - Nothing
+- Plan for Today:
+  - Refine english tutorial script json
+  - Add snackbar notifications when TTS button is tapped in Korean lectures
+  - Allow pdf navigator to disappear with swipe-down motion
+  - Implement UI that shows if a certain slide has no matching sentences
 - Existent Blockers: None
 
 </details>
