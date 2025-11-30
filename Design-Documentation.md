@@ -13,6 +13,7 @@
 |v1.6.0|2025-11-20|Update API specs for TTS gender selection & backend testing details|
 |v1.7.0|2025-11-28|Update backend architecture for dual ASR models, job cancellation, and worker pool details|
 |v1.7.1|2025-11-28|Update backend class diagram|
+|v1.7.2|2025-11-30|Update unit test coverage|
 
 
 # 2. System Design
@@ -361,7 +362,8 @@ flutter pub run build_runner build --delete-conflicting-outputs
 Unit tests verify the correctness of individual components, functions, and classes in isolation. They ensure that each unit of code performs as expected.
 
 ### Testing Results
-<img width="1148" alt="image" src="https://github.com/user-attachments/assets/07f24925-5ca9-4513-8e91-ba5f41ca5a1a" />
+<img width="1217" alt="sdf" src="https://github.com/user-attachments/assets/0deed460-e220-43c7-8db2-4c799c02540a" />
+
 
 
 
