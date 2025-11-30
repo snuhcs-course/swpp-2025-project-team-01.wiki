@@ -324,6 +324,8 @@ Identical to frontend/lib file directory structure, each test file in the format
 
 ### 3.1.4 Running Tests
 
+Note that the tests must be run at `frontend` directory.
+
 **Run All Unit Tests**
 ```
 flutter test
@@ -552,6 +554,10 @@ flutter test integration_test/main_test.dart --plain-name "Integration 5: Home +
 flutter test integration_test/main_test.dart --plain-name "Integration 6: Home + Settings (Reduced Motion)"
 
 flutter test integration_test/main_test.dart --plain-name "Integration 7: Home (Edit) + Hive (Delete Lecture)"
+
+flutter test integration_test/main_test.dart --plain-name "Integration 8: Home + Player (Double tap, language transition)"
+
+flutter test integration_test/main_test.dart --plain-name "Integration 9: Home (Filter) + Tag Edit (color theme)"
 ```
 Note that, individual scenario tests cannot be run on its own - it misses necessary utilities.
 
