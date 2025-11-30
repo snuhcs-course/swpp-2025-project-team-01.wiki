@@ -3101,3 +3101,50 @@
 - Existent Blockers: None
 
 </details>
+
+<details>
+<summary>2025-11-30 (10:00 - 10:10)</summary>
+
+
+**곽민수**
+- Progress of Yesterday:
+  - 
+- Plan for Today:
+  - 
+- Existent Blockers: None
+
+**김한들**
+- Progress of Yesterday:
+  - 
+- Plan for Today:
+  - 
+- Existent Blockers: None
+
+**윤수**
+- Progress of Yesterday:
+  - Refined UAT (Generating a lecture)
+  - Improved usability of LectureFormScreen (UI, multi-audio)
+  - Test for multi-audio lecture generation
+- Plan for Today:
+  - Write the scenario for iteration 5 demo video
+  - Write iteration 5 demo readme.md
+  - Update Figma diagram
+  - Prepare for iteration 5 submission
+  
+- Existent Blockers: None
+
+**정상현**
+- Progress of Yesterday:
+  - Fixed Adhoc error(A20, A21)
+- Plan for Today:
+  - Check for error
+- Existent Blockers: None
+
+**최은우**
+- Progress of Yesterday:
+  - 
+- Plan for Today:
+  - 
+- Existent Blockers: None
+
+</details>
