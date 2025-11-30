@@ -7,7 +7,6 @@
 |v1.2.1|2025-11-02|Choose user stories for UAT|
 |v1.3.0|2025-11-15|Update user stories for multilingual support|
 |v1.3.1|2025-11-16|Update Figma diagrams|
-|v1.3.2|2025-11-27|Update Figma diagrams|
 |v1.3.3|2025-11-30|Update Figma diagrams|
 
 # 2. Project Abstract
