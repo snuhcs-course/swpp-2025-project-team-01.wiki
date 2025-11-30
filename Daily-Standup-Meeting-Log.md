@@ -3108,16 +3108,19 @@
 
 **곽민수**
 - Progress of Yesterday:
-  - 
+  - Update frontend assets
+  - Update docs
 - Plan for Today:
-  - 
+  - Resolve deadlock issues
+  - Update README.md
 - Existent Blockers: None
 
 **김한들**
 - Progress of Yesterday:
-  - 
+  - Block multiple lecture generation requests
+  - Enhance unit test coverage
 - Plan for Today:
-  - 
+  - Enhance unit test coverage
 - Existent Blockers: None
 
 **윤수**
@@ -3127,7 +3130,7 @@
   - Test for multi-audio lecture generation
 - Plan for Today:
   - Write the scenario for iteration 5 demo video
-  - Write iteration 5 demo readme.md
+  - Write iteration 5 demo README.md
   - Update Figma diagram
   - Prepare for iteration 5 submission
   
@@ -3142,9 +3145,14 @@
 
 **최은우**
 - Progress of Yesterday:
-  - 
+  - Refine english tutorial script json
+  - Add snackbar notifications when TTS button is tapped in Korean lectures
+  - Allow pdf navigator to disappear with swipe-down motion
+  - Implement UI that shows if a certain slide has no matching sentences
 - Plan for Today:
-  - 
+  - Record demo video
+  - Patch integration tests
+  - Draw model architecture diagram
 - Existent Blockers: None
 
 </details>
