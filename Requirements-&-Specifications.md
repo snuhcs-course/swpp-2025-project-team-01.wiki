@@ -8,6 +8,7 @@
 |v1.3.0|2025-11-15|Update user stories for multilingual support|
 |v1.3.1|2025-11-16|Update Figma diagrams|
 |v1.3.3|2025-11-30|Update Figma diagrams|
+|v1.3.4|2025-12-04|Minor updates on competitive landscape|
 
 # 2. Project Abstract
 Currently, students who wish to use lecture recordings for later review suffer from background noise, poor audio quality, or the blending of digressions with core lecture contents. These issues become even more significant for students with language barriers, disabilities, or difficulties keeping up with fast-paced content. In addition, lecturers also face diverse problems when having to deliver online lectures produced from screen recordings. To address these challenges, we present Re:View, a mobile application that takes in raw lecture recordings and lecture slides to refine them into structured, accessible study materials. By combining audio cleanup, accurate transcription, and alignment with lecture slides, our program turns scattered contents into a clear, reusable and comprehensive lecture resource presented in a video-like format. Re:View also provides refined lecture transcripts along with automatic annotations for those with disabilities. To summarize, Re:View is a seamless review tool that makes learning easier, more efficient, and more inclusive for everyone involved in education, regardless of their role.
@@ -25,10 +26,10 @@ In principle, Re:View is designed for anyone engaged in verbal lectures accompan
 |:---:|:---:|:---:|:---:|:---:|
 |Support for Visual Materials|O|O|X|O|
 |Synchronization without Human Intervention|X|X|O|O|
-|Lecture Audio Refinement|X|X|X|O|
+|Lecture Audio Refinement (TTS)|X|X|X|O|
 |Cross-Platform Support|O|X|O|O|
 
-We have explored several note-taking helper applications and audio transcription applications. A common limitation among them was their innate real-time processing, which makes their performance highly dependent on the quality of the recorded audio. Re:View, by contrast, refines the audio before processing, ensuring that the final output remains clear and robust against background noise. Furthermore, Re:View filters out irrelevant digressions, helping users stay focused on the main content of the lecture.
+We have explored several note-taking helper applications and audio transcription applications. A common limitation among them was the lack of synchronization between audio and slides, keeping the tools at bay from creating a structured, refined study materials. Also, none of the current tools provide integrated TTS generation functionality - leaving it to users to try to understand with poor audio quality.
 
 ## 4.2. Goodnotes & Notability
 - Popular note-taking helper applications.
