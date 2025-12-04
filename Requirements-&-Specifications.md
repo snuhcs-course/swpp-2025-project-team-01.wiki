@@ -11,13 +11,14 @@
 |v1.3.4|2025-12-04|Minor updates on competitive landscape|
 
 # 2. Project Abstract
-Currently, students who wish to use lecture recordings for later review suffer from background noise, poor audio quality, or the blending of digressions with core lecture contents. These issues become even more significant for students with language barriers, disabilities, or difficulties keeping up with fast-paced content. In addition, lecturers also face diverse problems when having to deliver online lectures produced from screen recordings. To address these challenges, we present Re:View, a mobile application that takes in raw lecture recordings and lecture slides to refine them into structured, accessible study materials. By combining audio cleanup, accurate transcription, and alignment with lecture slides, our program turns scattered contents into a clear, reusable and comprehensive lecture resource presented in a video-like format. Re:View also provides refined lecture transcripts along with automatic annotations for those with disabilities. To summarize, Re:View is a seamless review tool that makes learning easier, more efficient, and more inclusive for everyone involved in education, regardless of their role.
+Currently, students who wish to use lecture recordings for later review suffer from background noise, poor audio quality, or the blending of digressions with core lecture contents. These issues become even more significant for students with language barriers, disabilities, or difficulties keeping up with fast-paced content. To address these challenges, we present Re:View, a mobile application that takes in raw lecture recordings and lecture slides to refine them into structured, accessible study materials. By combining audio cleanup, accurate transcription, and alignment with lecture slides, our program turns scattered contents into a clear, reusable and comprehensive lecture resource presented in a video-like format. Re:View also provides refined lecture transcripts along with automatic annotations for those with disabilities. To summarize, Re:View is a seamless review tool that makes learning easier, more efficient, and more inclusive for every student.
 
 # 3. Target Customers
-In principle, Re:View is designed for anyone engaged in verbal lectures accompanied by visual slides, but we particularly focus on courses in higher education.
+In principle, Re:View is designed for anyone who takes verbal lectures accompanied by visual slides, but we particularly focus on courses in higher education.
 
 - Students who need to review lectures and its materials but struggle with poor recording quality or uncertainty about which slide the lecturer is addressing.
-- Lecturers who need to deliver high-quality online classes produced from screen recordings. Re:View produces a single lecture material where lecturer's audio is synchronized with the lecture slides.
+- Students who have difficulties with foreign language(English/Korean) so want to watch the lecture with translated subtitles and transcripts.
+- Learners with hearing impairment who seek lectures with time-synced captions that align accurately with the course slides.
 
 # 4. Competitive Landscape
 
@@ -52,16 +53,16 @@ We have explored several note-taking helper applications and audio transcription
 |Main Scenario|1. User starts the app|
 ||2. User taps the menu button to open the menu bar.|
 ||3. User taps 'create lecture' button.|
-||4. User provides the identifiers (subject, week, name), lecture's language, one or more audio files (m4a), and a lecture slide file (pdf)|
+||4. User provides the identifiers (subject, week, name), lecture's language, a lecture slide file (pdf), and one or more audio files (m4a)|
 ||5. User waits for the synchronized lecture material to be generated (presumably in background)|
 ||6. User taps the lecture in the main screen and plays the synchronized lecture material|
 |Extensions|2a. User can also open lecture creating screen by tapping plus button at the home screen|
 ||3a. If user did not provide the audio file in m4a format, throw an error message|
-||4a. User may not select the subject for the lecture, then it is classified to unclassified lectures|
-||5a. The pop-up informs the user of the creation progress|
-||5b. Sliding the pop-up upwards minimizes it|
+||4a. User may not select the subject for the lecture, then it is classified to uncategorized lectures|
+||5a. The progress widget informs the user of the creation progress|
+||5b. Sliding the widget upwards let it collapse|
 ||5c. App sends notification when finished generating the material|
-||6a. Default view is vertical; user can rotate the phone to view the lecture horizontally|
+||6a. Default view is vertical; user can tap the expand button bottom right in the player section, and rotate the phone to view the lecture horizontally|
 ||6b. User can see the synchronized transcript & slides progressing sentence by sentence|
 ||6c. User can select to view the transcript in either Korean or English using the blue button at the top of the transcript window|
 ||6d. User can adjust the playback speed using the button in the top-right corner|
@@ -69,38 +70,38 @@ We have explored several note-taking helper applications and audio transcription
 ||6f. User can toggle auto slide matching feature on or off by using the top rightmost button|
 ||6g. User can tap a specific slide or sentence to jump directly to that point in the lecture|
 
-|Goal|User would like to view the lecture horizontally|
+|Goal|User would like to view the lecture horizontally (tablet)|
 |:---:|:---|
 |Actor|Users who prefer horizontal view with larger video|
 |Pre-conditions|User is at the main screen with the desired lecture material already generated by the app|
 |Main Scenario|1. User taps the desired lecture|
 ||2. User rotates the phone to a horizontal orientation|
-||3. Everything disappears from the screen except the lecture and toggle bar for viewing the transcript|
-||4. User can tap the screen to view the play/pause button and the play bar|
-|Extensions|3a. User can tap the button to the right to view the lecture transcript|
-||3b. User can select to view the transcript in either Korean or English using the button at the top of the transcript window|
-||4a. User can toggle the subtitles (lecture transcript, sentence by sentence) on or off|
-||4b. User can swipe up from the bottom to open the lecture slide bar, then tap a slide to jump to that point in the lecture|
-||4c. User can skip 15 seconds forward or backward using buttons placed on either side of the play/pause button|
-||4d. User can adjust the playback speed using the button in the top-right corner|
-||4e. User can choose between the original voice and the TTS (Text-to-Speech) using the TTS button|
-||4f. User can toggle auto slide matching feature on or off by using the top rightmost button|
+||3. Everything disappears from the screen except the lecture|
+||4. User can tap the screen to view the play/pause button, the 15 secs skip buttons, the play bar, and utility buttons|
+|Extensions|4a. User can tap the bottom right transcript button to view the lecture transcript|
+||4b. User can select to view the transcript in either Korean or English using the button at the top of the transcript window|
+||4c. User can toggle the subtitles (lecture transcript, sentence by sentence) on or off|
+||4d. User can swipe up from the bottom to open the lecture slide bar, then tap a slide to jump to that point in the lecture|
+||4e. User can skip 15 seconds forward or backward using buttons placed on either side of the play/pause button|
+||4f. User can adjust the playback speed using the button in the top-right corner|
+||4g. User can choose between the original voice and the TTS (Text-to-Speech) using the TTS button|
+||4h. User can toggle auto slide matching feature on or off by using the top rightmost button|
 
-|Goal|User wants to view the categories (subjects) that is annotated with specific tags|
+|Goal|User wants to view the subjects that is annotated with specific tags|
 |:---:|:---|
 |Actor|User who needs to view only the lectures that have the desired tags to focus on the most relevant content|
-|Pre-conditions|User is at the main screen and already has several categories with different tags|
+|Pre-conditions|User is at the main screen and already has several subjects with different tags|
 |Main Scenario|1. User taps the filter button to view the list of existing tags|
-||2. User taps on the first tag he/she desires, and only the categories (subjects) having that tag remains on the main screen|
+||2. User taps on the first tag he/she desires, and only the subjects having that tag remains on the main screen|
 ||3. User can enable multiple tags to view the categories with all of the enabled tags|
-|Extensions|2a. User can also tap 'uncategorized' to see uncategorized lectures|
-||2b. The default state of the opened filter tab is all tags disabled, where all subjects are visible|
+|Extensions|2a. The default state of the opened filter tab is all tags disabled, where all subjects are visible|
 ||3a. User can toggle the tag buttons: tapping an enabled tag again will disable it|
-||3b. If there is only one tag turned on and the user taps at the tag, main screen returns to the default state (2b)|
+||3b. If there is only one tag turned on and the user taps at the tag, main screen returns to the default state (2a)|
+||3c. If user tap the filter button with multiple tags enabled, all tags are released|
 
-|Goal|User wants to view the categories (subjects) that is set favorite|
+|Goal|User wants to view the subjects that is set favorite|
 |:---:|:---|
-|Actor|User who needs to view only the lectures that has set favorite|
+|Actor|User who needs to view only the lectures whose subject has been set favorite|
 |Pre-conditions|User is at the main screen and already has several favorite subjects (starred)|
 |Main Scenario|1. User taps the favorite button (star)|
 ||2. User can view only favorite (starred) subjects|
@@ -116,7 +117,8 @@ We have explored several note-taking helper applications and audio transcription
 ||4. User can choose the tag to be edited, and can edit the name|
 ||5. User can delete the chosen tag using tag deleting button|
 ||6. User can add tags using plus button, and can modify the name as done in 4.|
-|Extensions|4a. If user leave the screen without tapping the name applying button, the name modification is not be applied|
+|Extensions|4a. If user leave the screen without tapping the apply button, the name modification is not be applied|
+||4b. If there isn't any tag, the bottom buttons don't work|
 
 |Goal|User wants to edit the existing subjects|
 |:---:|:---|
@@ -124,7 +126,7 @@ We have explored several note-taking helper applications and audio transcription
 |Pre-conditions|The user is at the main screen|
 |Main Scenario|1. User taps the edit button (pencil) to enter editing mode|
 ||2. User can modify the order of lectures in the subject by drag-and-drop|
-||3. User can modify the order of subjects by drag-and-drop (6 dots drag-handler)|
+||3. User can modify the order of subjects by drag-and-drop|
 ||4. User can edit/delete the subject by tapping pencil button of subject header|
 ||5. User can add subjects by tapping the top rightmost plus button|
 |Extensions|4a. In the editing dialog, user can modify the name of the subject|
@@ -132,6 +134,7 @@ We have explored several note-taking helper applications and audio transcription
 ||4c. In the editing dialog, user can delete the subject by tapping subject deleting button|
 ||5a. User should enter the name of the subjects|
 ||5b. User may select tags for the subject|
+||5c. User can add tags in subject adding dialog|
 
 
 |Goal|User wants to edit the existing lectures|
@@ -234,7 +237,7 @@ We have explored several note-taking helper applications and audio transcription
 
 - User Acceptance Criteria
   - Given: The user has already generated the synchronized lecture material, and has not removed the audio & PDF files.
-  - When: The user taps the button corresponding to the desired lecture at the main screen.
+  - When: The user taps the desired lecture at the main screen.
   - Then: The lecture is played vertically with the synchronized transcript located below, and the transcript flows together with the lecture audio.
 
 **Horizontal playback**
@@ -243,9 +246,9 @@ We have explored several note-taking helper applications and audio transcription
   - As a user who has difficulties reading small text, I want to view the lecture in a horizontal layout with a larger lecture section, so that I can better read the texts in the slides and follow the lecture.
 
 - User Acceptance Criteria
-  - Given: The user has already generated the synchronized lecture material, and has not removed the audio & PDF files.
-  - When: The user taps the button corresponding to the desired lecture at the main screen and rotates the phone to a horizontal orientation.
-  - Then: The lecture is played horizontally with only the essential toggle buttons for a focused review.
+  - Given: The user has already generated the synchronized lecture material.
+  - When: The user taps the button corresponding to the desired lecture at the main screen, tap the bottom right expand buttom under the play bar, and rotates the phone to a horizontal orientation.
+  - Then: The lecture is played horizontally.
 
 **Synchronous seeking**
 
@@ -288,13 +291,13 @@ We have explored several note-taking helper applications and audio transcription
   - As a user watching lectures in horizontal view, I want to toggle subtitle language between English and Korean, so that I can better follow the lecture content.
 
 - User Acceptance Criteria (English lectures)
-  - Given: The user is playing an English lecture in horizontal view with English subtitles turned on.
-  - When: The user taps the language toggle button (ENG → KOR).
+  - Given: The user is playing an English lecture in horizontal view with English subtitle/transcript turned on.
+  - When: The user taps the language toggle button (ENG → KOR) at the top of the transcript part.
   - Then: The subtitles are changed to show the Korean translation.
 
 - User Acceptance Criteria (Korean lectures)
-  - Given: The user is playing a Korean lecture in horizontal view with Korean subtitles turned on.
-  - When: The user taps the language toggle button (KOR → ENG).
+  - Given: The user is playing a Korean lecture in horizontal view with Korean subtitle/transcript turned on.
+  - When: The user taps the language toggle button (KOR → ENG) at the top of the transcript part.
   - Then: The subtitles are changed to show the English translation.
 
 **Changing between TTS/original audio (English lectures only)**
@@ -321,20 +324,20 @@ We have explored several note-taking helper applications and audio transcription
 
 - User Acceptance Criteria
   - Given: The user is playing the lecture.
-  - When: The user taps the lecture speed button, and select the prefered speed.
+  - When: The user taps the lecture speed button in the play bar state, and select the prefered speed.
   - Then: The lecture is played with that modified speed.
 
 ### 5.2.3. Organizing the Lectures
 
-**Category (Subject) annotation**
+**Subject annotation**
 
 - User Story
-  - As a user, I want the lecture to be generated to fall under some category (subject), so that I can effortlessly study on a specific subject.
+  - As a user, I want the lecture to be generated to fall under some subject, so that I can effortlessly study on a specific subject.
 
 - User Acceptance Criteria
   - Given: The user is currently generating a lecture material.
-  - When: The user is at the lecture generation screen, and specifies the desired category.
-  - Then: The generated lecture material should appear in the section designated for the specified category in the main screen.
+  - When: The user is at the lecture generation screen, and specifies the desired subject.
+  - Then: The generated lecture material should appear in the section designated for the specified subject in the main screen.
 
 **Category (Subject) assignment to an uncategorized lecture**
 
@@ -343,8 +346,8 @@ We have explored several note-taking helper applications and audio transcription
 
 - User Acceptance Criteria
   - Given: The user has some lectures in 'uncategorized' section.
-  - When: The user tap-and-holds at a lecture that he/she wants to give a category, and picks the desired category.
-  - Then: The categorized lecture appears at the category, grouped together with other lectures of the same category.
+  - When: The user tap-and-holds at a lecture that he/she wants to give a category, and picks the desired subject.
+  - Then: The categorized lecture appears at the subject, grouped together with other lectures of the same subject.
 
 **Viewing subjects by tags**
 
@@ -372,17 +375,17 @@ We have explored several note-taking helper applications and audio transcription
   - As a user who cannot find my desired lecture, I want to get some help finding my lecture, so that I can start watching my lecture.
 
 - User Acceptance Criteria (search by title)
-  - Given: The user knows the title of the lecture.
-  - When: The user taps at the search icon and types the title.
+  - Given: The user set the drop-down lecture title in search screen.
+  - When: The user taps types the title.
   - Then: The desired lecture appears, and is ready for playing.
 
 - User Acceptance Criteria (search by subject)
-  - Given: The user knows the subject of the lecture.
-  - When: The user taps at the search icon and types the subject.
+  - Given: The user set the drop-down subject in search screen.
+  - When: The user types the subject.
   - Then: The lectures within searched subject appears, and the user can find the desired lecture.
 
 - User Acceptance Criteria (search by filter)
-  - Given: The user knows some characteristics that are present as subject tags in the app.
+  - Given: The user is at the home screen.
   - When: The user opens the filter tab and selects relevant tags.
   - Then: Only the subjects containing all of the selected tags remain on the main screen, including the one that contains the user's desired lecture.
 
@@ -393,7 +396,7 @@ We have explored several note-taking helper applications and audio transcription
 
 - User Acceptance Criteria
   - Given: The user has the lecture to be edited, and is at the home screen.
-  - When: The user tap-and-holds the lecture, and edit the name/week or subject.
+  - When: The user long-presses the lecture, and edit the name/week or subject.
   - Then: The lecture's name/week should be modified, and the lecture should appear in changed subject.
 
 - User Acceptance Criteria (Edit Mode)
@@ -407,8 +410,8 @@ We have explored several note-taking helper applications and audio transcription
   - As a user, I want to delete the lecture.
 
 - User Acceptance Criteria
-  - Given: The user has the lecture to be deleted, and is at the home screen.
-  - When: The user tap-and-holds the lecture, and delete the lecture.
+  - Given: The user is at the home screen.
+  - When: The user long-presses the lecture, and tap the delete button.
   - Then: The lecture should be deleted.
 
 - User Acceptance Criteria (Edit Mode)
@@ -423,7 +426,7 @@ We have explored several note-taking helper applications and audio transcription
 
 - User Acceptance Criteria
   - Given: The user has the subject to be edited, and is at the home screen.
-  - When: The user enters edit mode by tapping the edit mode pill, reorders lectures/subjects by drag-and-drop, and edit name/tags in dialog (by tapping the edit icon at that subject's header).
+  - When: The user enters edit mode by tapping the edit mode pill, reorders lectures/subjects by drag-and-drop, and edit name/tags in dialog (by tapping the pencil icon at that subject's header).
   - Then: The subjects' name/tags/order and the order of lectures in the subject should be modified.
 
 **Creating subjects**
@@ -459,7 +462,7 @@ We have explored several note-taking helper applications and audio transcription
 **Deleting tags**
 
 - User Story
-  - As a user, I want to delete the lecture.
+  - As a user, I want to delete the tag.
 
 - User Acceptance Criteria
   - Given: The user has the tag to be deleted, and at the tags edit screen.
@@ -554,8 +557,9 @@ We have explored several note-taking helper applications and audio transcription
   - Then: The screen should display the help document in the set language.
 
 ## 5.3. User Acceptance Test (UAT)
-We will use 5 following user stories for the user acceptance test:
+We will use 6 following user stories for the user acceptance test:
 
+- **Lecture Generation**
 - **Synchronized seeking**
 - **Bilingual subtitles**
 - **Searching lectures**
@@ -571,5 +575,5 @@ We will use 5 following user stories for the user acceptance test:
 |Target Devices|Mobile phones with Android (Tablets as well, if time permits)|
 
 # 7. User Interface (UI) Requirements
-<img width="7362" alt="Figma_iter_5" src="https://github.com/user-attachments/assets/3d80d90c-2214-4d17-9962-1698213c4f8d" />
+<img width="7362" alt="Figma_final" src="https://github.com/user-attachments/assets/e5642797-29f3-483f-9d56-661178ac1015" />
 
