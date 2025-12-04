@@ -9,6 +9,7 @@
 |v1.3.1|2025-11-16|Update Figma diagrams|
 |v1.3.3|2025-11-30|Update Figma diagrams|
 |v1.3.4|2025-12-04|Minor updates on competitive landscape|
+|v1.4.0|2025-12-05|Update Project Abstract, Target Customers, Functional Requirements, and Figma diagrams|
 
 # 2. Project Abstract
 Currently, students who wish to use lecture recordings for later review suffer from background noise, poor audio quality, or the blending of digressions with core lecture contents. These issues become even more significant for students with language barriers, disabilities, or difficulties keeping up with fast-paced content. To address these challenges, we present Re:View, a mobile application that takes in raw lecture recordings and lecture slides to refine them into structured, accessible study materials. By combining audio cleanup, accurate transcription, and alignment with lecture slides, our program turns scattered contents into a clear, reusable and comprehensive lecture resource presented in a video-like format. Re:View also provides refined lecture transcripts along with automatic annotations for those with disabilities. To summarize, Re:View is a seamless review tool that makes learning easier, more efficient, and more inclusive for every student.
