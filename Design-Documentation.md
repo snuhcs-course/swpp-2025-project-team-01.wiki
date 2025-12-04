@@ -14,6 +14,7 @@
 |v1.7.0|2025-11-28|Update backend architecture for dual ASR models, job cancellation, and worker pool details|
 |v1.7.1|2025-11-28|Update backend class diagram|
 |v1.7.2|2025-11-30|Update unit test coverage|
+|v1.8.0|2025-12-04|Update Acceptance Testing|
 
 
 # 2. System Design
@@ -717,9 +718,18 @@ We have came up with some relevant metrics and a comprehensive pipeline to measu
 
 ## 3.4 Acceptance Testing
 
-We will use 5 following user stories for the user acceptance test:
+We will use 6 following user stories for the user acceptance test:
 
-### 3.4.1 Synchronized seeking
+### 3.4.1 Lecture Generation
+- User Story
+  - As a student user who wants to review a lecture with only slides and audio recordings, I want to generate a synchronized lecture material from these sources, so that I can review the lecture efficiently.
+
+- User Acceptance Criteria
+  - Given: The user is on lecture generation screen.
+  - When: The user select subject/language, enter week/title, upload slides/audio of the lecture, and tap the create button.
+  - Then: The lecture generation goes on with the progress widget.
+
+### 3.4.2 Synchronized seeking
 - User Story
   - As a user who only wants to review some specific part of the lecture, I want to seek to a specific slide or a sentence, so that I can save my time trying to find where the wanted part is.
 
@@ -734,7 +744,7 @@ We will use 5 following user stories for the user acceptance test:
   - Then: The lecture is played synchronously from the selected sentence.
 
 
-### 3.4.2 Bilingual subtitles
+### 3.4.3 Bilingual subtitles
 - User Story
   - As a Korean user who has difficulties with English, I want to watch the lecture with Korean subtitles.
 
@@ -744,7 +754,7 @@ We will use 5 following user stories for the user acceptance test:
   - Then: The subtitles start to show in Korean.
 
 
-### 3.4.3 Searching lectures
+### 3.4.4 Searching lectures
 - User Story
   - As a user who cannot find my desired lecture, I want to get some help finding my lecture, so that I can start watching my lecture.
 
@@ -763,7 +773,7 @@ We will use 5 following user stories for the user acceptance test:
   - When: The user opens the filter tab and selects relevant tags.
   - Then: Only the subjects containing all of the selected tags remain on the main screen, including the one that contains the user's desired lecture.
 
-### 3.4.4 Changing between TTS/original audio
+### 3.4.5 Changing between TTS/original audio
 - User Story
   - As a user who thinks the transcribed sentence is a bit odd, I want to clarify it by listening to the original audio of the moment.
 
@@ -773,7 +783,7 @@ We will use 5 following user stories for the user acceptance test:
   - Then: The lecture is played with original audio of the moment.
 
 
-### 3.4.5 High-contrast mode
+### 3.4.6 High-contrast mode
 - User Story
   - As a user with bad eyesight, I want the contents to be high-contrasted with respect to the background, so that the contents are more clearly visible.
 
