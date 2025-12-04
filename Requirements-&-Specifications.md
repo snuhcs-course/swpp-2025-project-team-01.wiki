@@ -25,7 +25,7 @@ In principle, Re:View is designed for anyone engaged in verbal lectures accompan
 |Feature / Service|Goodnotes|Notability|ClovaNote & Noted|Re:View|
 |:---:|:---:|:---:|:---:|:---:|
 |Support for Visual Materials|O|O|X|O|
-|Synchronization without Human Intervention|X|X|O|O|
+|Automatic Slide-Audio Synchronization|X|X|O|O|
 |Lecture Audio Refinement (TTS)|X|X|X|O|
 |Cross-Platform Support|O|X|O|O|
 
