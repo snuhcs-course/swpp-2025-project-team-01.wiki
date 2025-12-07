@@ -312,7 +312,7 @@ We have explored several note-taking helper applications and audio transcription
 
 - User Acceptance Criteria
   - Given: The user is playing the lecture.
-  - When: The user taps the lecture speed button in the play bar state, and select the prefered speed.
+  - When: The user taps the lecture speed button in the play bar state, and select the preferred speed.
   - Then: The lecture is played with that modified speed.
 
 ### 5.2.3. Organizing the Lectures
