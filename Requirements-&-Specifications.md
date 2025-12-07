@@ -18,10 +18,10 @@ Currently, students who wish to use lecture recordings for later review suffer f
 # 3. Target Customers
 In principle, Re:View is designed for anyone who takes verbal lectures accompanied by visual slides, but we particularly focus on courses in higher education.
 
-- Students who need to review lectures and its materials but struggle with poor recording quality or uncertainty about which slide the lecturer is addressing.
-- Students who have difficulties with foreign language(English/Korean) so want to watch the lecture with translated subtitles and transcripts.
-- Students who want to study lecture materials at a customized pace to compensate for the instructor's incompatible speaking rate or unclear pronunciation
-- Learners with hearing impairment who seek lectures with time-synced captions that align accurately with the course slides.
+- Students who need to review lectures and its materials but are held back by poor recording quality or uncertainty about which slide the lecturer is addressing.
+- Students who face language barriers and want to watch lectures with translated subtitles and transcripts.
+- Students who want to study lecture materials at a personalized pace due to fast speaking rates or unclear pronunciation of the lecturer.
+- Learners with hearing impairment who need lectures with time-synced captions that precisely align with the corresponding lecture slides.
 
 # 4. Competitive Landscape
 
@@ -31,8 +31,8 @@ In principle, Re:View is designed for anyone who takes verbal lectures accompani
 |Visual Material Support|O|O|X|O|
 |Cross-Platform Support|X|O|O|O|
 |Transcript-Audio Synchronization|X|X|O|O|
-|Lecture Audio Reconstruction (TTS)|X|X|X|O|
 |Slide-Audio Synchronization|X|X|X|O|
+|Lecture Audio Reconstruction (TTS)|X|X|X|O|
 
 We have explored several note-taking helper applications and audio transcription applications. A common limitation among them was the lack of synchronization between audio and slides, keeping the tools at bay from creating a structured, refined study materials. Also, none of the current tools provide integrated TTS generation functionality - leaving it to users to try to understand with poor audio quality.
 
@@ -40,12 +40,12 @@ We have explored several note-taking helper applications and audio transcription
 - Popular note-taking helper applications.
 - These two applications support students to record the lecture audio while they take notes, and automatically synchronize the written/typed note to lecture audio. Students can therefore listen to lecture audio relevant to some specific note they've taken by tapping the desired note.
 - Notability lacks support for non-iOS platforms.
-- Unlike Re:View, these two applications rely on human activity for synchronization and are not capable of synchronizing pre-written texts present in the lecture slide to the lecture audio. Furthermore, these applications do not provide lecture audio refinement.
+- Unlike Re:View, these two applications rely on human activity for synchronization and are not capable of synchronizing pre-written texts present in the lecture slide to the lecture audio. Furthermore, these applications do not provide lecture audio reconstruction.
 
 ## 4.3. ClovaNote & Noted
 - Popular audio transcription applications.
 - Both Support automated real-time transcription (synchronized with lecture audio) and AI-powered summarization. In addition, Noted also supports in-place note taking while the audio is being transcribed.
-- Unlike Re:View, this application is limited to verbal inputs. Students would need to search through the lecture slides in order to find the content the lecturer is referring to.
+- Unlike Re:View, this application is limited to verbal inputs. Students would need to search through the lecture slides in order to find the content the lecturer is referring to. These applications do not provide lecture audio reconstruction as well.
 
 # 5. Functional Requirements
 
@@ -56,23 +56,13 @@ We have explored several note-taking helper applications and audio transcription
 |Pre-conditions|User has a recording file and the slide for the lecture|
 |Main Scenario|1. User starts the app|
 ||2. User taps the menu button to open the menu bar.|
-||3. User taps 'create lecture' button.|
+||3. User taps 'Create' button.|
 ||4. User provides the identifiers (subject, week, name), lecture's language, a lecture slide file (pdf), and one or more audio files (m4a)|
 ||5. User waits for the synchronized lecture material to be generated (presumably in background)|
 ||6. User taps the lecture in the main screen and plays the synchronized lecture material|
-|Extensions|2a. User can also open lecture creating screen by tapping plus button at the home screen|
-||3a. If user did not provide the audio file in m4a format, throw an error message|
-||4a. User may not select the subject for the lecture, then it is classified to uncategorized lectures|
-||5a. The progress widget informs the user of the creation progress|
-||5b. Sliding the widget upwards let it collapse|
-||5c. App sends notification when finished generating the material|
-||6a. Default view is vertical; user can tap the expand button bottom right in the player section, and rotate the phone to view the lecture horizontally|
-||6b. User can see the synchronized transcript & slides progressing sentence by sentence|
-||6c. User can select to view the transcript in either Korean or English using the blue button at the top of the transcript window|
-||6d. User can adjust the playback speed using the button in the top-right corner|
-||6e. User can choose between the original voice and the TTS (Text-to-Speech) using the TTS button|
-||6f. User can toggle auto slide matching feature on or off by using the top rightmost button|
-||6g. User can tap a specific slide or sentence to jump directly to that point in the lecture|
+|Extensions|2a. User can also open lecture generation screen by tapping plus button at the home screen|
+||4a. Reject malformed inputs and the user is informed by a snackbar|
+||5a. A progress widget informs the user of the creation progress|
 
 |Goal|User would like to view the lecture horizontally (tablet)|
 |:---:|:---|
@@ -81,15 +71,11 @@ We have explored several note-taking helper applications and audio transcription
 |Main Scenario|1. User taps the desired lecture|
 ||2. User rotates the phone to a horizontal orientation|
 ||3. Everything disappears from the screen except the lecture|
-||4. User can tap the screen to view the play/pause button, the 15 secs skip buttons, the play bar, and utility buttons|
+||4. User can tap the screen to view the play/pause button, two 10s skip buttons, the play bar, and utility buttons|
 |Extensions|4a. User can tap the bottom right transcript button to view the lecture transcript|
 ||4b. User can select to view the transcript in either Korean or English using the button at the top of the transcript window|
 ||4c. User can toggle the subtitles (lecture transcript, sentence by sentence) on or off|
-||4d. User can swipe up from the bottom to open the lecture slide bar, then tap a slide to jump to that point in the lecture|
-||4e. User can skip 15 seconds forward or backward using buttons placed on either side of the play/pause button|
-||4f. User can adjust the playback speed using the button in the top-right corner|
-||4g. User can choose between the original voice and the TTS (Text-to-Speech) using the TTS button|
-||4h. User can toggle auto slide matching feature on or off by using the top rightmost button|
+||4d. User can skip 10 seconds forward or backward using buttons placed on either side of the play/pause button|
 
 |Goal|User wants to view the subjects that is annotated with specific tags|
 |:---:|:---|
@@ -103,7 +89,7 @@ We have explored several note-taking helper applications and audio transcription
 ||3b. If there is only one tag turned on and the user taps at the tag, main screen returns to the default state (2a)|
 ||3c. If user tap the filter button with multiple tags enabled, all tags are released|
 
-|Goal|User wants to view the subjects that is set favorite|
+|Goal|User wants to view the subjects that is set as favorite|
 |:---:|:---|
 |Actor|User who needs to view only the lectures whose subject has been set favorite|
 |Pre-conditions|User is at the main screen and already has several favorite subjects (starred)|
@@ -121,8 +107,7 @@ We have explored several note-taking helper applications and audio transcription
 ||4. User can choose the tag to be edited, and can edit the name|
 ||5. User can delete the chosen tag using tag deleting button|
 ||6. User can add tags using plus button, and can modify the name as done in 4.|
-|Extensions|4a. If user leave the screen without tapping the apply button, the name modification is not be applied|
-||4b. If there isn't any tag, the bottom buttons don't work|
+|Extensions|4a. If user leaves the screen without tapping the apply button, the name modification is not be applied|
 
 |Goal|User wants to edit the existing subjects|
 |:---:|:---|
@@ -138,39 +123,37 @@ We have explored several note-taking helper applications and audio transcription
 ||4c. In the editing dialog, user can delete the subject by tapping subject deleting button|
 ||5a. User should enter the name of the subjects|
 ||5b. User may select tags for the subject|
-||5c. User can add tags in subject adding dialog|
+||5c. User can add new tags in subject adding dialog|
 
 
 |Goal|User wants to edit the existing lectures|
 |:---:|:---|
 |Actor|User who wants to edit/delete lectures|
 |Pre-conditions|The user is at the main screen|
-|Main Scenario|1. User long-presses the lecture to be edited/deleted|
-||2. User can modify the name/week of the lecture in the dialog|
-||3. User can change the subject of the lecture with the drop-down in the dialog|
-||4. User can delete the lecture by tapping lecture deleting button|
-|Extensions|1a. User can also get into the editing dialog by tapping pencil button beside the lecture title in editing mode|
+|Main Scenario|1. User taps the pencil icon (edit) to enter edit mode|
+||2. User taps the pencil icon next to the desired lecture|
+||3. On the appeared dialog, user can edit the metadata of the lecture or delete it|
 
-|Goal|User wants to modify the existing settings|
+|Goal|User wants to alter the existing settings|
 |:---:|:---|
 |Actor|User who wants to modify display mode/TTS/accessibility/language settings|
 |Pre-conditions|The user is at the main screen|
 |Main Scenario|1. User taps the menu button to open the menu bar|
 ||2. User taps 'settings' menu to enter settings mode|
 ||3. User taps 'display mode'/'TTS'/'accessibility'/'language' to enter each modes|
-|Extensions|3a. User can change display mode (light/dark/system setting) in display mode screen|
-||3b. User can change the gender of TTS in TTS screen|
-||3c. User can toggle high contrast/reduce actions/highlighting subtitle on or off in accessibility screen|
-||3d. User can modify the language of the app (Korean/English) in language screen|
+||4a. User can change display mode (light/dark/system setting) in display mode screen|
+||4b. User can change the gender of TTS in TTS screen|
+||4c. User can toggle high contrast/reduce actions/highlighting subtitle on or off in accessibility screen|
+||4d. User can modify the language of the app (Korean/English) in language screen|
 
-|Goal|User wants to see help on how to use the app|
+|Goal|User wants to get some help on how to use the app|
 |:---:|:---|
 |Actor|User who wants to see help on how to use the app|
 |Pre-conditions|The user is at the main screen|
 |Main Scenario|1. User taps the menu button to open the menu bar|
 ||2. User taps 'settings' menu to enter settings mode|
-||3. User taps 'Help' to enter Help mode|
-||4. User can see help on how to use the app|
+||3. User taps 'Help' to enter the help screen|
+||4. User can see FAQs on how to use the app|
 
 ## 5.2. User Stories
 
@@ -575,8 +558,8 @@ We will use 6 following user stories for the user acceptance test:
 |:---:|:---:|
 |End-to-End Latency|No more than 5 minutes|
 |Synchronization Accuracy|F1 score higher than 0.80|
-|Storage Memory Consumption|Light enough for the user to store at least all the materials for a full semester|
-|Target Devices|Mobile phones with Android (Tablets as well, if time permits)|
+|Storage Consumption|Light enough for the user to store at least all the materials for a full semester|
+|Target Devices|Android OS Phones & iPad|
 
 # 7. User Interface (UI) Requirements
 <img width="7362" alt="Figma_final" src="https://github.com/user-attachments/assets/e5642797-29f3-483f-9d56-661178ac1015" />
