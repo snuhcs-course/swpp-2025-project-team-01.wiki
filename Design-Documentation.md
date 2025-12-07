@@ -15,6 +15,7 @@
 |v1.7.1|2025-11-28|Update backend class diagram|
 |v1.7.2|2025-11-30|Update unit test coverage|
 |v1.8.0|2025-12-04|Update Acceptance Testing|
+|v2.0.0|2025-12-07|Update detailed information|
 
 
 # 2. System Design
@@ -291,7 +292,7 @@ The `timestamps.json` file contains an array of timestamp entries:
 - **SSE Stream**: When cancelled, the SSE stream will send a `cancelled` event and close the connection
 
 # 3. Testing Plan
-We have integrate all relevant test-running scripts to our CI pipeline, which is run every time a member opens a pull request. The test is done automatically, and its failure would mean potential pending before the PR is merged. The testing plan covers three main components: Frontend (Flutter & Linter), Backend (FastAPI), and AI Inference Pipeline (Python).
+We have integrated all relevant test-running scripts to our CI pipeline, which is run every time a member opens a pull request. The test is done automatically, and its failure would mean potential pending before the PR is merged. The testing plan covers three main components: Frontend (Flutter & Linter), Backend (FastAPI), and AI Inference Pipeline (Python).
 
 ## 3.1 Frontend
 
