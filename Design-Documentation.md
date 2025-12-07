@@ -22,7 +22,7 @@
 ## 2.1. System Architecture
 We divided the system architecture of Re:View into two parts, frontend and backend.
 - Frontend: We decided to use Flutter for cross-platform framework of our application Re:View.
-- Backend: We decided to design our application as serverless, since the specifications of Re:View do not require databases and the app is to serve static tasks. On behalf of Google Cloud as the host, user API will be built upon FastAPI, which also binds our AI models to the application. We use PyTorch as our AI framework, which powers inference models including:
+- Backend: We decided to use FastAPI for binding our AI models to the application. We use PyTorch as our AI framework, which powers inference models including:
   - **Dual ASR Models (Language-optimized)**: NVIDIA Parakeet TDT 0.6B v2 (for English lectures, higher accuracy) and OpenAI Whisper Turbo (for Korean lectures, multilingual support)
   - **Slide Matching**: NVIDIA NeMo Retriever ColEmbedder (multimodal vision-text embeddings)
   - **Translation**: Tencent Hunyuan-MT-7B-fp8 (FP8 quantized bidirectional translation model for English↔Korean)
@@ -594,25 +594,17 @@ language:
 ```
 
 ## 3.2 Backend
-
-### 3.2.1 Dependencies
-```
-requests==2.32.5
-sseclient-py==1.8.0
-fastapi==0.118.3
-sse-starlette==3.0.2
-...
-```
-
-### 3.2.2 Setup Requirements
+### 3.2.1 Setup Requirements
 
 - Python 3.12
 - Conda environment (swpp-backend)
 - FastAPI server running on localhost:8080
 - Test data files (audio and PDF)
 
+Installing dependencies can be automated with setup.sh script.
 
-### 3.2.3 Directory Structure
+
+### 3.2.2 Directory Structure
 ```
 backend/
 ├── test/                          # Test files directory
@@ -625,7 +617,7 @@ backend/
 ```
 
 
-### 3.2.4 Running Tests
+### 3.2.3 Running Tests
 
 1. Start the backend server:
 ```bash
@@ -659,7 +651,7 @@ python test/test_male_voice.py
 python test/test_cancellation.py
 ```
 
-### 3.2.5 Testing Approach
+### 3.2.4 Testing Approach
 
 The backend uses integration testing approach with comprehensive test scripts that validate the entire API workflow. Four test scripts cover different scenarios:
 
@@ -680,7 +672,7 @@ The backend uses integration testing approach with comprehensive test scripts th
 3. **Late Cancellation**: Cancel job during slide matching (tests cleanup of partial results)
 4. **Invalid Cancellation**: Attempt to cancel already completed/failed/cancelled jobs (tests error handling)
 
-### 3.2.6 Test Coverage
+### 3.2.5 Test Coverage
 
 We have checked all functionalities and endpoints, covering 100% of our backend code.
 
