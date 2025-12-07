@@ -346,11 +346,11 @@ To understand the contribution of each component, we conducted a systematic abla
 | Configuration | Exponential Scaling | Confidence Boost | Context Similarity | Length Filter | Avg Accuracy | Improvement |
 |---------------|:-------------------:|:----------------:|:------------------:|:-------------:|:------------:|:-----------:|
 | **Baseline (No features)** | ✗ | ✗ | ✗ | ✗ | 78.37% | — |
-| **Full Model (All)** | ✓ | ✓ | ✓ | ✓ | **81.66%** | **+3.29%** |
-| w/o Length Filter | ✓ | ✓ | ✓ | ✗ | 81.62% | +3.25% |
-| w/o Context Similarity | ✓ | ✓ | ✗ | ✓ | 81.18% | +2.81% |
-| w/o Exponential Scaling | ✗ | ✓ | ✓ | ✓ | 79.02% | +0.65% |
-| w/o Confidence Boost | ✓ | ✗ | ✓ | ✓ | 78.40% | +0.03% |
+| **Full Model (All)** | ✓ | ✓ | ✓ | ✓ | **81.66%** | **+3.29%p** |
+| w/o Length Filter | ✓ | ✓ | ✓ | ✗ | 81.62% | +3.25%p |
+| w/o Context Similarity | ✓ | ✓ | ✗ | ✓ | 81.18% | +2.81%p |
+| w/o Exponential Scaling | ✗ | ✓ | ✓ | ✓ | 79.02% | +0.65%p |
+| w/o Confidence Boost | ✓ | ✗ | ✓ | ✓ | 78.40% | +0.03%p |
 
 ### 8.2 Key Findings
 
